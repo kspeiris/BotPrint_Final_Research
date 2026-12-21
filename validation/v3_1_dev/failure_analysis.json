@@ -1,0 +1,73 @@
+{
+  "train": "v1",
+  "test": "fresh",
+  "positive_score": {
+    "n": 120,
+    "median": 2.4566702643386242e-05,
+    "quartiles": [
+      8.950561811989481e-08,
+      0.012347905380126763
+    ]
+  },
+  "negative_score": {
+    "n": 7020,
+    "median": 4.207606761505114e-05,
+    "quartiles": [
+      1.881764913938283e-05,
+      0.00012631069954223962
+    ]
+  },
+  "false_negative_feature_medians": [
+    0.9603680113234253,
+    0.34028662420382166,
+    0.6663101604278076,
+    1.0,
+    1.0,
+    0.6733870967741935,
+    0.7189237334319262,
+    17.0,
+    33.0,
+    0.9771776407735233,
+    1.0,
+    1.0,
+    0.19781385521687667,
+    0.0,
+    1.0
+  ],
+  "false_positive_feature_medians": [
+    0.9695237888904882,
+    0.6559512862147214,
+    0.7484828346504091,
+    0.8554168524297816,
+    0.5,
+    1.0,
+    0.9516575098466955,
+    0.0,
+    5.0,
+    0.9627345652085155,
+    1.0,
+    1.0,
+    0.18466859397908914,
+    0.0,
+    1.0
+  ],
+  "features": [
+    "overlap_fraction",
+    "click_sync_25_chance_adjusted",
+    "click_sync_50_chance_adjusted",
+    "click_sync_100_chance_adjusted",
+    "click_sync_200_chance_adjusted",
+    "keypress_sync_100_chance_adjusted",
+    "click_offset_consistency",
+    "click_median_lag_ms",
+    "click_lag_mad_ms",
+    "relative_click_timing_similarity",
+    "relative_event_sequence_similarity",
+    "navigation_path_similarity",
+    "behavioural_distance_log",
+    "behavioural_missing",
+    "absolute_clock_eligible"
+  ],
+  "threshold": 0.5,
+  "interpretation": "Score overlap and missing/clock eligibility require further workload variation. These are diagnostic distributions, not causal attribution."
+}

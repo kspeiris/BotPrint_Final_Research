@@ -1,0 +1,103 @@
+{
+  "schema": "botprint.dashboard.provenance.v1",
+  "generated_for": "live research console",
+  "production_enabled": false,
+  "frozen_policy": {
+    "model": "v2.2-internal",
+    "coordination_threshold": 0.85,
+    "timestamp_index_tolerance_ms": 100,
+    "group_policy": "complete_link"
+  },
+  "entries": [
+    {
+      "id": "live.sessions",
+      "label": "Live session count",
+      "page": "overview,sessions,dataset,sdk",
+      "source": "current local SQLite backend",
+      "api": "/api/statistics.sessions",
+      "unit": "sessions",
+      "mode": "live",
+      "caveat": "Local demonstration observations only"
+    },
+    {
+      "id": "live.events",
+      "label": "Accepted SDK event count",
+      "page": "overview,sdk,dataset",
+      "source": "current local SQLite backend",
+      "api": "/api/statistics.events",
+      "unit": "events",
+      "mode": "live",
+      "caveat": "Acknowledged local events; not historical research data"
+    },
+    {
+      "id": "live.detections",
+      "label": "Saved session detections",
+      "page": "overview,detections,sdk",
+      "source": "current local SQLite backend",
+      "api": "/api/statistics.detections and /api/sessions",
+      "unit": "sessions",
+      "mode": "live",
+      "caveat": "Frozen V2.2 session evidence, not coordination ground truth"
+    },
+    {
+      "id": "live.coordination",
+      "label": "Temporal coordination analysis",
+      "page": "overview,coordination,sessions,fingerprints,sdk",
+      "source": "current local SQLite backend and research adapter",
+      "api": "/api/research/coordination",
+      "unit": "scores, edges and groups",
+      "mode": "live",
+      "caveat": "Research-only statistical evidence; scores are not calibrated probabilities"
+    },
+    {
+      "id": "final.evaluation",
+      "label": "Final architecture metrics",
+      "page": "models",
+      "source": "validation/final_independent_01/final_evaluation.json",
+      "api": "/research-reports/final-evaluation.json",
+      "unit": "F1, recall, false-positive rate",
+      "mode": "saved report",
+      "caveat": "180-session controlled automated workload"
+    },
+    {
+      "id": "final.ml_contribution",
+      "label": "ML contribution comparison",
+      "page": "models",
+      "source": "validation/final_independent_01/ml_contribution_final.json",
+      "api": "/research-reports/final-ml-contribution.json",
+      "unit": "F1, recall, false-positive rate",
+      "mode": "saved report",
+      "caveat": "ML is supporting session evidence; fusion is experimental"
+    },
+    {
+      "id": "final.performance",
+      "label": "Indexed/exhaustive benchmark",
+      "page": "performance",
+      "source": "validation/final_independent_01/performance.json and indexed_vs_exhaustive.json",
+      "api": "/research-reports/final-performance.json and /research-reports/final-indexed-comparison.json",
+      "unit": "milliseconds, bytes and candidate pairs",
+      "mode": "saved report",
+      "caveat": "Pipeline benchmark medians, not per-session user latency"
+    },
+    {
+      "id": "dataset.quality",
+      "label": "Historical data quality",
+      "page": "dataset",
+      "source": "datasets/reports/data_quality_report.json",
+      "api": "/research-reports/dataset-quality.json",
+      "unit": "events and sessions",
+      "mode": "saved report",
+      "caveat": "Populations remain separate and are not silently merged"
+    },
+    {
+      "id": "sdk.telemetry",
+      "label": "SDK integration status",
+      "page": "sdk",
+      "source": "consent-first SDK → FastAPI/SQLite service",
+      "api": "/api/health, /api/statistics, /api/research/coordination",
+      "unit": "status, events and sessions",
+      "mode": "live",
+      "caveat": "Loopback-only local prototype"
+    }
+  ]
+}

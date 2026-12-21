@@ -1,0 +1,322 @@
+{
+  "variants": [
+    {
+      "fold": 1,
+      "variant": "temporal",
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1": 0.9836065573770492,
+      "macro_f1": 0.9911852317169547,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          1
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0024691358024691358,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 1,
+      "variant": "behavioural",
+      "precision": 0.2222222222222222,
+      "recall": 1.0,
+      "f1": 0.36363636363636365,
+      "macro_f1": 0.6073500967117988,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          300,
+          105
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.25925925925925924,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 1,
+      "variant": "combined",
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1": 0.9836065573770492,
+      "macro_f1": 0.9911852317169547,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          1
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0024691358024691358,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 2,
+      "variant": "temporal",
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1": 0.9836065573770492,
+      "macro_f1": 0.9911852317169547,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          1
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0024691358024691358,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 2,
+      "variant": "behavioural",
+      "precision": 0.49056603773584906,
+      "recall": 0.8666666666666667,
+      "f1": 0.6265060240963856,
+      "macro_f1": 0.7935579675755118,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          378,
+          27
+        ],
+        [
+          4,
+          26
+        ]
+      ],
+      "false_positive_rate": 0.06666666666666667,
+      "false_negative_rate": 0.13333333333333333
+    },
+    {
+      "fold": 2,
+      "variant": "combined",
+      "precision": 0.967741935483871,
+      "recall": 1.0,
+      "f1": 0.9836065573770492,
+      "macro_f1": 0.9911852317169547,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          1
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0024691358024691358,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 3,
+      "variant": "temporal",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "macro_f1": 0.9826333439795593,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          403,
+          2
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0049382716049382715,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 3,
+      "variant": "behavioural",
+      "precision": 0.3225806451612903,
+      "recall": 1.0,
+      "f1": 0.4878048780487805,
+      "macro_f1": 0.701733764325595,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          342,
+          63
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.15555555555555556,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 3,
+      "variant": "combined",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "macro_f1": 0.9826333439795593,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          403,
+          2
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0049382716049382715,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 4,
+      "variant": "temporal",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "macro_f1": 0.9826333439795593,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          403,
+          2
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0049382716049382715,
+      "false_negative_rate": 0.0
+    },
+    {
+      "fold": 4,
+      "variant": "behavioural",
+      "precision": 0.9629629629629629,
+      "recall": 0.8666666666666667,
+      "f1": 0.9122807017543859,
+      "macro_f1": 0.9530653201268855,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          1
+        ],
+        [
+          4,
+          26
+        ]
+      ],
+      "false_positive_rate": 0.0024691358024691358,
+      "false_negative_rate": 0.13333333333333333
+    },
+    {
+      "fold": 4,
+      "variant": "combined",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "macro_f1": 0.9826333439795593,
+      "support": [
+        405,
+        30
+      ],
+      "confusion_matrix": [
+        [
+          403,
+          2
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "false_positive_rate": 0.0049382716049382715,
+      "false_negative_rate": 0.0
+    }
+  ],
+  "features": {
+    "temporal": [
+      "overlap_fraction",
+      "click_alignment_25ms",
+      "click_alignment_50ms",
+      "click_alignment_100ms",
+      "keypress_alignment_50ms",
+      "keypress_alignment_100ms",
+      "click_lag_correlation",
+      "keypress_lag_correlation"
+    ],
+    "behavioural": [
+      "behavioural_distance_log",
+      "relative_click_timing_similarity"
+    ],
+    "combined": [
+      "overlap_fraction",
+      "click_alignment_25ms",
+      "click_alignment_50ms",
+      "click_alignment_100ms",
+      "keypress_alignment_50ms",
+      "keypress_alignment_100ms",
+      "click_lag_correlation",
+      "keypress_lag_correlation",
+      "relative_event_sequence_similarity",
+      "navigation_sequence_similarity",
+      "behavioural_distance_log",
+      "relative_click_timing_similarity"
+    ]
+  }
+}

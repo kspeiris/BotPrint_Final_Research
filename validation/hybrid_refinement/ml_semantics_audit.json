@@ -1,0 +1,16 @@
+{
+  "artifact": "/Users/kavindup/Projects/BotPrint/models/research_v2_2/session_primary_with_evidence.joblib",
+  "sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+  "stage1_classes": [
+    "Bot",
+    "Human"
+  ],
+  "stage1_probability_semantics": "probability of the Human class from the frozen stage1 model",
+  "human_bot_score_used_by_fusion": "1 - stage1 Human probability",
+  "session_primary_classes": [
+    "Coordinated Bot",
+    "Human",
+    "Individual Bot"
+  ],
+  "coordination_score_not_used_as_hybrid_bot_evidence": true
+}

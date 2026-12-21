@@ -1,0 +1,698 @@
+[
+  {
+    "removed": 0,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 186,
+      "precision": 0.3870967741935484,
+      "recall": 0.6545454545454545,
+      "f1": 0.4864864864864865,
+      "pairs": 5995,
+      "independent": 75,
+      "mixed": 18,
+      "unrelated": 21
+    }
+  },
+  {
+    "removed": 1,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 74,
+      "actual": 110,
+      "predicted": 185,
+      "precision": 0.4,
+      "recall": 0.6727272727272727,
+      "f1": 0.5016949152542373,
+      "pairs": 5995,
+      "independent": 77,
+      "mixed": 13,
+      "unrelated": 21
+    }
+  },
+  {
+    "removed": 2,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 202,
+      "precision": 0.3564356435643564,
+      "recall": 0.6545454545454545,
+      "f1": 0.46153846153846156,
+      "pairs": 5995,
+      "independent": 88,
+      "mixed": 18,
+      "unrelated": 24
+    }
+  },
+  {
+    "removed": 3,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 68,
+      "actual": 110,
+      "predicted": 203,
+      "precision": 0.33497536945812806,
+      "recall": 0.6181818181818182,
+      "f1": 0.43450479233226835,
+      "pairs": 5995,
+      "independent": 84,
+      "mixed": 18,
+      "unrelated": 33
+    }
+  },
+  {
+    "removed": 4,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 189,
+      "precision": 0.38095238095238093,
+      "recall": 0.6545454545454545,
+      "f1": 0.4816053511705686,
+      "pairs": 5995,
+      "independent": 74,
+      "mixed": 10,
+      "unrelated": 33
+    }
+  },
+  {
+    "removed": 5,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 68,
+      "actual": 110,
+      "predicted": 205,
+      "precision": 0.33170731707317075,
+      "recall": 0.6181818181818182,
+      "f1": 0.43174603174603177,
+      "pairs": 5995,
+      "independent": 86,
+      "mixed": 18,
+      "unrelated": 33
+    }
+  },
+  {
+    "removed": 6,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 192,
+      "precision": 0.375,
+      "recall": 0.6545454545454545,
+      "f1": 0.4768211920529801,
+      "pairs": 5995,
+      "independent": 73,
+      "mixed": 18,
+      "unrelated": 29
+    }
+  },
+  {
+    "removed": 7,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 74,
+      "actual": 110,
+      "predicted": 180,
+      "precision": 0.4111111111111111,
+      "recall": 0.6727272727272727,
+      "f1": 0.5103448275862069,
+      "pairs": 5995,
+      "independent": 72,
+      "mixed": 13,
+      "unrelated": 21
+    }
+  },
+  {
+    "removed": 8,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 203,
+      "precision": 0.35467980295566504,
+      "recall": 0.6545454545454545,
+      "f1": 0.46006389776357826,
+      "pairs": 5995,
+      "independent": 88,
+      "mixed": 14,
+      "unrelated": 29
+    }
+  },
+  {
+    "removed": 9,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 74,
+      "actual": 110,
+      "predicted": 198,
+      "precision": 0.37373737373737376,
+      "recall": 0.6727272727272727,
+      "f1": 0.4805194805194805,
+      "pairs": 5995,
+      "independent": 81,
+      "mixed": 18,
+      "unrelated": 25
+    }
+  },
+  {
+    "removed": 10,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 72,
+      "actual": 110,
+      "predicted": 198,
+      "precision": 0.36363636363636365,
+      "recall": 0.6545454545454545,
+      "f1": 0.4675324675324675,
+      "pairs": 5995,
+      "independent": 75,
+      "mixed": 18,
+      "unrelated": 33
+    }
+  },
+  {
+    "removed": 11,
+    "session": {
+      "n": 110,
+      "matrix": [
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          55,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": {
+        "Individual Bot": {
+          "tp": 55,
+          "actual": 55,
+          "predicted": 110,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "Coordinated Bot": {
+          "tp": 0,
+          "actual": 55,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0
+        }
+      },
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "abstention": 0.0,
+      "coverage": 1.0
+    },
+    "links": {
+      "tp": 68,
+      "actual": 110,
+      "predicted": 190,
+      "precision": 0.35789473684210527,
+      "recall": 0.6181818181818182,
+      "f1": 0.4533333333333333,
+      "pairs": 5995,
+      "independent": 90,
+      "mixed": 4,
+      "unrelated": 28
+    }
+  }
+]

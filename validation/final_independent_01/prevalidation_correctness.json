@@ -1,0 +1,19 @@
+{
+  "python_suite": {
+    "command": ".venv/bin/python -m unittest discover -s tests/research_engine -v",
+    "tests": 52,
+    "passed": 52,
+    "failed": 0,
+    "status": "passed"
+  },
+  "node_suite": {
+    "command": "npm test (sdk)",
+    "tests": 4,
+    "passed": 4,
+    "failed": 0,
+    "status": "passed"
+  },
+  "freeze_report": "validation/hybrid_refinement/PREVALIDATION_FREEZE_REPORT.json",
+  "production_enabled": false,
+  "final_collection_started_after_prevalidation": true
+}

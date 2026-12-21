@@ -1,0 +1,51 @@
+{
+  "routes": [
+    {
+      "route": "overview",
+      "title": "Security overview",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_overview.png"
+    },
+    {
+      "route": "sessions",
+      "title": "Live sessions",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_sessions.png"
+    },
+    {
+      "route": "detections",
+      "title": "Bot detection",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_detections.png"
+    },
+    {
+      "route": "coordination",
+      "title": "Coordination analysis",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_coordination.png"
+    },
+    {
+      "route": "fingerprints",
+      "title": "Behavioural fingerprints",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_fingerprints.png"
+    },
+    {
+      "route": "models",
+      "title": "Model evaluation",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_models.png"
+    },
+    {
+      "route": "performance",
+      "title": "System performance",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_performance.png"
+    },
+    {
+      "route": "dataset",
+      "title": "Dataset quality",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_dataset.png"
+    },
+    {
+      "route": "sdk",
+      "title": "SDK integration",
+      "screenshot": "/Users/kavindup/Projects/BotPrint/benchmarks/dashboard/live_sdk.png"
+    }
+  ],
+  "page_errors": [],
+  "request_failures": []
+}

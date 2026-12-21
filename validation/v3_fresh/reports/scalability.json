@@ -1,0 +1,36 @@
+{
+  "measurements": [
+    {
+      "sessions": 20,
+      "pairs": 190,
+      "feature_extraction_ms": 101.86091700052202
+    },
+    {
+      "sessions": 40,
+      "pairs": 780,
+      "feature_extraction_ms": 427.4675409997144
+    },
+    {
+      "sessions": 60,
+      "pairs": 1770,
+      "feature_extraction_ms": 976.5617499997461
+    },
+    {
+      "sessions": 80,
+      "pairs": 3160,
+      "feature_extraction_ms": 1742.6424579989543
+    },
+    {
+      "sessions": 100,
+      "pairs": 4950,
+      "feature_extraction_ms": 2715.2367499984393
+    },
+    {
+      "sessions": 120,
+      "pairs": 7140,
+      "feature_extraction_ms": 4297.608667000532
+    }
+  ],
+  "complexity": "O(n\u00b2)",
+  "candidate_pruning": "not enabled in this evaluation"
+}

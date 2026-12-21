@@ -1,0 +1,26 @@
+{
+  "fields": [
+    "session_id",
+    "true_class",
+    "profile",
+    "matched_pair_id",
+    "experimental_group_id",
+    "seed",
+    "checkpoints"
+  ],
+  "prediction_inputs": [
+    "overlap_fraction",
+    "click_alignment_25ms",
+    "click_alignment_50ms",
+    "click_alignment_100ms",
+    "keypress_alignment_50ms",
+    "keypress_alignment_100ms",
+    "click_lag_correlation",
+    "keypress_lag_correlation",
+    "relative_event_sequence_similarity",
+    "navigation_sequence_similarity",
+    "behavioural_distance_log",
+    "relative_click_timing_similarity"
+  ],
+  "ground_truth_in_features": false
+}

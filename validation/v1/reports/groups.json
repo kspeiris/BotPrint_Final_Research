@@ -1,0 +1,226 @@
+{
+  "candidates": [
+    {
+      "id": "candidate-0",
+      "size": 6,
+      "counts": {
+        "1": 3,
+        "7": 2
+      },
+      "purity": 0.5,
+      "merged": true
+    },
+    {
+      "id": "candidate-1",
+      "size": 4,
+      "counts": {
+        "8": 4
+      },
+      "purity": 1.0,
+      "merged": false
+    },
+    {
+      "id": "candidate-10",
+      "size": 5,
+      "counts": {
+        "5": 5
+      },
+      "purity": 1.0,
+      "merged": false
+    },
+    {
+      "id": "candidate-11",
+      "size": 2,
+      "counts": {},
+      "purity": 0.5,
+      "merged": false
+    },
+    {
+      "id": "candidate-12",
+      "size": 8,
+      "counts": {},
+      "purity": 0.125,
+      "merged": false
+    },
+    {
+      "id": "candidate-13",
+      "size": 3,
+      "counts": {},
+      "purity": 0.3333333333333333,
+      "merged": false
+    },
+    {
+      "id": "candidate-14",
+      "size": 6,
+      "counts": {},
+      "purity": 0.16666666666666666,
+      "merged": false
+    },
+    {
+      "id": "candidate-15",
+      "size": 4,
+      "counts": {},
+      "purity": 0.25,
+      "merged": false
+    },
+    {
+      "id": "candidate-16",
+      "size": 4,
+      "counts": {},
+      "purity": 0.25,
+      "merged": false
+    },
+    {
+      "id": "candidate-17",
+      "size": 5,
+      "counts": {
+        "3": 5
+      },
+      "purity": 1.0,
+      "merged": false
+    },
+    {
+      "id": "candidate-18",
+      "size": 6,
+      "counts": {
+        "4": 4
+      },
+      "purity": 0.6666666666666666,
+      "merged": false
+    },
+    {
+      "id": "candidate-19",
+      "size": 3,
+      "counts": {},
+      "purity": 0.3333333333333333,
+      "merged": false
+    },
+    {
+      "id": "candidate-2",
+      "size": 5,
+      "counts": {
+        "0": 1,
+        "6": 4
+      },
+      "purity": 0.8,
+      "merged": true
+    },
+    {
+      "id": "candidate-20",
+      "size": 2,
+      "counts": {},
+      "purity": 0.5,
+      "merged": false
+    },
+    {
+      "id": "candidate-21",
+      "size": 3,
+      "counts": {},
+      "purity": 0.3333333333333333,
+      "merged": false
+    },
+    {
+      "id": "candidate-22",
+      "size": 5,
+      "counts": {
+        "2": 4,
+        "8": 1
+      },
+      "purity": 0.8,
+      "merged": true
+    },
+    {
+      "id": "candidate-23",
+      "size": 2,
+      "counts": {},
+      "purity": 0.5,
+      "merged": false
+    },
+    {
+      "id": "candidate-24",
+      "size": 3,
+      "counts": {
+        "9": 3
+      },
+      "purity": 1.0,
+      "merged": false
+    },
+    {
+      "id": "candidate-3",
+      "size": 7,
+      "counts": {},
+      "purity": 0.14285714285714285,
+      "merged": false
+    },
+    {
+      "id": "candidate-4",
+      "size": 6,
+      "counts": {
+        "1": 2,
+        "7": 3
+      },
+      "purity": 0.5,
+      "merged": true
+    },
+    {
+      "id": "candidate-5",
+      "size": 6,
+      "counts": {
+        "2": 1,
+        "11": 5
+      },
+      "purity": 0.8333333333333334,
+      "merged": true
+    },
+    {
+      "id": "candidate-6",
+      "size": 3,
+      "counts": {},
+      "purity": 0.3333333333333333,
+      "merged": false
+    },
+    {
+      "id": "candidate-7",
+      "size": 3,
+      "counts": {},
+      "purity": 0.3333333333333333,
+      "merged": false
+    },
+    {
+      "id": "candidate-8",
+      "size": 4,
+      "counts": {
+        "10": 4
+      },
+      "purity": 1.0,
+      "merged": false
+    },
+    {
+      "id": "candidate-9",
+      "size": 6,
+      "counts": {
+        "0": 4,
+        "9": 2
+      },
+      "purity": 0.6666666666666666,
+      "merged": true
+    }
+  ],
+  "best_overlap": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "completeness": 0.8,
+  "missed": 0,
+  "merged": 6
+}

@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "workload": "v1",
+      "sessions": 20,
+      "pairs": 190,
+      "candidate_pairs": 33,
+      "median_total_feature_fusion_ms": 46.575541000493104
+    },
+    {
+      "workload": "v1",
+      "sessions": 40,
+      "pairs": 780,
+      "candidate_pairs": 67,
+      "median_total_feature_fusion_ms": 192.12070899811806
+    },
+    {
+      "workload": "v1",
+      "sessions": 60,
+      "pairs": 1770,
+      "candidate_pairs": 107,
+      "median_total_feature_fusion_ms": 444.8157920014637
+    },
+    {
+      "workload": "v1",
+      "sessions": 80,
+      "pairs": 3160,
+      "candidate_pairs": 143,
+      "median_total_feature_fusion_ms": 769.6388330004993
+    },
+    {
+      "workload": "v1",
+      "sessions": 100,
+      "pairs": 4950,
+      "candidate_pairs": 177,
+      "median_total_feature_fusion_ms": 1195.607083998766
+    },
+    {
+      "workload": "v1",
+      "sessions": 120,
+      "pairs": 7140,
+      "candidate_pairs": 217,
+      "median_total_feature_fusion_ms": 1733.305208999809
+    },
+    {
+      "workload": "fresh",
+      "sessions": 20,
+      "pairs": 190,
+      "candidate_pairs": 90,
+      "median_total_feature_fusion_ms": 52.653665999969235
+    },
+    {
+      "workload": "fresh",
+      "sessions": 40,
+      "pairs": 780,
+      "candidate_pairs": 179,
+      "median_total_feature_fusion_ms": 218.18179100228008
+    },
+    {
+      "workload": "fresh",
+      "sessions": 60,
+      "pairs": 1770,
+      "candidate_pairs": 268,
+      "median_total_feature_fusion_ms": 477.28170799746295
+    },
+    {
+      "workload": "fresh",
+      "sessions": 80,
+      "pairs": 3160,
+      "candidate_pairs": 358,
+      "median_total_feature_fusion_ms": 857.9807499991148
+    },
+    {
+      "workload": "fresh",
+      "sessions": 100,
+      "pairs": 4950,
+      "candidate_pairs": 448,
+      "median_total_feature_fusion_ms": 1323.288749998028
+    },
+    {
+      "workload": "fresh",
+      "sessions": 120,
+      "pairs": 7140,
+      "candidate_pairs": 534,
+      "median_total_feature_fusion_ms": 1930.9743750018242
+    }
+  ],
+  "candidate_method": "timestamp bucket index at 100 ms",
+  "production_enabled": false
+}

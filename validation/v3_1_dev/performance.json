@@ -1,0 +1,63 @@
+{
+  "measurements": [
+    {
+      "sessions": 20,
+      "pairs": 190,
+      "feature_extraction_ms": 275.094791999436,
+      "pair_scoring_ms": 0.556791999770212,
+      "graph_ms": 0.06816600034653675,
+      "peak_traced_feature_memory_bytes": 127784
+    },
+    {
+      "sessions": 40,
+      "pairs": 780,
+      "feature_extraction_ms": 1126.923584000906,
+      "pair_scoring_ms": 0.6030000004102476,
+      "graph_ms": 0.243875001615379,
+      "peak_traced_feature_memory_bytes": 547240
+    },
+    {
+      "sessions": 60,
+      "pairs": 1770,
+      "feature_extraction_ms": 2566.320874999292,
+      "pair_scoring_ms": 0.5482919987116475,
+      "graph_ms": 0.5769170002167812,
+      "peak_traced_feature_memory_bytes": 1255056
+    },
+    {
+      "sessions": 80,
+      "pairs": 3160,
+      "feature_extraction_ms": 4644.1461669983255,
+      "pair_scoring_ms": 0.6541250004374888,
+      "graph_ms": 1.0456670006533386,
+      "peak_traced_feature_memory_bytes": 2317608
+    },
+    {
+      "sessions": 100,
+      "pairs": 4950,
+      "feature_extraction_ms": 7345.976124999652,
+      "pair_scoring_ms": 0.8000409998203395,
+      "graph_ms": 1.586165999469813,
+      "peak_traced_feature_memory_bytes": 3700968
+    },
+    {
+      "sessions": 120,
+      "pairs": 7140,
+      "feature_extraction_ms": 10767.748666999978,
+      "pair_scoring_ms": 0.9165410010609776,
+      "graph_ms": 2.2427909989346517,
+      "peak_traced_feature_memory_bytes": 5388288
+    },
+    {
+      "sessions": 240,
+      "pairs": 28680,
+      "feature_extraction_ms": 40068.65783300054,
+      "pair_scoring_ms": 2.1914589997322764,
+      "graph_ms": 8.885790999556775,
+      "peak_traced_feature_memory_bytes": 22064112
+    }
+  ],
+  "complexity": "O(n\u00b2) pair generation with O(k log k) matching per event type",
+  "memory": "pair matrix scales with number of comparable session pairs",
+  "candidate_pruning": "not enabled"
+}

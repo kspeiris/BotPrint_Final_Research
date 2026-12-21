@@ -1,0 +1,5282 @@
+[
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970000,
+    "group": "0-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838461746.125,
+        "release": 1797838461746.129
+      },
+      {
+        "arrive": 1797838461825.633,
+        "release": 1797838461825.64
+      },
+      {
+        "arrive": 1797838461861.3472,
+        "release": 1797838461861.3499
+      },
+      {
+        "arrive": 1797838461903.2488,
+        "release": 1797838461903.253
+      },
+      {
+        "arrive": 1797838461963.1292,
+        "release": 1797838461963.134
+      }
+    ],
+    "sid": "0f3b728e-3b98-4926-a319-551bda8fa2a4",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0f3b728e-3b98-4926-a319-551bda8fa2a4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970001,
+    "group": "0-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838462314.136,
+        "release": 1797838462314.14
+      },
+      {
+        "arrive": 1797838462378.242,
+        "release": 1797838462378.2441
+      },
+      {
+        "arrive": 1797838462433.123,
+        "release": 1797838462433.129
+      },
+      {
+        "arrive": 1797838462465.7468,
+        "release": 1797838462465.75
+      },
+      {
+        "arrive": 1797838462537.498,
+        "release": 1797838462537.501
+      }
+    ],
+    "sid": "409df71e-5410-4795-a4cd-c7a95c540d57",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "409df71e-5410-4795-a4cd-c7a95c540d57",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970002,
+    "group": "0-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838463187.733,
+        "release": 1797838463187.745
+      },
+      {
+        "arrive": 1797838463270.405,
+        "release": 1797838463270.413
+      },
+      {
+        "arrive": 1797838463300.78,
+        "release": 1797838463300.788
+      },
+      {
+        "arrive": 1797838463371.899,
+        "release": 1797838463371.9082
+      },
+      {
+        "arrive": 1797838463402.1838,
+        "release": 1797838463402.192
+      }
+    ],
+    "sid": "65fb01c7-a55c-4d9c-8f63-657ecfb54f28",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "65fb01c7-a55c-4d9c-8f63-657ecfb54f28",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970003,
+    "group": "0-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838462422.221,
+        "release": 1797838462422.2239
+      },
+      {
+        "arrive": 1797838462487.152,
+        "release": 1797838462487.155
+      },
+      {
+        "arrive": 1797838462534.362,
+        "release": 1797838462534.365
+      },
+      {
+        "arrive": 1797838462591.159,
+        "release": 1797838462591.1628
+      },
+      {
+        "arrive": 1797838462655.189,
+        "release": 1797838462655.1921
+      }
+    ],
+    "sid": "68eb079d-383d-4cc3-8396-a993a1534f82",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "68eb079d-383d-4cc3-8396-a993a1534f82",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970004,
+    "group": "0-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838462397.621,
+        "release": 1797838462397.624
+      },
+      {
+        "arrive": 1797838462465.895,
+        "release": 1797838462465.896
+      },
+      {
+        "arrive": 1797838462503.691,
+        "release": 1797838462503.694
+      },
+      {
+        "arrive": 1797838462570.049,
+        "release": 1797838462570.0532
+      },
+      {
+        "arrive": 1797838462616.95,
+        "release": 1797838462616.9548
+      }
+    ],
+    "sid": "b33669cd-f677-4ad8-b979-c5d31b05ca86",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b33669cd-f677-4ad8-b979-c5d31b05ca86",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970000,
+    "group": "0-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838464088.7512,
+        "release": 1797838465282.031
+      },
+      {
+        "arrive": 1797838465363.252,
+        "release": 1797838465373.013
+      },
+      {
+        "arrive": 1797838465411.865,
+        "release": 1797838465418.601
+      },
+      {
+        "arrive": 1797838465455.5232,
+        "release": 1797838465472.1821
+      },
+      {
+        "arrive": 1797838465516.7092,
+        "release": 1797838465524.4758
+      }
+    ],
+    "sid": "efaa74f9-1c5d-4fe4-bd52-15500ff9fc82",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "efaa74f9-1c5d-4fe4-bd52-15500ff9fc82",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970001,
+    "group": "0-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838464690.975,
+        "release": 1797838465282.252
+      },
+      {
+        "arrive": 1797838465363.281,
+        "release": 1797838465373.0571
+      },
+      {
+        "arrive": 1797838465418.277,
+        "release": 1797838465418.3062
+      },
+      {
+        "arrive": 1797838465451.775,
+        "release": 1797838465472.061
+      },
+      {
+        "arrive": 1797838465524.0671,
+        "release": 1797838465524.1018
+      }
+    ],
+    "sid": "caacd71c-4b6e-4576-81dc-85da470008e7",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "caacd71c-4b6e-4576-81dc-85da470008e7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970002,
+    "group": "0-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838465051.388,
+        "release": 1797838465282.678
+      },
+      {
+        "arrive": 1797838465372.765,
+        "release": 1797838465372.793
+      },
+      {
+        "arrive": 1797838465402.929,
+        "release": 1797838465418.456
+      },
+      {
+        "arrive": 1797838465471.706,
+        "release": 1797838465472.394
+      },
+      {
+        "arrive": 1797838465504.0269,
+        "release": 1797838465524.3599
+      }
+    ],
+    "sid": "ba4ac6f1-a0f5-41d1-a325-beae574ecfc0",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ba4ac6f1-a0f5-41d1-a325-beae574ecfc0",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970003,
+    "group": "0-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838464792.937,
+        "release": 1797838465282.481
+      },
+      {
+        "arrive": 1797838465356.8398,
+        "release": 1797838465372.9521
+      },
+      {
+        "arrive": 1797838465404.8362,
+        "release": 1797838465418.514
+      },
+      {
+        "arrive": 1797838465461.4102,
+        "release": 1797838465472.291
+      },
+      {
+        "arrive": 1797838465523.425,
+        "release": 1797838465524.676
+      }
+    ],
+    "sid": "92013716-076b-4d45-9f4b-7f3ae6c108fe",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "92013716-076b-4d45-9f4b-7f3ae6c108fe",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 0,
+    "profile": "Fast",
+    "seed": 72942361970004,
+    "group": "0-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838465281.301,
+        "release": 1797838465281.4878
+      },
+      {
+        "arrive": 1797838465368.2612,
+        "release": 1797838465373.1042
+      },
+      {
+        "arrive": 1797838465408.0251,
+        "release": 1797838465418.56
+      },
+      {
+        "arrive": 1797838465471.764,
+        "release": 1797838465471.7969
+      },
+      {
+        "arrive": 1797838465517.7139,
+        "release": 1797838465524.5781
+      }
+    ],
+    "sid": "6f63ce97-14cc-492e-b654-8a93b83f3d58",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6f63ce97-14cc-492e-b654-8a93b83f3d58",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970005,
+    "group": "1-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838466295.361,
+        "release": 1797838466661.8188
+      },
+      {
+        "arrive": 1797838466882.51,
+        "release": 1797838466911.515
+      },
+      {
+        "arrive": 1797838466970.74,
+        "release": 1797838467133.3372
+      },
+      {
+        "arrive": 1797838467359.756,
+        "release": 1797838467375.928
+      },
+      {
+        "arrive": 1797838467598.869,
+        "release": 1797838467641.821
+      }
+    ],
+    "sid": "26209eba-31bf-43e4-9ada-6990a9b90954",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "26209eba-31bf-43e4-9ada-6990a9b90954",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970006,
+    "group": "1-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838466661.465,
+        "release": 1797838466661.529
+      },
+      {
+        "arrive": 1797838466820.416,
+        "release": 1797838466911.419
+      },
+      {
+        "arrive": 1797838467132.65,
+        "release": 1797838467132.759
+      },
+      {
+        "arrive": 1797838467310.1948,
+        "release": 1797838467375.5168
+      },
+      {
+        "arrive": 1797838467640.395,
+        "release": 1797838467640.5042
+      }
+    ],
+    "sid": "016e1f87-c29a-4bc5-a451-bed1b1e5da25",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "016e1f87-c29a-4bc5-a451-bed1b1e5da25",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970007,
+    "group": "1-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838466363.3972,
+        "release": 1797838466661.955
+      },
+      {
+        "arrive": 1797838466784.6,
+        "release": 1797838466911.356
+      },
+      {
+        "arrive": 1797838467040.9841,
+        "release": 1797838467133.7769
+      },
+      {
+        "arrive": 1797838467374.434,
+        "release": 1797838467374.521
+      },
+      {
+        "arrive": 1797838467593.997,
+        "release": 1797838467641.628
+      }
+    ],
+    "sid": "b64a0afc-cf31-4522-a5c4-5cd8c5d6571c",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b64a0afc-cf31-4522-a5c4-5cd8c5d6571c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970008,
+    "group": "1-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838466631.907,
+        "release": 1797838466662.157
+      },
+      {
+        "arrive": 1797838466860.781,
+        "release": 1797838466911.469
+      },
+      {
+        "arrive": 1797838467029.384,
+        "release": 1797838467133.665
+      },
+      {
+        "arrive": 1797838467321.91,
+        "release": 1797838467375.728
+      },
+      {
+        "arrive": 1797838467486.0952,
+        "release": 1797838467641.202
+      }
+    ],
+    "sid": "11df5b27-f79e-4b11-9a28-4441091d9aa7",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "11df5b27-f79e-4b11-9a28-4441091d9aa7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970009,
+    "group": "1-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838466385.269,
+        "release": 1797838466662.059
+      },
+      {
+        "arrive": 1797838466911.194,
+        "release": 1797838466911.21
+      },
+      {
+        "arrive": 1797838466977.7112,
+        "release": 1797838467133.539
+      },
+      {
+        "arrive": 1797838467192.676,
+        "release": 1797838467375.2908
+      },
+      {
+        "arrive": 1797838467531.411,
+        "release": 1797838467641.427
+      }
+    ],
+    "sid": "072b71b9-1eab-4f4a-b65a-8ce172dce346",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "072b71b9-1eab-4f4a-b65a-8ce172dce346",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970005,
+    "group": "1-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838468844.699,
+        "release": 1797838468844.703
+      },
+      {
+        "arrive": 1797838469062.751,
+        "release": 1797838469062.7578
+      },
+      {
+        "arrive": 1797838469119.274,
+        "release": 1797838469119.278
+      },
+      {
+        "arrive": 1797838469338.592,
+        "release": 1797838469338.5962
+      },
+      {
+        "arrive": 1797838469542.9958,
+        "release": 1797838469543.0022
+      }
+    ],
+    "sid": "b659ac35-a895-4f85-92eb-ce6e614c5517",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b659ac35-a895-4f85-92eb-ce6e614c5517",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970006,
+    "group": "1-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838469209.49,
+        "release": 1797838469209.494
+      },
+      {
+        "arrive": 1797838469367.914,
+        "release": 1797838469367.9192
+      },
+      {
+        "arrive": 1797838469582.772,
+        "release": 1797838469582.778
+      },
+      {
+        "arrive": 1797838469754.5989,
+        "release": 1797838469754.603
+      },
+      {
+        "arrive": 1797838469999.748,
+        "release": 1797838469999.753
+      }
+    ],
+    "sid": "f31ec40d-b2d7-4b62-819f-9645f1abc1ba",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f31ec40d-b2d7-4b62-819f-9645f1abc1ba",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970007,
+    "group": "1-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838468914.5972,
+        "release": 1797838468914.601
+      },
+      {
+        "arrive": 1797838469030.5222,
+        "release": 1797838469030.525
+      },
+      {
+        "arrive": 1797838469174.2668,
+        "release": 1797838469174.271
+      },
+      {
+        "arrive": 1797838469409.623,
+        "release": 1797838469409.629
+      },
+      {
+        "arrive": 1797838469603.424,
+        "release": 1797838469603.427
+      }
+    ],
+    "sid": "5f000abd-7a14-494f-ac08-9511ce365ec5",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "5f000abd-7a14-494f-ac08-9511ce365ec5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970008,
+    "group": "1-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838469184.4548,
+        "release": 1797838469184.46
+      },
+      {
+        "arrive": 1797838469375.28,
+        "release": 1797838469375.283
+      },
+      {
+        "arrive": 1797838469479.346,
+        "release": 1797838469479.353
+      },
+      {
+        "arrive": 1797838469667.209,
+        "release": 1797838469667.212
+      },
+      {
+        "arrive": 1797838469762.576,
+        "release": 1797838469762.5789
+      }
+    ],
+    "sid": "9eecfb50-dcca-4ec9-9c92-b4294231c88d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "9eecfb50-dcca-4ec9-9c92-b4294231c88d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 1,
+    "profile": "Random",
+    "seed": 72942361970009,
+    "group": "1-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838468937.2878,
+        "release": 1797838468937.293
+      },
+      {
+        "arrive": 1797838469158.3901,
+        "release": 1797838469158.393
+      },
+      {
+        "arrive": 1797838469229.395,
+        "release": 1797838469229.4001
+      },
+      {
+        "arrive": 1797838469286.795,
+        "release": 1797838469286.799
+      },
+      {
+        "arrive": 1797838469424.59,
+        "release": 1797838469424.595
+      }
+    ],
+    "sid": "47303897-9bc7-4e60-a3b4-7df895f25ace",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "47303897-9bc7-4e60-a3b4-7df895f25ace",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970010,
+    "group": "2-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838471727.749,
+        "release": 1797838471727.751
+      },
+      {
+        "arrive": 1797838472032.236,
+        "release": 1797838472032.238
+      },
+      {
+        "arrive": 1797838472245.527,
+        "release": 1797838472245.539
+      },
+      {
+        "arrive": 1797838472440.364,
+        "release": 1797838472440.369
+      },
+      {
+        "arrive": 1797838472641.73,
+        "release": 1797838472641.7332
+      }
+    ],
+    "sid": "ad78f815-881f-4a60-825e-9c2ceb000625",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ad78f815-881f-4a60-825e-9c2ceb000625",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970011,
+    "group": "2-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838471394.041,
+        "release": 1797838471394.059
+      },
+      {
+        "arrive": 1797838471712.429,
+        "release": 1797838471712.4412
+      },
+      {
+        "arrive": 1797838471951.4822,
+        "release": 1797838471951.4949
+      },
+      {
+        "arrive": 1797838472109.071,
+        "release": 1797838472109.074
+      },
+      {
+        "arrive": 1797838472376.548,
+        "release": 1797838472376.5498
+      }
+    ],
+    "sid": "98d3152f-4d7e-4206-8847-400b68d249ce",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "98d3152f-4d7e-4206-8847-400b68d249ce",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970012,
+    "group": "2-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838471815.057,
+        "release": 1797838471815.061
+      },
+      {
+        "arrive": 1797838471983.807,
+        "release": 1797838471983.812
+      },
+      {
+        "arrive": 1797838472125.492,
+        "release": 1797838472125.495
+      },
+      {
+        "arrive": 1797838472376.301,
+        "release": 1797838472376.3042
+      },
+      {
+        "arrive": 1797838472586.302,
+        "release": 1797838472586.3062
+      }
+    ],
+    "sid": "e4c87cea-32f7-4247-ab1f-0d7e096d2e75",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e4c87cea-32f7-4247-ab1f-0d7e096d2e75",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970013,
+    "group": "2-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838471727.384,
+        "release": 1797838471727.3909
+      },
+      {
+        "arrive": 1797838472031.574,
+        "release": 1797838472031.584
+      },
+      {
+        "arrive": 1797838472347.472,
+        "release": 1797838472347.48
+      },
+      {
+        "arrive": 1797838472599.293,
+        "release": 1797838472599.296
+      },
+      {
+        "arrive": 1797838472746.7012,
+        "release": 1797838472746.7039
+      }
+    ],
+    "sid": "c3d7000d-0ab1-4d49-baa1-f0d2ee802b62",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c3d7000d-0ab1-4d49-baa1-f0d2ee802b62",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970014,
+    "group": "2-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838471176.365,
+        "release": 1797838471176.373
+      },
+      {
+        "arrive": 1797838471401.254,
+        "release": 1797838471401.2642
+      },
+      {
+        "arrive": 1797838471713.008,
+        "release": 1797838471713.012
+      },
+      {
+        "arrive": 1797838471973.132,
+        "release": 1797838471973.136
+      },
+      {
+        "arrive": 1797838472276.278,
+        "release": 1797838472276.281
+      }
+    ],
+    "sid": "b4b956c0-525d-4943-8703-26edb2d4b0b5",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b4b956c0-525d-4943-8703-26edb2d4b0b5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970010,
+    "group": "2-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838474611.366,
+        "release": 1797838474700.0662
+      },
+      {
+        "arrive": 1797838475000.0562,
+        "release": 1797838475014.627
+      },
+      {
+        "arrive": 1797838475232.9731,
+        "release": 1797838475335.078
+      },
+      {
+        "arrive": 1797838475525.7468,
+        "release": 1797838475599.726
+      },
+      {
+        "arrive": 1797838475813.99,
+        "release": 1797838475914.5269
+      }
+    ],
+    "sid": "c8102744-d5f2-4a2a-b358-34740a479415",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c8102744-d5f2-4a2a-b358-34740a479415",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970011,
+    "group": "2-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838474277.423,
+        "release": 1797838474699.9832
+      },
+      {
+        "arrive": 1797838475012.792,
+        "release": 1797838475014.6912
+      },
+      {
+        "arrive": 1797838475247.44,
+        "release": 1797838475335.277
+      },
+      {
+        "arrive": 1797838475496.408,
+        "release": 1797838475599.501
+      },
+      {
+        "arrive": 1797838475882.598,
+        "release": 1797838475914.6602
+      }
+    ],
+    "sid": "dfef8a85-b4ee-4166-bdf9-c3e485083648",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "dfef8a85-b4ee-4166-bdf9-c3e485083648",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970012,
+    "group": "2-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838474699.681,
+        "release": 1797838474699.732
+      },
+      {
+        "arrive": 1797838474866.1838,
+        "release": 1797838475014.468
+      },
+      {
+        "arrive": 1797838475163.6438,
+        "release": 1797838475334.862
+      },
+      {
+        "arrive": 1797838475598.7368,
+        "release": 1797838475598.814
+      },
+      {
+        "arrive": 1797838475822.314,
+        "release": 1797838475914.5962
+      }
+    ],
+    "sid": "876f09ba-03bd-46e5-bd9e-0e1920e8e15d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "876f09ba-03bd-46e5-bd9e-0e1920e8e15d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970013,
+    "group": "2-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838474608.094,
+        "release": 1797838474700.0269
+      },
+      {
+        "arrive": 1797838475014.203,
+        "release": 1797838475014.229
+      },
+      {
+        "arrive": 1797838475334.1172,
+        "release": 1797838475334.2012
+      },
+      {
+        "arrive": 1797838475584.9111,
+        "release": 1797838475599.932
+      },
+      {
+        "arrive": 1797838475752.0378,
+        "release": 1797838475914.444
+      }
+    ],
+    "sid": "ee74b3de-0608-4606-9200-f929177e7f22",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ee74b3de-0608-4606-9200-f929177e7f22",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 2,
+    "profile": "Mimic",
+    "seed": 72942361970014,
+    "group": "2-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838474061.882,
+        "release": 1797838474699.916
+      },
+      {
+        "arrive": 1797838474935.1528,
+        "release": 1797838475014.5579
+      },
+      {
+        "arrive": 1797838475332.3142,
+        "release": 1797838475335.4639
+      },
+      {
+        "arrive": 1797838475587.03,
+        "release": 1797838475600.1301
+      },
+      {
+        "arrive": 1797838475914.263,
+        "release": 1797838475914.297
+      }
+    ],
+    "sid": "aba9767a-121b-4b54-92d0-6db0b65f6c26",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "aba9767a-121b-4b54-92d0-6db0b65f6c26",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970015,
+    "group": "3-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838477952.042,
+        "release": 1797838477952.127
+      },
+      {
+        "arrive": 1797838478016.2969,
+        "release": 1797838478050.295
+      },
+      {
+        "arrive": 1797838478119.642,
+        "release": 1797838478119.677
+      },
+      {
+        "arrive": 1797838478161.692,
+        "release": 1797838478189.155
+      },
+      {
+        "arrive": 1797838478254.916,
+        "release": 1797838478254.997
+      }
+    ],
+    "sid": "6244d1eb-e73c-4905-b061-e1afd4f95acf",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6244d1eb-e73c-4905-b061-e1afd4f95acf",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970016,
+    "group": "3-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838477945.388,
+        "release": 1797838477953.367
+      },
+      {
+        "arrive": 1797838478050.0742,
+        "release": 1797838478050.105
+      },
+      {
+        "arrive": 1797838478092.199,
+        "release": 1797838478120.122
+      },
+      {
+        "arrive": 1797838478167.905,
+        "release": 1797838478189.268
+      },
+      {
+        "arrive": 1797838478218.033,
+        "release": 1797838478255.4438
+      }
+    ],
+    "sid": "86e634cb-6dfe-4a1e-9476-8d2b34a07327",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "86e634cb-6dfe-4a1e-9476-8d2b34a07327",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970017,
+    "group": "3-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838477573.54,
+        "release": 1797838477952.971
+      },
+      {
+        "arrive": 1797838478044.658,
+        "release": 1797838478050.372
+      },
+      {
+        "arrive": 1797838478099.0862,
+        "release": 1797838478120.198
+      },
+      {
+        "arrive": 1797838478188.886,
+        "release": 1797838478188.9138
+      },
+      {
+        "arrive": 1797838478228.124,
+        "release": 1797838478255.761
+      }
+    ],
+    "sid": "8ea81a0c-f979-4a54-a4a8-79a605b5cbb7",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8ea81a0c-f979-4a54-a4a8-79a605b5cbb7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970018,
+    "group": "3-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838477596.905,
+        "release": 1797838477953.173
+      },
+      {
+        "arrive": 1797838478047.88,
+        "release": 1797838478050.493
+      },
+      {
+        "arrive": 1797838478083.4949,
+        "release": 1797838478119.917
+      },
+      {
+        "arrive": 1797838478187.34,
+        "release": 1797838478189.4321
+      },
+      {
+        "arrive": 1797838478218.622,
+        "release": 1797838478255.5562
+      }
+    ],
+    "sid": "fb0eeb27-0295-4c4a-99d9-9852c7bf8289",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fb0eeb27-0295-4c4a-99d9-9852c7bf8289",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970019,
+    "group": "3-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838477485.7139,
+        "release": 1797838477952.7449
+      },
+      {
+        "arrive": 1797838478047.6428,
+        "release": 1797838478050.435
+      },
+      {
+        "arrive": 1797838478090.637,
+        "release": 1797838478120.0269
+      },
+      {
+        "arrive": 1797838478187.318,
+        "release": 1797838478189.354
+      },
+      {
+        "arrive": 1797838478226.984,
+        "release": 1797838478255.6611
+      }
+    ],
+    "sid": "90b028c7-fafb-4a38-90ca-3bfe6bfae16b",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "90b028c7-fafb-4a38-90ca-3bfe6bfae16b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970015,
+    "group": "3-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838479461.7468,
+        "release": 1797838479461.751
+      },
+      {
+        "arrive": 1797838479515.1328,
+        "release": 1797838479515.136
+      },
+      {
+        "arrive": 1797838479603.084,
+        "release": 1797838479603.0862
+      },
+      {
+        "arrive": 1797838479661.723,
+        "release": 1797838479661.7258
+      },
+      {
+        "arrive": 1797838479719.988,
+        "release": 1797838479719.991
+      }
+    ],
+    "sid": "0df5b16e-aa17-432c-93e2-edde269925b8",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0df5b16e-aa17-432c-93e2-edde269925b8",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970016,
+    "group": "3-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838479462.819,
+        "release": 1797838479462.821
+      },
+      {
+        "arrive": 1797838479530.28,
+        "release": 1797838479530.282
+      },
+      {
+        "arrive": 1797838479585.638,
+        "release": 1797838479585.64
+      },
+      {
+        "arrive": 1797838479613.116,
+        "release": 1797838479613.118
+      },
+      {
+        "arrive": 1797838479646.466,
+        "release": 1797838479646.4692
+      }
+    ],
+    "sid": "916d692b-d2dd-483c-8195-94d1323133af",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "916d692b-d2dd-483c-8195-94d1323133af",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970017,
+    "group": "3-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838479082.0532,
+        "release": 1797838479082.057
+      },
+      {
+        "arrive": 1797838479142.2642,
+        "release": 1797838479142.2668
+      },
+      {
+        "arrive": 1797838479196.3809,
+        "release": 1797838479196.385
+      },
+      {
+        "arrive": 1797838479250.836,
+        "release": 1797838479250.84
+      },
+      {
+        "arrive": 1797838479290.914,
+        "release": 1797838479290.9172
+      }
+    ],
+    "sid": "93c5d5b3-6e52-4ad4-b6f5-c245fd206dd4",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "93c5d5b3-6e52-4ad4-b6f5-c245fd206dd4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970018,
+    "group": "3-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838479103.648,
+        "release": 1797838479103.6538
+      },
+      {
+        "arrive": 1797838479179.435,
+        "release": 1797838479179.438
+      },
+      {
+        "arrive": 1797838479213.783,
+        "release": 1797838479213.7852
+      },
+      {
+        "arrive": 1797838479266.901,
+        "release": 1797838479266.905
+      },
+      {
+        "arrive": 1797838479298.185,
+        "release": 1797838479298.188
+      }
+    ],
+    "sid": "cf3902fb-066f-4411-9615-76d8aa525682",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "cf3902fb-066f-4411-9615-76d8aa525682",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 3,
+    "profile": "Fast",
+    "seed": 72942361970019,
+    "group": "3-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838478995.594,
+        "release": 1797838478995.5981
+      },
+      {
+        "arrive": 1797838479063.277,
+        "release": 1797838479063.28
+      },
+      {
+        "arrive": 1797838479110.3381,
+        "release": 1797838479110.341
+      },
+      {
+        "arrive": 1797838479165.8,
+        "release": 1797838479165.803
+      },
+      {
+        "arrive": 1797838479204.197,
+        "release": 1797838479204.2
+      }
+    ],
+    "sid": "671219f9-8268-4beb-9061-3fa287d5ec80",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "671219f9-8268-4beb-9061-3fa287d5ec80",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970020,
+    "group": "4-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838480377.962,
+        "release": 1797838480377.969
+      },
+      {
+        "arrive": 1797838480585.486,
+        "release": 1797838480585.49
+      },
+      {
+        "arrive": 1797838480770.6812,
+        "release": 1797838480770.6848
+      },
+      {
+        "arrive": 1797838480956.8818,
+        "release": 1797838480956.8882
+      },
+      {
+        "arrive": 1797838481171.553,
+        "release": 1797838481171.5562
+      }
+    ],
+    "sid": "177e2533-affb-41f4-922b-a0d18a1a3f49",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "177e2533-affb-41f4-922b-a0d18a1a3f49",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970021,
+    "group": "4-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838480332.652,
+        "release": 1797838480332.657
+      },
+      {
+        "arrive": 1797838480557.3499,
+        "release": 1797838480557.355
+      },
+      {
+        "arrive": 1797838480641.127,
+        "release": 1797838480641.137
+      },
+      {
+        "arrive": 1797838480795.792,
+        "release": 1797838480795.794
+      },
+      {
+        "arrive": 1797838480850.937,
+        "release": 1797838480850.941
+      }
+    ],
+    "sid": "553f643a-a972-4371-b75c-ce951709471c",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "553f643a-a972-4371-b75c-ce951709471c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970022,
+    "group": "4-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838480254.003,
+        "release": 1797838480254.009
+      },
+      {
+        "arrive": 1797838480425.101,
+        "release": 1797838480425.1038
+      },
+      {
+        "arrive": 1797838480519.1108,
+        "release": 1797838480519.117
+      },
+      {
+        "arrive": 1797838480728.5398,
+        "release": 1797838480728.545
+      },
+      {
+        "arrive": 1797838480846.135,
+        "release": 1797838480846.14
+      }
+    ],
+    "sid": "1b506c03-9a2e-4a73-8652-8ae5edea5d89",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1b506c03-9a2e-4a73-8652-8ae5edea5d89",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970023,
+    "group": "4-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838480707.2378,
+        "release": 1797838480707.243
+      },
+      {
+        "arrive": 1797838480788.124,
+        "release": 1797838480788.127
+      },
+      {
+        "arrive": 1797838480978.9382,
+        "release": 1797838480978.9429
+      },
+      {
+        "arrive": 1797838481230.767,
+        "release": 1797838481230.77
+      },
+      {
+        "arrive": 1797838481416.3,
+        "release": 1797838481416.302
+      }
+    ],
+    "sid": "e4f969e5-7351-4832-bf2f-54c2c95a5e33",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e4f969e5-7351-4832-bf2f-54c2c95a5e33",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970024,
+    "group": "4-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838480688.439,
+        "release": 1797838480688.447
+      },
+      {
+        "arrive": 1797838480907.212,
+        "release": 1797838480907.218
+      },
+      {
+        "arrive": 1797838481122.424,
+        "release": 1797838481122.427
+      },
+      {
+        "arrive": 1797838481212.7202,
+        "release": 1797838481212.722
+      },
+      {
+        "arrive": 1797838481333.239,
+        "release": 1797838481333.243
+      }
+    ],
+    "sid": "dee0f563-5530-46d2-a1f8-6ec7073ac6c9",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "dee0f563-5530-46d2-a1f8-6ec7073ac6c9",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970020,
+    "group": "4-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838482481.139,
+        "release": 1797838482812.292
+      },
+      {
+        "arrive": 1797838483037.8,
+        "release": 1797838483044.926
+      },
+      {
+        "arrive": 1797838483241.929,
+        "release": 1797838483278.111
+      },
+      {
+        "arrive": 1797838483475.574,
+        "release": 1797838483534.209
+      },
+      {
+        "arrive": 1797838483758.509,
+        "release": 1797838483758.594
+      }
+    ],
+    "sid": "6b308bb1-f551-4bcc-aec8-cb948a5bebe3",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6b308bb1-f551-4bcc-aec8-cb948a5bebe3",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970021,
+    "group": "4-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838482439.1538,
+        "release": 1797838482812.0562
+      },
+      {
+        "arrive": 1797838483042.655,
+        "release": 1797838483045.118
+      },
+      {
+        "arrive": 1797838483146.977,
+        "release": 1797838483278.004
+      },
+      {
+        "arrive": 1797838483446.9172,
+        "release": 1797838483534.001
+      },
+      {
+        "arrive": 1797838483589.2878,
+        "release": 1797838483759.266
+      }
+    ],
+    "sid": "b6a87820-5ecb-43cd-a8a7-f0e2cb5f791f",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b6a87820-5ecb-43cd-a8a7-f0e2cb5f791f",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970022,
+    "group": "4-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838482362.482,
+        "release": 1797838482811.71
+      },
+      {
+        "arrive": 1797838482994.7368,
+        "release": 1797838483044.733
+      },
+      {
+        "arrive": 1797838483159.348,
+        "release": 1797838483278.065
+      },
+      {
+        "arrive": 1797838483497.063,
+        "release": 1797838483534.407
+      },
+      {
+        "arrive": 1797838483668.581,
+        "release": 1797838483759.69
+      }
+    ],
+    "sid": "ef6bcfc7-48c5-4697-9cc4-dfffa7ccaf61",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ef6bcfc7-48c5-4697-9cc4-dfffa7ccaf61",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970023,
+    "group": "4-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838482811.039,
+        "release": 1797838482811.1182
+      },
+      {
+        "arrive": 1797838482908.226,
+        "release": 1797838483044.5151
+      },
+      {
+        "arrive": 1797838483251.9512,
+        "release": 1797838483278.153
+      },
+      {
+        "arrive": 1797838483532.917,
+        "release": 1797838483533.0718
+      },
+      {
+        "arrive": 1797838483722.767,
+        "release": 1797838483759.8872
+      }
+    ],
+    "sid": "dbee85bd-1125-4ae8-9f0c-2bcce0003c35",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "dbee85bd-1125-4ae8-9f0c-2bcce0003c35",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 4,
+    "profile": "Random",
+    "seed": 72942361970024,
+    "group": "4-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838482797.3408,
+        "release": 1797838482812.499
+      },
+      {
+        "arrive": 1797838483043.787,
+        "release": 1797838483043.863
+      },
+      {
+        "arrive": 1797838483277.776,
+        "release": 1797838483277.812
+      },
+      {
+        "arrive": 1797838483382.646,
+        "release": 1797838483533.7642
+      },
+      {
+        "arrive": 1797838483655.6,
+        "release": 1797838483759.4932
+      }
+    ],
+    "sid": "e2d18a10-ec8c-41aa-ae61-393ad7c2eaa5",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e2d18a10-ec8c-41aa-ae61-393ad7c2eaa5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970025,
+    "group": "5-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838485716.4412,
+        "release": 1797838485716.534
+      },
+      {
+        "arrive": 1797838486001.139,
+        "release": 1797838486018.023
+      },
+      {
+        "arrive": 1797838486182.541,
+        "release": 1797838486275.4749
+      },
+      {
+        "arrive": 1797838486534.912,
+        "release": 1797838486580.4841
+      },
+      {
+        "arrive": 1797838486772.095,
+        "release": 1797838486892.7559
+      }
+    ],
+    "sid": "2ad8a6a8-b07e-492f-8fbe-41bf3719be16",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2ad8a6a8-b07e-492f-8fbe-41bf3719be16",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970026,
+    "group": "5-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838485645.691,
+        "release": 1797838485717.944
+      },
+      {
+        "arrive": 1797838485898.399,
+        "release": 1797838486017.801
+      },
+      {
+        "arrive": 1797838486181.508,
+        "release": 1797838486275.239
+      },
+      {
+        "arrive": 1797838486496.043,
+        "release": 1797838486580.09
+      },
+      {
+        "arrive": 1797838486830.132,
+        "release": 1797838486893.1829
+      }
+    ],
+    "sid": "5091ae6d-e22f-4e49-81e6-003d624cc6e2",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "5091ae6d-e22f-4e49-81e6-003d624cc6e2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970027,
+    "group": "5-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838485048.653,
+        "release": 1797838485717.222
+      },
+      {
+        "arrive": 1797838485932.758,
+        "release": 1797838486017.892
+      },
+      {
+        "arrive": 1797838486184.657,
+        "release": 1797838486275.677
+      },
+      {
+        "arrive": 1797838486460.9731,
+        "release": 1797838486579.873
+      },
+      {
+        "arrive": 1797838486840.051,
+        "release": 1797838486893.352
+      }
+    ],
+    "sid": "6b8bf26e-7821-44e1-af52-28f586c1540a",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6b8bf26e-7821-44e1-af52-28f586c1540a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970028,
+    "group": "5-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838485575.901,
+        "release": 1797838485717.653
+      },
+      {
+        "arrive": 1797838486017.521,
+        "release": 1797838486017.569
+      },
+      {
+        "arrive": 1797838486196.684,
+        "release": 1797838486275.872
+      },
+      {
+        "arrive": 1797838486579.123,
+        "release": 1797838486579.2158
+      },
+      {
+        "arrive": 1797838486892.064,
+        "release": 1797838486892.294
+      }
+    ],
+    "sid": "f8a0623c-b90f-4aff-8552-d37ba2b4edce",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f8a0623c-b90f-4aff-8552-d37ba2b4edce",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970029,
+    "group": "5-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838485213.895,
+        "release": 1797838485717.459
+      },
+      {
+        "arrive": 1797838485953.619,
+        "release": 1797838486017.96
+      },
+      {
+        "arrive": 1797838486274.452,
+        "release": 1797838486274.56
+      },
+      {
+        "arrive": 1797838486533.2878,
+        "release": 1797838486580.295
+      },
+      {
+        "arrive": 1797838486791.404,
+        "release": 1797838486892.958
+      }
+    ],
+    "sid": "c0619d67-f770-446c-86ea-619251703a58",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c0619d67-f770-446c-86ea-619251703a58",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970025,
+    "group": "5-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838489115.544,
+        "release": 1797838489115.5469
+      },
+      {
+        "arrive": 1797838489400.8882,
+        "release": 1797838489400.8928
+      },
+      {
+        "arrive": 1797838489562.567,
+        "release": 1797838489562.5688
+      },
+      {
+        "arrive": 1797838489813.207,
+        "release": 1797838489813.211
+      },
+      {
+        "arrive": 1797838489998.831,
+        "release": 1797838489998.834
+      }
+    ],
+    "sid": "75081613-36ac-4dcc-9c6e-a5159b23fd28",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "75081613-36ac-4dcc-9c6e-a5159b23fd28",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970026,
+    "group": "5-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838489039.435,
+        "release": 1797838489039.4392
+      },
+      {
+        "arrive": 1797838489197.012,
+        "release": 1797838489197.017
+      },
+      {
+        "arrive": 1797838489360.8152,
+        "release": 1797838489360.817
+      },
+      {
+        "arrive": 1797838489555.691,
+        "release": 1797838489555.696
+      },
+      {
+        "arrive": 1797838489789.9148,
+        "release": 1797838489789.919
+      }
+    ],
+    "sid": "ef5afde2-88cb-45bb-a184-64113554f1e6",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ef5afde2-88cb-45bb-a184-64113554f1e6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970027,
+    "group": "5-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838488444.204,
+        "release": 1797838488444.211
+      },
+      {
+        "arrive": 1797838488667.061,
+        "release": 1797838488667.0688
+      },
+      {
+        "arrive": 1797838488832.253,
+        "release": 1797838488832.2612
+      },
+      {
+        "arrive": 1797838489007.741,
+        "release": 1797838489007.748
+      },
+      {
+        "arrive": 1797838489251.3489,
+        "release": 1797838489251.354
+      }
+    ],
+    "sid": "75c1f2e3-3125-417a-81e9-04b538709519",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "75c1f2e3-3125-417a-81e9-04b538709519",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970028,
+    "group": "5-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838488974.935,
+        "release": 1797838488974.951
+      },
+      {
+        "arrive": 1797838489267.275,
+        "release": 1797838489267.279
+      },
+      {
+        "arrive": 1797838489444.657,
+        "release": 1797838489444.661
+      },
+      {
+        "arrive": 1797838489721.4111,
+        "release": 1797838489721.4148
+      },
+      {
+        "arrive": 1797838490016.637,
+        "release": 1797838490016.64
+      }
+    ],
+    "sid": "c2ad7d2a-6f4a-435b-82dd-60916d80093e",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c2ad7d2a-6f4a-435b-82dd-60916d80093e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 5,
+    "profile": "Mimic",
+    "seed": 72942361970029,
+    "group": "5-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838488608.5918,
+        "release": 1797838488608.607
+      },
+      {
+        "arrive": 1797838488836.9202,
+        "release": 1797838488836.929
+      },
+      {
+        "arrive": 1797838489089.068,
+        "release": 1797838489089.071
+      },
+      {
+        "arrive": 1797838489327.653,
+        "release": 1797838489327.658
+      },
+      {
+        "arrive": 1797838489517.185,
+        "release": 1797838489517.188
+      }
+    ],
+    "sid": "933381be-d06f-4f79-bbfc-769e575919ef",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "933381be-d06f-4f79-bbfc-769e575919ef",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970030,
+    "group": "6-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838491279.833,
+        "release": 1797838491279.836
+      },
+      {
+        "arrive": 1797838491334.902,
+        "release": 1797838491334.907
+      },
+      {
+        "arrive": 1797838491384.9531,
+        "release": 1797838491384.9558
+      },
+      {
+        "arrive": 1797838491453.821,
+        "release": 1797838491453.825
+      },
+      {
+        "arrive": 1797838491485.4668,
+        "release": 1797838491485.47
+      }
+    ],
+    "sid": "eb8a9284-f1ae-491c-8885-da24ab8b54f6",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "eb8a9284-f1ae-491c-8885-da24ab8b54f6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970031,
+    "group": "6-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838491719.313,
+        "release": 1797838491719.315
+      },
+      {
+        "arrive": 1797838491786.2559,
+        "release": 1797838491786.2568
+      },
+      {
+        "arrive": 1797838491812.4421,
+        "release": 1797838491812.4438
+      },
+      {
+        "arrive": 1797838491859.704,
+        "release": 1797838491859.7068
+      },
+      {
+        "arrive": 1797838491916.4229,
+        "release": 1797838491916.426
+      }
+    ],
+    "sid": "e682a470-be48-4d2e-82be-6e1df5bd5b15",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e682a470-be48-4d2e-82be-6e1df5bd5b15",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970032,
+    "group": "6-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838491717.471,
+        "release": 1797838491717.4731
+      },
+      {
+        "arrive": 1797838491786.088,
+        "release": 1797838491786.091
+      },
+      {
+        "arrive": 1797838491822.678,
+        "release": 1797838491822.6812
+      },
+      {
+        "arrive": 1797838491876.597,
+        "release": 1797838491876.6
+      },
+      {
+        "arrive": 1797838491946.084,
+        "release": 1797838491946.091
+      }
+    ],
+    "sid": "b44611e3-cf68-4327-b991-30712c707747",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b44611e3-cf68-4327-b991-30712c707747",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970033,
+    "group": "6-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838491445.719,
+        "release": 1797838491445.7222
+      },
+      {
+        "arrive": 1797838491512.573,
+        "release": 1797838491512.5781
+      },
+      {
+        "arrive": 1797838491557.3591,
+        "release": 1797838491557.3618
+      },
+      {
+        "arrive": 1797838491618.0999,
+        "release": 1797838491618.102
+      },
+      {
+        "arrive": 1797838491657.48,
+        "release": 1797838491657.4878
+      }
+    ],
+    "sid": "c42c9285-1956-4dde-ba30-bc30a5e33ce4",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c42c9285-1956-4dde-ba30-bc30a5e33ce4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970034,
+    "group": "6-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838491182.878,
+        "release": 1797838491182.885
+      },
+      {
+        "arrive": 1797838491241.261,
+        "release": 1797838491241.265
+      },
+      {
+        "arrive": 1797838491281.14,
+        "release": 1797838491281.143
+      },
+      {
+        "arrive": 1797838491348.0588,
+        "release": 1797838491348.062
+      },
+      {
+        "arrive": 1797838491393.8591,
+        "release": 1797838491393.86
+      }
+    ],
+    "sid": "43c0f88d-ff36-410e-b0fe-8fbf3445c012",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "43c0f88d-ff36-410e-b0fe-8fbf3445c012",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970030,
+    "group": "6-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838492516.8572,
+        "release": 1797838492953.86
+      },
+      {
+        "arrive": 1797838493020.662,
+        "release": 1797838493038.03
+      },
+      {
+        "arrive": 1797838493070.103,
+        "release": 1797838493077.123
+      },
+      {
+        "arrive": 1797838493138.767,
+        "release": 1797838493138.791
+      },
+      {
+        "arrive": 1797838493174.0989,
+        "release": 1797838493189.118
+      }
+    ],
+    "sid": "a7e2badf-3686-400d-a01c-287b5bb83ab9",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a7e2badf-3686-400d-a01c-287b5bb83ab9",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970031,
+    "group": "6-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838492953.4778,
+        "release": 1797838492953.511
+      },
+      {
+        "arrive": 1797838493037.808,
+        "release": 1797838493037.8308
+      },
+      {
+        "arrive": 1797838493066.989,
+        "release": 1797838493076.974
+      },
+      {
+        "arrive": 1797838493130.9492,
+        "release": 1797838493139.0159
+      },
+      {
+        "arrive": 1797838493187.942,
+        "release": 1797838493189.3901
+      }
+    ],
+    "sid": "9d23cebe-5ae8-4203-aeac-68baf4bd76b1",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "9d23cebe-5ae8-4203-aeac-68baf4bd76b1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970032,
+    "group": "6-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838492943.032,
+        "release": 1797838492954.006
+      },
+      {
+        "arrive": 1797838493037.7952,
+        "release": 1797838493038.231
+      },
+      {
+        "arrive": 1797838493076.332,
+        "release": 1797838493077.1782
+      },
+      {
+        "arrive": 1797838493130.989,
+        "release": 1797838493139.1318
+      },
+      {
+        "arrive": 1797838493188.8489,
+        "release": 1797838493188.8782
+      }
+    ],
+    "sid": "7d3d778b-da9d-4588-819d-9c051c5a8809",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "7d3d778b-da9d-4588-819d-9c051c5a8809",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970033,
+    "group": "6-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838492685.771,
+        "release": 1797838492953.937
+      },
+      {
+        "arrive": 1797838493031.399,
+        "release": 1797838493038.176
+      },
+      {
+        "arrive": 1797838493076.752,
+        "release": 1797838493076.779
+      },
+      {
+        "arrive": 1797838493134.156,
+        "release": 1797838493139.219
+      },
+      {
+        "arrive": 1797838493177.634,
+        "release": 1797838493189.228
+      }
+    ],
+    "sid": "046ece65-1449-4148-bd25-6c6b28900d88",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "046ece65-1449-4148-bd25-6c6b28900d88",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 6,
+    "profile": "Fast",
+    "seed": 72942361970034,
+    "group": "6-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838492420.8052,
+        "release": 1797838492953.751
+      },
+      {
+        "arrive": 1797838493027.678,
+        "release": 1797838493038.113
+      },
+      {
+        "arrive": 1797838493068.305,
+        "release": 1797838493077.059
+      },
+      {
+        "arrive": 1797838493134.177,
+        "release": 1797838493139.301
+      },
+      {
+        "arrive": 1797838493179.823,
+        "release": 1797838493189.312
+      }
+    ],
+    "sid": "efe1970d-6bab-41d9-9f8b-24c91c8cdc32",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "efe1970d-6bab-41d9-9f8b-24c91c8cdc32",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970035,
+    "group": "7-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838494518.5688,
+        "release": 1797838494518.6409
+      },
+      {
+        "arrive": 1797838494631.436,
+        "release": 1797838494795.243
+      },
+      {
+        "arrive": 1797838494989.783,
+        "release": 1797838495023.798
+      },
+      {
+        "arrive": 1797838495128.981,
+        "release": 1797838495265.727
+      },
+      {
+        "arrive": 1797838495511.432,
+        "release": 1797838495511.5981
+      }
+    ],
+    "sid": "a7e9fb13-c8d4-4d09-8f96-dba46b5dcf36",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a7e9fb13-c8d4-4d09-8f96-dba46b5dcf36",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970036,
+    "group": "7-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838494399.565,
+        "release": 1797838494519.6401
+      },
+      {
+        "arrive": 1797838494794.092,
+        "release": 1797838494794.2048
+      },
+      {
+        "arrive": 1797838494948.862,
+        "release": 1797838495023.6008
+      },
+      {
+        "arrive": 1797838495264.782,
+        "release": 1797838495264.856
+      },
+      {
+        "arrive": 1797838495382.154,
+        "release": 1797838495512.675
+      }
+    ],
+    "sid": "ec1fdf23-f4ea-44af-bb23-45651bd171f5",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ec1fdf23-f4ea-44af-bb23-45651bd171f5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970037,
+    "group": "7-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838494153.5308,
+        "release": 1797838494519.4219
+      },
+      {
+        "arrive": 1797838494653.186,
+        "release": 1797838494795.4539
+      },
+      {
+        "arrive": 1797838495004.8599,
+        "release": 1797838495023.872
+      },
+      {
+        "arrive": 1797838495098.986,
+        "release": 1797838495265.509
+      },
+      {
+        "arrive": 1797838495383.61,
+        "release": 1797838495512.8672
+      }
+    ],
+    "sid": "a8cf96ee-6abd-473f-912a-d868e27a5acc",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a8cf96ee-6abd-473f-912a-d868e27a5acc",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970038,
+    "group": "7-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838494121.553,
+        "release": 1797838494518.9739
+      },
+      {
+        "arrive": 1797838494611.456,
+        "release": 1797838494795.0168
+      },
+      {
+        "arrive": 1797838495023.28,
+        "release": 1797838495023.324
+      },
+      {
+        "arrive": 1797838495251.674,
+        "release": 1797838495266.1172
+      },
+      {
+        "arrive": 1797838495377.903,
+        "release": 1797838495512.256
+      }
+    ],
+    "sid": "73af4017-5954-4777-8de2-60a714470543",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "73af4017-5954-4777-8de2-60a714470543",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970039,
+    "group": "7-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838494504.631,
+        "release": 1797838494519.775
+      },
+      {
+        "arrive": 1797838494657.356,
+        "release": 1797838494795.6538
+      },
+      {
+        "arrive": 1797838494977.454,
+        "release": 1797838495023.714
+      },
+      {
+        "arrive": 1797838495149.386,
+        "release": 1797838495265.923
+      },
+      {
+        "arrive": 1797838495380.9312,
+        "release": 1797838495512.474
+      }
+    ],
+    "sid": "bed6f5e0-45b5-4575-b757-dd637a55d6aa",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bed6f5e0-45b5-4575-b757-dd637a55d6aa",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970035,
+    "group": "7-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838497195.0798,
+        "release": 1797838497195.084
+      },
+      {
+        "arrive": 1797838497298.439,
+        "release": 1797838497298.443
+      },
+      {
+        "arrive": 1797838497482.9849,
+        "release": 1797838497483.005
+      },
+      {
+        "arrive": 1797838497575.437,
+        "release": 1797838497575.4392
+      },
+      {
+        "arrive": 1797838497803.782,
+        "release": 1797838497803.784
+      }
+    ],
+    "sid": "5ac90882-c5ef-44c2-a0bb-5621b1075b22",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "5ac90882-c5ef-44c2-a0bb-5621b1075b22",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970036,
+    "group": "7-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838497055.1628,
+        "release": 1797838497055.173
+      },
+      {
+        "arrive": 1797838497310.709,
+        "release": 1797838497310.711
+      },
+      {
+        "arrive": 1797838497461.439,
+        "release": 1797838497461.441
+      },
+      {
+        "arrive": 1797838497713.8088,
+        "release": 1797838497713.815
+      },
+      {
+        "arrive": 1797838497828.218,
+        "release": 1797838497828.221
+      }
+    ],
+    "sid": "5ecbbf3a-663f-4b90-a2fe-3578e7cd5fc6",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "5ecbbf3a-663f-4b90-a2fe-3578e7cd5fc6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970037,
+    "group": "7-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838496811.343,
+        "release": 1797838496811.3489
+      },
+      {
+        "arrive": 1797838496919.367,
+        "release": 1797838496919.372
+      },
+      {
+        "arrive": 1797838497116.294,
+        "release": 1797838497116.2969
+      },
+      {
+        "arrive": 1797838497178.916,
+        "release": 1797838497178.9172
+      },
+      {
+        "arrive": 1797838497310.8381,
+        "release": 1797838497310.839
+      }
+    ],
+    "sid": "779f88db-46f0-4ff4-9367-37dbc94200a9",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "779f88db-46f0-4ff4-9367-37dbc94200a9",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970038,
+    "group": "7-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838496770.7761,
+        "release": 1797838496770.7898
+      },
+      {
+        "arrive": 1797838496864.9458,
+        "release": 1797838496864.949
+      },
+      {
+        "arrive": 1797838497103.0122,
+        "release": 1797838497103.0159
+      },
+      {
+        "arrive": 1797838497334.956,
+        "release": 1797838497334.961
+      },
+      {
+        "arrive": 1797838497439.233,
+        "release": 1797838497439.2378
+      }
+    ],
+    "sid": "3ab7a6e8-3b1f-43bb-8714-19f5e8307372",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "3ab7a6e8-3b1f-43bb-8714-19f5e8307372",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 7,
+    "profile": "Random",
+    "seed": 72942361970039,
+    "group": "7-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838497173.9038,
+        "release": 1797838497173.908
+      },
+      {
+        "arrive": 1797838497289.664,
+        "release": 1797838497289.6692
+      },
+      {
+        "arrive": 1797838497455.285,
+        "release": 1797838497455.288
+      },
+      {
+        "arrive": 1797838497561.4111,
+        "release": 1797838497561.4138
+      },
+      {
+        "arrive": 1797838497674.925,
+        "release": 1797838497674.929
+      }
+    ],
+    "sid": "a7475e9f-3084-452a-9191-b32377829a60",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a7475e9f-3084-452a-9191-b32377829a60",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970040,
+    "group": "8-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838499299.4712,
+        "release": 1797838499299.476
+      },
+      {
+        "arrive": 1797838499489.943,
+        "release": 1797838499489.948
+      },
+      {
+        "arrive": 1797838499723.304,
+        "release": 1797838499723.308
+      },
+      {
+        "arrive": 1797838500011.869,
+        "release": 1797838500011.875
+      },
+      {
+        "arrive": 1797838500277.1,
+        "release": 1797838500277.103
+      }
+    ],
+    "sid": "35259564-f4e2-4820-95d4-ed7cf28f1297",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "35259564-f4e2-4820-95d4-ed7cf28f1297",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970041,
+    "group": "8-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838499163.4639,
+        "release": 1797838499163.47
+      },
+      {
+        "arrive": 1797838499416.543,
+        "release": 1797838499416.547
+      },
+      {
+        "arrive": 1797838499604.713,
+        "release": 1797838499604.7139
+      },
+      {
+        "arrive": 1797838499865.428,
+        "release": 1797838499865.4312
+      },
+      {
+        "arrive": 1797838500064.1868,
+        "release": 1797838500064.19
+      }
+    ],
+    "sid": "6d2e26ec-4c98-4b72-886f-6587046e9a3d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6d2e26ec-4c98-4b72-886f-6587046e9a3d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970042,
+    "group": "8-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838499174.833,
+        "release": 1797838499174.839
+      },
+      {
+        "arrive": 1797838499480.034,
+        "release": 1797838499480.0452
+      },
+      {
+        "arrive": 1797838499637.96,
+        "release": 1797838499637.965
+      },
+      {
+        "arrive": 1797838499950.9602,
+        "release": 1797838499950.972
+      },
+      {
+        "arrive": 1797838500183.584,
+        "release": 1797838500183.5881
+      }
+    ],
+    "sid": "d5c126b7-2503-45e1-b435-ca84c509def7",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "d5c126b7-2503-45e1-b435-ca84c509def7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970043,
+    "group": "8-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838499261.0571,
+        "release": 1797838499261.0618
+      },
+      {
+        "arrive": 1797838499436.5288,
+        "release": 1797838499436.533
+      },
+      {
+        "arrive": 1797838499604.458,
+        "release": 1797838499604.4631
+      },
+      {
+        "arrive": 1797838499837.014,
+        "release": 1797838499837.021
+      },
+      {
+        "arrive": 1797838500029.211,
+        "release": 1797838500029.2139
+      }
+    ],
+    "sid": "e81d68bc-df5c-4ca3-9468-0e8bf2b0c2fd",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e81d68bc-df5c-4ca3-9468-0e8bf2b0c2fd",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970044,
+    "group": "8-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838498895.0122,
+        "release": 1797838498895.02
+      },
+      {
+        "arrive": 1797838499125.281,
+        "release": 1797838499125.2878
+      },
+      {
+        "arrive": 1797838499315.5881,
+        "release": 1797838499315.5908
+      },
+      {
+        "arrive": 1797838499534.3528,
+        "release": 1797838499534.361
+      },
+      {
+        "arrive": 1797838499850.604,
+        "release": 1797838499850.6082
+      }
+    ],
+    "sid": "81a2f94d-bc22-44d6-9051-b3448c2e648f",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "81a2f94d-bc22-44d6-9051-b3448c2e648f",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970040,
+    "group": "8-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838501990.478,
+        "release": 1797838501990.559
+      },
+      {
+        "arrive": 1797838502192.682,
+        "release": 1797838502317.0042
+      },
+      {
+        "arrive": 1797838502559.4182,
+        "release": 1797838502559.468
+      },
+      {
+        "arrive": 1797838502864.905,
+        "release": 1797838502887.0588
+      },
+      {
+        "arrive": 1797838503161.451,
+        "release": 1797838503202.179
+      }
+    ],
+    "sid": "99e0500d-87ca-4ce0-93c4-dda7eac73b84",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "99e0500d-87ca-4ce0-93c4-dda7eac73b84",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970041,
+    "group": "8-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838501873.4988,
+        "release": 1797838501991.376
+      },
+      {
+        "arrive": 1797838502252.042,
+        "release": 1797838502317.391
+      },
+      {
+        "arrive": 1797838502509.7852,
+        "release": 1797838502559.814
+      },
+      {
+        "arrive": 1797838502835.321,
+        "release": 1797838502886.869
+      },
+      {
+        "arrive": 1797838503098.905,
+        "release": 1797838503201.8071
+      }
+    ],
+    "sid": "03cf1e7b-8ffa-450b-ac2b-fd468475cc6d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "03cf1e7b-8ffa-450b-ac2b-fd468475cc6d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970042,
+    "group": "8-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838501873.7012,
+        "release": 1797838501991.5808
+      },
+      {
+        "arrive": 1797838502316.047,
+        "release": 1797838502316.2
+      },
+      {
+        "arrive": 1797838502474.351,
+        "release": 1797838502559.6538
+      },
+      {
+        "arrive": 1797838502885.738,
+        "release": 1797838502885.8198
+      },
+      {
+        "arrive": 1797838503116.429,
+        "release": 1797838503201.994
+      }
+    ],
+    "sid": "aa4faee7-7f90-4f89-8e09-f2c9ebb20a77",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "aa4faee7-7f90-4f89-8e09-f2c9ebb20a77",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970043,
+    "group": "8-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838501983.846,
+        "release": 1797838501991.765
+      },
+      {
+        "arrive": 1797838502184.7512,
+        "release": 1797838502316.782
+      },
+      {
+        "arrive": 1797838502491.253,
+        "release": 1797838502559.72
+      },
+      {
+        "arrive": 1797838502805.907,
+        "release": 1797838502886.6702
+      },
+      {
+        "arrive": 1797838503080.553,
+        "release": 1797838503201.597
+      }
+    ],
+    "sid": "4dbc1e42-d2a1-424a-b2f1-8d5143ded55d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4dbc1e42-d2a1-424a-b2f1-8d5143ded55d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 8,
+    "profile": "Mimic",
+    "seed": 72942361970044,
+    "group": "8-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838501607.319,
+        "release": 1797838501991.1418
+      },
+      {
+        "arrive": 1797838502226.69,
+        "release": 1797838502317.1992
+      },
+      {
+        "arrive": 1797838502500.75,
+        "release": 1797838502559.769
+      },
+      {
+        "arrive": 1797838502788.782,
+        "release": 1797838502886.433
+      },
+      {
+        "arrive": 1797838503200.996,
+        "release": 1797838503201.1038
+      }
+    ],
+    "sid": "335aa0d5-593f-404f-933a-55a9ee7c558f",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "335aa0d5-593f-404f-933a-55a9ee7c558f",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970045,
+    "group": "9-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838504551.594,
+        "release": 1797838505136.4722
+      },
+      {
+        "arrive": 1797838505217.241,
+        "release": 1797838505228.647
+      },
+      {
+        "arrive": 1797838505287.1501,
+        "release": 1797838505287.5972
+      },
+      {
+        "arrive": 1797838505314.5652,
+        "release": 1797838505336.414
+      },
+      {
+        "arrive": 1797838505379.0862,
+        "release": 1797838505385.744
+      }
+    ],
+    "sid": "fe2aeaed-b7a9-49ac-8da0-e04321da6d8d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fe2aeaed-b7a9-49ac-8da0-e04321da6d8d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970046,
+    "group": "9-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838505135.743,
+        "release": 1797838505135.8452
+      },
+      {
+        "arrive": 1797838505217.28,
+        "release": 1797838505228.729
+      },
+      {
+        "arrive": 1797838505273.946,
+        "release": 1797838505287.5488
+      },
+      {
+        "arrive": 1797838505318.491,
+        "release": 1797838505336.4758
+      },
+      {
+        "arrive": 1797838505368.405,
+        "release": 1797838505385.541
+      }
+    ],
+    "sid": "2961db07-3e57-4027-b127-94ee0150e6f5",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2961db07-3e57-4027-b127-94ee0150e6f5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970047,
+    "group": "9-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838504766.591,
+        "release": 1797838505136.705
+      },
+      {
+        "arrive": 1797838505217.292,
+        "release": 1797838505228.791
+      },
+      {
+        "arrive": 1797838505271.273,
+        "release": 1797838505287.497
+      },
+      {
+        "arrive": 1797838505336.111,
+        "release": 1797838505336.133
+      },
+      {
+        "arrive": 1797838505385.2952,
+        "release": 1797838505385.3389
+      }
+    ],
+    "sid": "27e9877f-fc93-4a57-8201-23a013346f6b",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "27e9877f-fc93-4a57-8201-23a013346f6b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970048,
+    "group": "9-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838504799.874,
+        "release": 1797838505136.9102
+      },
+      {
+        "arrive": 1797838505228.394,
+        "release": 1797838505228.844
+      },
+      {
+        "arrive": 1797838505270.98,
+        "release": 1797838505287.426
+      },
+      {
+        "arrive": 1797838505314.389,
+        "release": 1797838505336.332
+      },
+      {
+        "arrive": 1797838505379.116,
+        "release": 1797838505385.8071
+      }
+    ],
+    "sid": "c52ef0ff-c763-483f-b010-6fe4fcbf8dd4",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c52ef0ff-c763-483f-b010-6fe4fcbf8dd4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970049,
+    "group": "9-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838505076.696,
+        "release": 1797838505137.095
+      },
+      {
+        "arrive": 1797838505228.4219,
+        "release": 1797838505228.459
+      },
+      {
+        "arrive": 1797838505287.239,
+        "release": 1797838505287.258
+      },
+      {
+        "arrive": 1797838505327.0981,
+        "release": 1797838505336.53
+      },
+      {
+        "arrive": 1797838505373.684,
+        "release": 1797838505385.664
+      }
+    ],
+    "sid": "ceb94659-8503-41bb-9904-251d60daafcd",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ceb94659-8503-41bb-9904-251d60daafcd",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970045,
+    "group": "9-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838506059.272,
+        "release": 1797838506059.275
+      },
+      {
+        "arrive": 1797838506112.562,
+        "release": 1797838506112.569
+      },
+      {
+        "arrive": 1797838506183.243,
+        "release": 1797838506183.246
+      },
+      {
+        "arrive": 1797838506212.6238,
+        "release": 1797838506212.627
+      },
+      {
+        "arrive": 1797838506276.999,
+        "release": 1797838506277.001
+      }
+    ],
+    "sid": "8ac2ffec-4b76-4d10-b591-fed276844b03",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8ac2ffec-4b76-4d10-b591-fed276844b03",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970046,
+    "group": "9-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838506621.699,
+        "release": 1797838506621.702
+      },
+      {
+        "arrive": 1797838506680.1128,
+        "release": 1797838506680.116
+      },
+      {
+        "arrive": 1797838506737.321,
+        "release": 1797838506737.325
+      },
+      {
+        "arrive": 1797838506793.333,
+        "release": 1797838506793.3381
+      },
+      {
+        "arrive": 1797838506830.5222,
+        "release": 1797838506830.524
+      }
+    ],
+    "sid": "83e51cb7-34bd-4d2e-92cd-3697788a2c04",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "83e51cb7-34bd-4d2e-92cd-3697788a2c04",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970047,
+    "group": "9-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838506268.7832,
+        "release": 1797838506268.7869
+      },
+      {
+        "arrive": 1797838506330.729,
+        "release": 1797838506330.788
+      },
+      {
+        "arrive": 1797838506384.485,
+        "release": 1797838506384.488
+      },
+      {
+        "arrive": 1797838506448.719,
+        "release": 1797838506448.722
+      },
+      {
+        "arrive": 1797838506500.523,
+        "release": 1797838506500.524
+      }
+    ],
+    "sid": "26443851-201a-4aa3-a5fa-edd6e21c045b",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "26443851-201a-4aa3-a5fa-edd6e21c045b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 18,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970048,
+    "group": "9-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838506293.7642,
+        "release": 1797838506293.7678
+      },
+      {
+        "arrive": 1797838506358.6292,
+        "release": 1797838506358.6318
+      },
+      {
+        "arrive": 1797838506400.754,
+        "release": 1797838506400.7559
+      },
+      {
+        "arrive": 1797838506443.186,
+        "release": 1797838506443.19
+      },
+      {
+        "arrive": 1797838506500.4521,
+        "release": 1797838506500.4539
+      }
+    ],
+    "sid": "72f89b61-1f37-462e-8eed-79832e160d7b",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "72f89b61-1f37-462e-8eed-79832e160d7b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 9,
+    "profile": "Fast",
+    "seed": 72942361970049,
+    "group": "9-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838506587.6921,
+        "release": 1797838506587.695
+      },
+      {
+        "arrive": 1797838506658.514,
+        "release": 1797838506658.517
+      },
+      {
+        "arrive": 1797838506718.198,
+        "release": 1797838506718.2012
+      },
+      {
+        "arrive": 1797838506760.3909,
+        "release": 1797838506760.393
+      },
+      {
+        "arrive": 1797838506804.643,
+        "release": 1797838506804.645
+      }
+    ],
+    "sid": "f26bae1e-da15-4020-8726-0373c66998c1",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f26bae1e-da15-4020-8726-0373c66998c1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 17,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970050,
+    "group": "10-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838508108.348,
+        "release": 1797838508108.354
+      },
+      {
+        "arrive": 1797838508372.594,
+        "release": 1797838508372.597
+      },
+      {
+        "arrive": 1797838508457.582,
+        "release": 1797838508457.585
+      },
+      {
+        "arrive": 1797838508524.7659,
+        "release": 1797838508524.769
+      },
+      {
+        "arrive": 1797838508650.396,
+        "release": 1797838508650.4011
+      }
+    ],
+    "sid": "0c4c6a67-dafb-402e-bd5f-a91207966beb",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0c4c6a67-dafb-402e-bd5f-a91207966beb",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970051,
+    "group": "10-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838507881.16,
+        "release": 1797838507881.164
+      },
+      {
+        "arrive": 1797838508070.953,
+        "release": 1797838508070.956
+      },
+      {
+        "arrive": 1797838508207.6182,
+        "release": 1797838508207.62
+      },
+      {
+        "arrive": 1797838508325.773,
+        "release": 1797838508325.776
+      },
+      {
+        "arrive": 1797838508437.4102,
+        "release": 1797838508437.412
+      }
+    ],
+    "sid": "04f22480-8242-4168-ac2e-9b3f50a50d70",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "04f22480-8242-4168-ac2e-9b3f50a50d70",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970052,
+    "group": "10-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838507527.811,
+        "release": 1797838507527.826
+      },
+      {
+        "arrive": 1797838507695.1428,
+        "release": 1797838507695.152
+      },
+      {
+        "arrive": 1797838507793.008,
+        "release": 1797838507793.017
+      },
+      {
+        "arrive": 1797838507947.5872,
+        "release": 1797838507947.5908
+      },
+      {
+        "arrive": 1797838508032.774,
+        "release": 1797838508032.7869
+      }
+    ],
+    "sid": "ea3dad50-a8a7-42cd-b659-69a56312a02f",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ea3dad50-a8a7-42cd-b659-69a56312a02f",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970053,
+    "group": "10-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838507814.794,
+        "release": 1797838507814.806
+      },
+      {
+        "arrive": 1797838508059.55,
+        "release": 1797838508059.554
+      },
+      {
+        "arrive": 1797838508275.441,
+        "release": 1797838508275.4438
+      },
+      {
+        "arrive": 1797838508436.199,
+        "release": 1797838508436.2031
+      },
+      {
+        "arrive": 1797838508661.227,
+        "release": 1797838508661.229
+      }
+    ],
+    "sid": "89b9099e-306a-4e70-8bdc-fe27932a9957",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "89b9099e-306a-4e70-8bdc-fe27932a9957",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970054,
+    "group": "10-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838507881.744,
+        "release": 1797838507881.7468
+      },
+      {
+        "arrive": 1797838508088.415,
+        "release": 1797838508088.418
+      },
+      {
+        "arrive": 1797838508188.771,
+        "release": 1797838508188.775
+      },
+      {
+        "arrive": 1797838508283.631,
+        "release": 1797838508283.6328
+      },
+      {
+        "arrive": 1797838508398.7258,
+        "release": 1797838508398.73
+      }
+    ],
+    "sid": "461736ef-4877-4b8f-8069-5ba22f8555db",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "461736ef-4877-4b8f-8069-5ba22f8555db",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970050,
+    "group": "10-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838510405.73,
+        "release": 1797838510405.826
+      },
+      {
+        "arrive": 1797838510694.0212,
+        "release": 1797838510694.048
+      },
+      {
+        "arrive": 1797838510794.893,
+        "release": 1797838510911.824
+      },
+      {
+        "arrive": 1797838510997.481,
+        "release": 1797838511093.228
+      },
+      {
+        "arrive": 1797838511222.509,
+        "release": 1797838511335.621
+      }
+    ],
+    "sid": "533e45be-44d2-42a0-8241-addc1dc0e9d1",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "533e45be-44d2-42a0-8241-addc1dc0e9d1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970051,
+    "group": "10-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838510176.532,
+        "release": 1797838510406.873
+      },
+      {
+        "arrive": 1797838510608.611,
+        "release": 1797838510694.378
+      },
+      {
+        "arrive": 1797838510843.333,
+        "release": 1797838510912.227
+      },
+      {
+        "arrive": 1797838511049.716,
+        "release": 1797838511093.66
+      },
+      {
+        "arrive": 1797838511228.4329,
+        "release": 1797838511335.82
+      }
+    ],
+    "sid": "103cfc3c-ebea-4baf-b9fc-735ab6d2a6d6",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "103cfc3c-ebea-4baf-b9fc-735ab6d2a6d6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970052,
+    "group": "10-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838509820.352,
+        "release": 1797838510406.444
+      },
+      {
+        "arrive": 1797838510581.346,
+        "release": 1797838510694.2852
+      },
+      {
+        "arrive": 1797838510794.778,
+        "release": 1797838510911.596
+      },
+      {
+        "arrive": 1797838511061.933,
+        "release": 1797838511093.874
+      },
+      {
+        "arrive": 1797838511188.4548,
+        "release": 1797838511335.18
+      }
+    ],
+    "sid": "57d34884-872d-4f9e-9ff7-7a0172b8300a",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "57d34884-872d-4f9e-9ff7-7a0172b8300a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970053,
+    "group": "10-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838510113.335,
+        "release": 1797838510406.6702
+      },
+      {
+        "arrive": 1797838510663.1282,
+        "release": 1797838510694.518
+      },
+      {
+        "arrive": 1797838510910.815,
+        "release": 1797838510910.91
+      },
+      {
+        "arrive": 1797838511092.471,
+        "release": 1797838511092.555
+      },
+      {
+        "arrive": 1797838511334.392,
+        "release": 1797838511334.506
+      }
+    ],
+    "sid": "276e4126-4ba8-4c80-8668-0207497eb381",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "276e4126-4ba8-4c80-8668-0207497eb381",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 10,
+    "profile": "Random",
+    "seed": 72942361970054,
+    "group": "10-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838510180.4429,
+        "release": 1797838510407.0662
+      },
+      {
+        "arrive": 1797838510626.724,
+        "release": 1797838510694.452
+      },
+      {
+        "arrive": 1797838510807.9612,
+        "release": 1797838510912.031
+      },
+      {
+        "arrive": 1797838511025.3472,
+        "release": 1797838511093.455
+      },
+      {
+        "arrive": 1797838511222.1309,
+        "release": 1797838511335.413
+      }
+    ],
+    "sid": "9287f0f6-4cd9-42ba-9bbf-eb8ea21ecdd2",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "9287f0f6-4cd9-42ba-9bbf-eb8ea21ecdd2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970055,
+    "group": "11-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838512712.551,
+        "release": 1797838513141.4421
+      },
+      {
+        "arrive": 1797838513431.321,
+        "release": 1797838513431.357
+      },
+      {
+        "arrive": 1797838513607.172,
+        "release": 1797838513801.917
+      },
+      {
+        "arrive": 1797838514096.276,
+        "release": 1797838514122.081
+      },
+      {
+        "arrive": 1797838514345.292,
+        "release": 1797838514385.659
+      }
+    ],
+    "sid": "45726d94-706e-41de-ba78-76dd8bf06dea",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "45726d94-706e-41de-ba78-76dd8bf06dea",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970056,
+    "group": "11-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838513140.353,
+        "release": 1797838513140.4749
+      },
+      {
+        "arrive": 1797838513425.716,
+        "release": 1797838513431.695
+      },
+      {
+        "arrive": 1797838513613.991,
+        "release": 1797838513802.1592
+      },
+      {
+        "arrive": 1797838514120.632,
+        "release": 1797838514120.717
+      },
+      {
+        "arrive": 1797838514357.776,
+        "release": 1797838514385.7778
+      }
+    ],
+    "sid": "98ac5f91-3832-4945-a6f6-95ac866b56d2",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "98ac5f91-3832-4945-a6f6-95ac866b56d2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970057,
+    "group": "11-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838512917.497,
+        "release": 1797838513141.855
+      },
+      {
+        "arrive": 1797838513406.198,
+        "release": 1797838513431.6511
+      },
+      {
+        "arrive": 1797838513700.3909,
+        "release": 1797838513802.371
+      },
+      {
+        "arrive": 1797838513978.329,
+        "release": 1797838514121.671
+      },
+      {
+        "arrive": 1797838514352.4631,
+        "release": 1797838514385.7222
+      }
+    ],
+    "sid": "a86f3bd8-ea4b-42d6-9115-0ac0ba923b2b",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a86f3bd8-ea4b-42d6-9115-0ac0ba923b2b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970058,
+    "group": "11-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838512698.341,
+        "release": 1797838513141.194
+      },
+      {
+        "arrive": 1797838513352.38,
+        "release": 1797838513431.531
+      },
+      {
+        "arrive": 1797838513704.268,
+        "release": 1797838513802.573
+      },
+      {
+        "arrive": 1797838513951.8772,
+        "release": 1797838514121.4001
+      },
+      {
+        "arrive": 1797838514327.416,
+        "release": 1797838514385.583
+      }
+    ],
+    "sid": "e639595b-b8e4-4693-a271-acd10c845d62",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e639595b-b8e4-4693-a271-acd10c845d62",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970059,
+    "group": "11-1",
+    "sync": 1,
+    "mechanism": "five-party barrier",
+    "truth": "Coordinated Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838512791.179,
+        "release": 1797838513141.6519
+      },
+      {
+        "arrive": 1797838513355.005,
+        "release": 1797838513431.6
+      },
+      {
+        "arrive": 1797838513801.257,
+        "release": 1797838513801.354
+      },
+      {
+        "arrive": 1797838513995.5552,
+        "release": 1797838514121.8838
+      },
+      {
+        "arrive": 1797838514385.4011,
+        "release": 1797838514385.4358
+      }
+    ],
+    "sid": "0c626dd6-6d24-4b10-916d-3d4e9fb788d4",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0c626dd6-6d24-4b10-916d-3d4e9fb788d4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970055,
+    "group": "11-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838515994.115,
+        "release": 1797838515994.1199
+      },
+      {
+        "arrive": 1797838516262.2678,
+        "release": 1797838516262.272
+      },
+      {
+        "arrive": 1797838516439.019,
+        "release": 1797838516439.025
+      },
+      {
+        "arrive": 1797838516727.415,
+        "release": 1797838516727.417
+      },
+      {
+        "arrive": 1797838516938.4949,
+        "release": 1797838516938.499
+      }
+    ],
+    "sid": "ac724f59-12cb-4044-9c5d-f158ae51ec53",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ac724f59-12cb-4044-9c5d-f158ae51ec53",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970056,
+    "group": "11-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838516420.291,
+        "release": 1797838516420.306
+      },
+      {
+        "arrive": 1797838516689.3801,
+        "release": 1797838516689.385
+      },
+      {
+        "arrive": 1797838516859.946,
+        "release": 1797838516859.949
+      },
+      {
+        "arrive": 1797838517184.8708,
+        "release": 1797838517184.875
+      },
+      {
+        "arrive": 1797838517399.667,
+        "release": 1797838517399.6711
+      }
+    ],
+    "sid": "07b5c692-7c12-428b-82d5-baf97c04960d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "07b5c692-7c12-428b-82d5-baf97c04960d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970057,
+    "group": "11-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838516198.557,
+        "release": 1797838516198.562
+      },
+      {
+        "arrive": 1797838516453.429,
+        "release": 1797838516453.433
+      },
+      {
+        "arrive": 1797838516715.508,
+        "release": 1797838516715.511
+      },
+      {
+        "arrive": 1797838516875.9968,
+        "release": 1797838516876.0
+      },
+      {
+        "arrive": 1797838517078.933,
+        "release": 1797838517078.937
+      }
+    ],
+    "sid": "71484dfb-17e8-49c8-9e40-a59affe2ac01",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "71484dfb-17e8-49c8-9e40-a59affe2ac01",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970058,
+    "group": "11-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838515980.195,
+        "release": 1797838515980.2031
+      },
+      {
+        "arrive": 1797838516183.306,
+        "release": 1797838516183.3118
+      },
+      {
+        "arrive": 1797838516458.833,
+        "release": 1797838516458.835
+      },
+      {
+        "arrive": 1797838516584.171,
+        "release": 1797838516584.178
+      },
+      {
+        "arrive": 1797838516773.211,
+        "release": 1797838516773.215
+      }
+    ],
+    "sid": "b522cf36-c37a-49e2-9bbf-8b92cf46550d",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b522cf36-c37a-49e2-9bbf-8b92cf46550d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "pair": 11,
+    "profile": "Mimic",
+    "seed": 72942361970059,
+    "group": "11-0",
+    "sync": 0,
+    "mechanism": "independent",
+    "truth": "Individual Bot",
+    "status": "finished",
+    "checkpoints": [
+      {
+        "arrive": 1797838516075.663,
+        "release": 1797838516075.668
+      },
+      {
+        "arrive": 1797838516268.684,
+        "release": 1797838516268.687
+      },
+      {
+        "arrive": 1797838516633.3618,
+        "release": 1797838516633.367
+      },
+      {
+        "arrive": 1797838516827.726,
+        "release": 1797838516827.73
+      },
+      {
+        "arrive": 1797838517079.102,
+        "release": 1797838517079.103
+      }
+    ],
+    "sid": "a0385da2-9d4c-49a2-a22b-bcc97d6cec30",
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a0385da2-9d4c-49a2-a22b-bcc97d6cec30",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  }
+]

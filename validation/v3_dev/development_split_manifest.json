@@ -1,0 +1,1194 @@
+{
+  "splitter": "StratifiedGroupKFold",
+  "folds": [
+    {
+      "fold": 1,
+      "train_pairs": [
+        "0",
+        "1",
+        "10",
+        "11",
+        "2",
+        "3",
+        "4",
+        "7",
+        "9"
+      ],
+      "test_pairs": [
+        "5",
+        "6",
+        "8"
+      ],
+      "models": {
+        "temporal": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "macro_f1": 0.9911852317169547,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation"
+          ]
+        },
+        "behavioural": {
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365,
+          "macro_f1": 0.6073500967117988,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              300,
+              105
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.25925925925925924,
+          "false_negative_rate": 0.0,
+          "features": [
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        },
+        "combined": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "macro_f1": 0.9911852317169547,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation",
+            "relative_event_sequence_similarity",
+            "navigation_sequence_similarity",
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        }
+      },
+      "combined_groups": {
+        "edges": 21,
+        "groups": [
+          5,
+          2,
+          4,
+          5
+        ],
+        "co_membership": {
+          "precision": 0.9629629629629629,
+          "recall": 0.8666666666666667,
+          "f1": 0.9122807017543859,
+          "macro_f1": 0.9530653201268855,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              4,
+              26
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.13333333333333333
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "train_pairs": [
+        "10",
+        "11",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_pairs": [
+        "0",
+        "1",
+        "2"
+      ],
+      "models": {
+        "temporal": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "macro_f1": 0.9911852317169547,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation"
+          ]
+        },
+        "behavioural": {
+          "precision": 0.49056603773584906,
+          "recall": 0.8666666666666667,
+          "f1": 0.6265060240963856,
+          "macro_f1": 0.7935579675755118,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              378,
+              27
+            ],
+            [
+              4,
+              26
+            ]
+          ],
+          "false_positive_rate": 0.06666666666666667,
+          "false_negative_rate": 0.13333333333333333,
+          "features": [
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        },
+        "combined": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "macro_f1": 0.9911852317169547,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation",
+            "relative_event_sequence_similarity",
+            "navigation_sequence_similarity",
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        }
+      },
+      "combined_groups": {
+        "edges": 19,
+        "groups": [
+          2,
+          5,
+          5,
+          5
+        ],
+        "co_membership": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492,
+          "macro_f1": 0.9911852317169547,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.0
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "train_pairs": [
+        "0",
+        "1",
+        "11",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "test_pairs": [
+        "10",
+        "7",
+        "9"
+      ],
+      "models": {
+        "temporal": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "macro_f1": 0.9826333439795593,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation"
+          ]
+        },
+        "behavioural": {
+          "precision": 0.3225806451612903,
+          "recall": 1.0,
+          "f1": 0.4878048780487805,
+          "macro_f1": 0.701733764325595,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              342,
+              63
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.15555555555555556,
+          "false_negative_rate": 0.0,
+          "features": [
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        },
+        "combined": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "macro_f1": 0.9826333439795593,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation",
+            "relative_event_sequence_similarity",
+            "navigation_sequence_similarity",
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        }
+      },
+      "combined_groups": {
+        "edges": 21,
+        "groups": [
+          5,
+          4,
+          2,
+          2,
+          5
+        ],
+        "co_membership": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8666666666666667,
+          "f1": 0.896551724137931,
+          "macro_f1": 0.9445812807881773,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              4,
+              26
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.13333333333333333
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "train_pairs": [
+        "0",
+        "1",
+        "10",
+        "2",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "test_pairs": [
+        "11",
+        "3",
+        "4"
+      ],
+      "models": {
+        "temporal": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "macro_f1": 0.9826333439795593,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation"
+          ]
+        },
+        "behavioural": {
+          "precision": 0.9629629629629629,
+          "recall": 0.8666666666666667,
+          "f1": 0.9122807017543859,
+          "macro_f1": 0.9530653201268855,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              404,
+              1
+            ],
+            [
+              4,
+              26
+            ]
+          ],
+          "false_positive_rate": 0.0024691358024691358,
+          "false_negative_rate": 0.13333333333333333,
+          "features": [
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        },
+        "combined": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.967741935483871,
+          "macro_f1": 0.9826333439795593,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.0,
+          "features": [
+            "overlap_fraction",
+            "click_alignment_25ms",
+            "click_alignment_50ms",
+            "click_alignment_100ms",
+            "keypress_alignment_50ms",
+            "keypress_alignment_100ms",
+            "click_lag_correlation",
+            "keypress_lag_correlation",
+            "relative_event_sequence_similarity",
+            "navigation_sequence_similarity",
+            "behavioural_distance_log",
+            "relative_click_timing_similarity"
+          ]
+        }
+      },
+      "combined_groups": {
+        "edges": 20,
+        "groups": [
+          4,
+          2,
+          2,
+          5,
+          5
+        ],
+        "co_membership": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8666666666666667,
+          "f1": 0.896551724137931,
+          "macro_f1": 0.9445812807881773,
+          "support": [
+            405,
+            30
+          ],
+          "confusion_matrix": [
+            [
+              403,
+              2
+            ],
+            [
+              4,
+              26
+            ]
+          ],
+          "false_positive_rate": 0.0049382716049382715,
+          "false_negative_rate": 0.13333333333333333
+        }
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "SessionId": "0f3b728e-3b98-4926-a319-551bda8fa2a4",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "409df71e-5410-4795-a4cd-c7a95c540d57",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "65fb01c7-a55c-4d9c-8f63-657ecfb54f28",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "68eb079d-383d-4cc3-8396-a993a1534f82",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "b33669cd-f677-4ad8-b979-c5d31b05ca86",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "efaa74f9-1c5d-4fe4-bd52-15500ff9fc82",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "caacd71c-4b6e-4576-81dc-85da470008e7",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "ba4ac6f1-a0f5-41d1-a325-beae574ecfc0",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "92013716-076b-4d45-9f4b-7f3ae6c108fe",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "6f63ce97-14cc-492e-b654-8a93b83f3d58",
+      "development_pair": "0",
+      "fold_group": "0"
+    },
+    {
+      "SessionId": "26209eba-31bf-43e4-9ada-6990a9b90954",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "016e1f87-c29a-4bc5-a451-bed1b1e5da25",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "b64a0afc-cf31-4522-a5c4-5cd8c5d6571c",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "11df5b27-f79e-4b11-9a28-4441091d9aa7",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "072b71b9-1eab-4f4a-b65a-8ce172dce346",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "b659ac35-a895-4f85-92eb-ce6e614c5517",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "f31ec40d-b2d7-4b62-819f-9645f1abc1ba",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "5f000abd-7a14-494f-ac08-9511ce365ec5",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "9eecfb50-dcca-4ec9-9c92-b4294231c88d",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "47303897-9bc7-4e60-a3b4-7df895f25ace",
+      "development_pair": "1",
+      "fold_group": "1"
+    },
+    {
+      "SessionId": "ad78f815-881f-4a60-825e-9c2ceb000625",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "98d3152f-4d7e-4206-8847-400b68d249ce",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "e4c87cea-32f7-4247-ab1f-0d7e096d2e75",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "c3d7000d-0ab1-4d49-baa1-f0d2ee802b62",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "b4b956c0-525d-4943-8703-26edb2d4b0b5",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "c8102744-d5f2-4a2a-b358-34740a479415",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "dfef8a85-b4ee-4166-bdf9-c3e485083648",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "876f09ba-03bd-46e5-bd9e-0e1920e8e15d",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "ee74b3de-0608-4606-9200-f929177e7f22",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "aba9767a-121b-4b54-92d0-6db0b65f6c26",
+      "development_pair": "2",
+      "fold_group": "2"
+    },
+    {
+      "SessionId": "6244d1eb-e73c-4905-b061-e1afd4f95acf",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "86e634cb-6dfe-4a1e-9476-8d2b34a07327",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "8ea81a0c-f979-4a54-a4a8-79a605b5cbb7",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "fb0eeb27-0295-4c4a-99d9-9852c7bf8289",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "90b028c7-fafb-4a38-90ca-3bfe6bfae16b",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "0df5b16e-aa17-432c-93e2-edde269925b8",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "916d692b-d2dd-483c-8195-94d1323133af",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "93c5d5b3-6e52-4ad4-b6f5-c245fd206dd4",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "cf3902fb-066f-4411-9615-76d8aa525682",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "671219f9-8268-4beb-9061-3fa287d5ec80",
+      "development_pair": "3",
+      "fold_group": "3"
+    },
+    {
+      "SessionId": "177e2533-affb-41f4-922b-a0d18a1a3f49",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "553f643a-a972-4371-b75c-ce951709471c",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "1b506c03-9a2e-4a73-8652-8ae5edea5d89",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "e4f969e5-7351-4832-bf2f-54c2c95a5e33",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "dee0f563-5530-46d2-a1f8-6ec7073ac6c9",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "6b308bb1-f551-4bcc-aec8-cb948a5bebe3",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "b6a87820-5ecb-43cd-a8a7-f0e2cb5f791f",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "ef6bcfc7-48c5-4697-9cc4-dfffa7ccaf61",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "dbee85bd-1125-4ae8-9f0c-2bcce0003c35",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "e2d18a10-ec8c-41aa-ae61-393ad7c2eaa5",
+      "development_pair": "4",
+      "fold_group": "4"
+    },
+    {
+      "SessionId": "2ad8a6a8-b07e-492f-8fbe-41bf3719be16",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "5091ae6d-e22f-4e49-81e6-003d624cc6e2",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "6b8bf26e-7821-44e1-af52-28f586c1540a",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "f8a0623c-b90f-4aff-8552-d37ba2b4edce",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "c0619d67-f770-446c-86ea-619251703a58",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "75081613-36ac-4dcc-9c6e-a5159b23fd28",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "ef5afde2-88cb-45bb-a184-64113554f1e6",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "75c1f2e3-3125-417a-81e9-04b538709519",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "c2ad7d2a-6f4a-435b-82dd-60916d80093e",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "933381be-d06f-4f79-bbfc-769e575919ef",
+      "development_pair": "5",
+      "fold_group": "5"
+    },
+    {
+      "SessionId": "eb8a9284-f1ae-491c-8885-da24ab8b54f6",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "e682a470-be48-4d2e-82be-6e1df5bd5b15",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "b44611e3-cf68-4327-b991-30712c707747",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "c42c9285-1956-4dde-ba30-bc30a5e33ce4",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "43c0f88d-ff36-410e-b0fe-8fbf3445c012",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "a7e2badf-3686-400d-a01c-287b5bb83ab9",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "9d23cebe-5ae8-4203-aeac-68baf4bd76b1",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "7d3d778b-da9d-4588-819d-9c051c5a8809",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "046ece65-1449-4148-bd25-6c6b28900d88",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "efe1970d-6bab-41d9-9f8b-24c91c8cdc32",
+      "development_pair": "6",
+      "fold_group": "6"
+    },
+    {
+      "SessionId": "a7e9fb13-c8d4-4d09-8f96-dba46b5dcf36",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "ec1fdf23-f4ea-44af-bb23-45651bd171f5",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "a8cf96ee-6abd-473f-912a-d868e27a5acc",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "73af4017-5954-4777-8de2-60a714470543",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "bed6f5e0-45b5-4575-b757-dd637a55d6aa",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "5ac90882-c5ef-44c2-a0bb-5621b1075b22",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "5ecbbf3a-663f-4b90-a2fe-3578e7cd5fc6",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "779f88db-46f0-4ff4-9367-37dbc94200a9",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "3ab7a6e8-3b1f-43bb-8714-19f5e8307372",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "a7475e9f-3084-452a-9191-b32377829a60",
+      "development_pair": "7",
+      "fold_group": "7"
+    },
+    {
+      "SessionId": "35259564-f4e2-4820-95d4-ed7cf28f1297",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "6d2e26ec-4c98-4b72-886f-6587046e9a3d",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "d5c126b7-2503-45e1-b435-ca84c509def7",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "e81d68bc-df5c-4ca3-9468-0e8bf2b0c2fd",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "81a2f94d-bc22-44d6-9051-b3448c2e648f",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "99e0500d-87ca-4ce0-93c4-dda7eac73b84",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "03cf1e7b-8ffa-450b-ac2b-fd468475cc6d",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "aa4faee7-7f90-4f89-8e09-f2c9ebb20a77",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "4dbc1e42-d2a1-424a-b2f1-8d5143ded55d",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "335aa0d5-593f-404f-933a-55a9ee7c558f",
+      "development_pair": "8",
+      "fold_group": "8"
+    },
+    {
+      "SessionId": "fe2aeaed-b7a9-49ac-8da0-e04321da6d8d",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "2961db07-3e57-4027-b127-94ee0150e6f5",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "27e9877f-fc93-4a57-8201-23a013346f6b",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "c52ef0ff-c763-483f-b010-6fe4fcbf8dd4",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "ceb94659-8503-41bb-9904-251d60daafcd",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "8ac2ffec-4b76-4d10-b591-fed276844b03",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "83e51cb7-34bd-4d2e-92cd-3697788a2c04",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "26443851-201a-4aa3-a5fa-edd6e21c045b",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "72f89b61-1f37-462e-8eed-79832e160d7b",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "f26bae1e-da15-4020-8726-0373c66998c1",
+      "development_pair": "9",
+      "fold_group": "9"
+    },
+    {
+      "SessionId": "0c4c6a67-dafb-402e-bd5f-a91207966beb",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "04f22480-8242-4168-ac2e-9b3f50a50d70",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "ea3dad50-a8a7-42cd-b659-69a56312a02f",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "89b9099e-306a-4e70-8bdc-fe27932a9957",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "461736ef-4877-4b8f-8069-5ba22f8555db",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "533e45be-44d2-42a0-8241-addc1dc0e9d1",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "103cfc3c-ebea-4baf-b9fc-735ab6d2a6d6",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "57d34884-872d-4f9e-9ff7-7a0172b8300a",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "276e4126-4ba8-4c80-8668-0207497eb381",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "9287f0f6-4cd9-42ba-9bbf-eb8ea21ecdd2",
+      "development_pair": "10",
+      "fold_group": "10"
+    },
+    {
+      "SessionId": "45726d94-706e-41de-ba78-76dd8bf06dea",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "98ac5f91-3832-4945-a6f6-95ac866b56d2",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "a86f3bd8-ea4b-42d6-9115-0ac0ba923b2b",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "e639595b-b8e4-4693-a271-acd10c845d62",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "0c626dd6-6d24-4b10-916d-3d4e9fb788d4",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "ac724f59-12cb-4044-9c5d-f158ae51ec53",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "07b5c692-7c12-428b-82d5-baf97c04960d",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "71484dfb-17e8-49c8-9e40-a59affe2ac01",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "b522cf36-c37a-49e2-9bbf-8b92cf46550d",
+      "development_pair": "11",
+      "fold_group": "11"
+    },
+    {
+      "SessionId": "a0385da2-9d4c-49a2-a22b-bcc97d6cec30",
+      "development_pair": "11",
+      "fold_group": "11"
+    }
+  ],
+  "labels_used_only_for_training_and_evaluation": true
+}

@@ -1,0 +1,81 @@
+{
+  "measurements": [
+    {
+      "fold": 1,
+      "variant": "temporal",
+      "pair_inference_ms": 2389.938708000045,
+      "comparisons": 435
+    },
+    {
+      "fold": 1,
+      "variant": "behavioural",
+      "pair_inference_ms": 2408.8430000010703,
+      "comparisons": 435
+    },
+    {
+      "fold": 1,
+      "variant": "combined",
+      "pair_inference_ms": 2393.7318329990376,
+      "comparisons": 435
+    },
+    {
+      "fold": 2,
+      "variant": "temporal",
+      "pair_inference_ms": 2386.4000419998774,
+      "comparisons": 435
+    },
+    {
+      "fold": 2,
+      "variant": "behavioural",
+      "pair_inference_ms": 2383.138291999785,
+      "comparisons": 435
+    },
+    {
+      "fold": 2,
+      "variant": "combined",
+      "pair_inference_ms": 2382.7227920010046,
+      "comparisons": 435
+    },
+    {
+      "fold": 3,
+      "variant": "temporal",
+      "pair_inference_ms": 2398.602708999533,
+      "comparisons": 435
+    },
+    {
+      "fold": 3,
+      "variant": "behavioural",
+      "pair_inference_ms": 2413.339791000908,
+      "comparisons": 435
+    },
+    {
+      "fold": 3,
+      "variant": "combined",
+      "pair_inference_ms": 2411.929833000613,
+      "comparisons": 435
+    },
+    {
+      "fold": 4,
+      "variant": "temporal",
+      "pair_inference_ms": 2395.425708999028,
+      "comparisons": 435
+    },
+    {
+      "fold": 4,
+      "variant": "behavioural",
+      "pair_inference_ms": 2401.6911670005356,
+      "comparisons": 435
+    },
+    {
+      "fold": 4,
+      "variant": "combined",
+      "pair_inference_ms": 2396.7213750001974,
+      "comparisons": 435
+    }
+  ],
+  "median_pair_inference_ms": 2396.0735419996126,
+  "p95_pair_inference_ms": 2411.929833000613,
+  "pair_complexity": "O(n\u00b2) without candidate pruning",
+  "python": "3.12.16",
+  "v2_production_comparison": "V2.2 timing artifact is retained separately"
+}

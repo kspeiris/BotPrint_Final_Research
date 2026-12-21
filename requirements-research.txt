@@ -1,0 +1,6 @@
+ # Python 3.12+
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.7
+scikit-learn>=1.5
+# The local prototype API uses Python's standard-library HTTP server; FastAPI is not required.

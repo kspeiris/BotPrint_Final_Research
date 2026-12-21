@@ -1,0 +1,23 @@
+{
+  "source": "/Users/kavindup/Projects/BotPrint/validation/v1",
+  "sessions": 120,
+  "event_count": 2211,
+  "timestamp_source": "SDK ISO Timestamp for cross-session features, ElapsedMs retained as fallback",
+  "timestamp_resolution": "millisecond ISO timestamps",
+  "clock_policy": "absolute timestamps are used only after same-host clock consistency checks. ElapsedMs is a fallback for missing ISO values",
+  "ordered_events": true,
+  "usable_for_pair_temporal_features": true,
+  "ground_truth_excluded_from_features": [
+    "truth",
+    "group",
+    "pair",
+    "seed",
+    "sync",
+    "checkpoints"
+  ],
+  "limitations": [
+    "V1 uses one fixed task and one local host",
+    "ElapsedMs clocks are local to each browser context",
+    "No fresh untouched test set is available"
+  ]
+}

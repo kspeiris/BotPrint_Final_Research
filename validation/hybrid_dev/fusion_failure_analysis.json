@@ -1,0 +1,29 @@
+{
+  "ml_outcomes": {
+    "v1": {
+      "Human": 0,
+      "Individual Bot": 120,
+      "Coordinated Bot": 0,
+      "Inconclusive": 0
+    },
+    "fresh": {
+      "Human": 0,
+      "Individual Bot": 120,
+      "Coordinated Bot": 0,
+      "Inconclusive": 0
+    }
+  },
+  "ml_bot_evidence": {
+    "v1": {
+      "median": 0.999207264526884,
+      "minimum": 0.9763156555839492,
+      "maximum": 0.9999645545252324
+    },
+    "fresh": {
+      "median": 0.9958195118559148,
+      "minimum": 0.9016759217575924,
+      "maximum": 0.9999529104892957
+    }
+  },
+  "interpretation": "Hard gating can suppress statistical evidence when ML calls a session Human or Inconclusive. Soft fusion preserves a statistical path but still uses ML as supporting evidence."
+}

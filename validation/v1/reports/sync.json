@@ -1,0 +1,650 @@
+[
+  {
+    "group": "0-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 1445.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 1450.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 1453.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 1452.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 1454.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "0-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "1-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 368.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 336.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 466.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 466.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 583.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "1-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 17.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 19.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "10-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 565.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 664.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 642.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 584.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 632.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "10-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 17.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "11-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 433.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 498.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 433.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 599.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 634.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "11-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 18.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "2-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 633.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 632.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 629.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 633.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 483.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "2-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 18.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "3-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 466.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 463.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 500.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 499.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 500.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "3-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 19.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 17.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 20.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 15.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 20.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "4-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 449.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 485.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 599.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 516.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 566.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "4-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "5-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 665.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 732.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 732.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 818.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 765.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "5-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 17.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "6-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 534.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 534.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 532.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 533.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 532.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "6-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "7-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 414.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 434.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 383.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 517.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 516.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "7-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 18.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 0.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 19.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "8-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 399.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 348.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 400.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 483.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 415.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "8-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 18.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 16.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  },
+  {
+    "group": "9-0",
+    "barrier": 0,
+    "checkpoints": [
+      {
+        "spread_ms": 567.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 567.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 567.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 566.0,
+        "after_arrivals": false
+      },
+      {
+        "spread_ms": 565.0,
+        "after_arrivals": false
+      }
+    ],
+    "verified": false
+  },
+  {
+    "group": "9-1",
+    "barrier": 1,
+    "checkpoints": [
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 1.0,
+        "after_arrivals": true
+      },
+      {
+        "spread_ms": 2.0,
+        "after_arrivals": true
+      }
+    ],
+    "verified": true
+  }
+]

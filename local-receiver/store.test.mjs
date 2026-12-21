@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {randomUUID} from 'node:crypto';
+import {createStore,SCHEMA} from './store.mjs';
+const sid=randomUUID();
+const event=(seq,type,extra={})=>({EventID:randomUUID(),SessionID:sid,SiteID:'demo-website',CollectorVersion:'0.1.0',SchemaVersion:SCHEMA,EventSequence:seq,EventType:type,Timestamp:'2026-12-10T00:00:00.000Z',ElapsedMs:seq*10,IdleMs:5,Page:'home',...extra});
+const batch=(...events)=>({schema:SCHEMA,events});
+const finish=()=>event(3,'session_end',{SessionDurationMs:30,TotalMouseSamples:0,TotalClicks:1,TotalScrolls:0,TotalTypingEvents:0,TotalNavigations:0,DroppedEvents:0});
+test('accept ordered events, acknowledge duplicates without storing twice, complete session',()=>{const store=createStore(),a=event(1,'session_start'),b=event(2,'click',{X:1,Y:2,ClickCount:1,ClickIntervalMs:null}),c=finish();assert.equal(store.ingest(batch(a,b)).accepted,2);assert.equal(store.ingest(batch(a,b,c)).duplicates,2);assert.equal(store.summary().events,3);assert.equal(store.summary().completed,1);assert.equal(store.exportEvents()[0].ServerReceivedAt.length,24);});
+test('reject unknown fields including raw key or typed text atomically',()=>{const store=createStore(),a=event(1,'session_start'),b=event(2,'keypress',{KeyCategory:'printable',InterKeyIntervalMs:null,TypingCount:1,TypedText:'secret'});assert.throws(()=>store.ingest(batch(a,b)),/Unexpected/);assert.equal(store.summary().events,0);});
+test('reject duplicate start, out-of-order events, conflicting IDs and post-end events',()=>{const store=createStore(),a=event(1,'session_start'),b=event(2,'click',{X:1,Y:2,ClickCount:1,ClickIntervalMs:null});store.ingest(batch(a));assert.throws(()=>store.ingest(batch({...a,Page:'catalog'})),/conflict/);assert.throws(()=>store.ingest(batch(event(2,'session_start'))),/sequence/);assert.throws(()=>store.ingest(batch(finish())),/sequence/);store.ingest(batch(b,finish()));assert.throws(()=>store.ingest(batch(event(4,'click',{X:1,Y:2,ClickCount:2,ClickIntervalMs:10}))),/sequence/);});
+test('enforce capacity atomically and reject invalid numeric fields',()=>{const store=createStore({maxEvents:1}),a=event(1,'session_start'),b=event(2,'click',{X:1,Y:2,ClickCount:1,ClickIntervalMs:null});assert.throws(()=>store.ingest(batch(a,b)),/capacity/);assert.equal(store.summary().events,0);assert.throws(()=>store.ingest(batch({...a,ElapsedMs:-1})),/numeric/);store.ingest(batch(a));assert.equal(store.summary().recent[0].status,'Observing');});

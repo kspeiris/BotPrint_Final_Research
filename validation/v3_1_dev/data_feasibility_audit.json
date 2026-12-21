@@ -1,0 +1,34 @@
+{
+  "workloads": {
+    "v1": {
+      "v1": {
+        "sessions": 120,
+        "pairs": 7140,
+        "matrix_offset": 0
+      }
+    },
+    "fresh": {
+      "fresh": {
+        "sessions": 120,
+        "pairs": 7140,
+        "matrix_offset": 0
+      }
+    }
+  },
+  "total_sessions": 240,
+  "total_events": 4669,
+  "clock_policy": "Only same-workload pairs use absolute ISO timestamps. Cross-workload pairs are excluded from pair construction.",
+  "missing_human_data": true,
+  "ground_truth_excluded": [
+    "true_class",
+    "experimental_group_id",
+    "matched_pair_id",
+    "profile",
+    "task_variant"
+  ],
+  "limitations": [
+    "Both workloads are controlled automated sessions",
+    "V1 and Fresh are development data in V3.1",
+    "No final untouched test workload has been collected"
+  ]
+}

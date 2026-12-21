@@ -1,0 +1,11 @@
+# V2.2 hybrid research comparison
+
+Run `python -m research_engine.v22` after `python -m research_engine.pipeline --validate`. Run `python -m unittest discover -s tests/research_engine -v` for regression tests. All V2.2 outputs are versioned under `datasets/reports/`; prior V1/V2/V2.1 reports are unchanged.
+
+The V2.1 Stage 2 bug is corrected in `candidate_pair_data`: all sessions supplied by Stage 1 enter candidate comparison regardless of actual label. `research_engine.fusion.decide` is shared by grouped evaluation and `research_engine.inference_v2_2`, including missing-peer behaviour. True labels and matched pair identifiers are used only to train targets, create disjoint folds and score predictions.
+
+Five outer group-aware folds keep each matched bot experiment together. Within each outer training fold, two inner group-aware validation splits fit their own component models and select the human confidence bound, pair threshold, mutual-neighbour count and policy using a stated objective combining macro-F1, false coordination alarms and coverage. Outer held-out results are never used to select those parameters. Session baseline and original, confirmation, weighted hybrid and conservative policies use the same outer folds. The V2.2 original-policy results are not directly interchangeable with the preserved V2.1 report: candidate propagation and selection changed.
+
+`research_engine.inference_v2_2` loads the trusted local all-data artifact from `models/research_v2_2/`. Supply a JSON array of sessions with unique `SessionId` and positive finite values for the four required interval fields. It returns the provisional three-class session prediction plus separate candidate-group and supporting-policy evidence. An individual session with insufficient features returns Inconclusive. “Coordinated Bot” is a controlled session class prediction, not proof of a real coordinated group.
+
+The historical V1 speed mismatch and uncertain absolute clock equivalence remain unresolved; interval features only are used. The participant identity of human sessions is unavailable. These are repeatedly inspected internal folds, not an independent test. The selected prototype architecture is based on internal effectiveness and simplicity and is not production ready. No synthetic human data or external service change is involved.

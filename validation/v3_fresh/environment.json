@@ -1,0 +1,6 @@
+{
+  "chromium": "161.0.8219.4",
+  "model_sha256": null,
+  "sdk": "sdk/dist/botprint.js",
+  "sessions": 120
+}

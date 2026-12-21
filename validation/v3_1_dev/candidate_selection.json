@@ -1,0 +1,11 @@
+{
+  "selected": false,
+  "artifact": "models/research_v3_1/v3_1_pair_logistic_development.joblib",
+  "reason": "Cross-workload performance is asymmetric and no final untouched test set exists",
+  "required_before_production": [
+    "review proposed final test protocol",
+    "collect new untouched workloads",
+    "evaluate genuine human observations",
+    "reassess recall and group fragmentation"
+  ]
+}

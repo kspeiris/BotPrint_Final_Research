@@ -1,0 +1,12 @@
+{
+  "v2_2_ml_inference_ms": {
+    "v1": 55.89670900008059,
+    "fresh": 37.10191700156429
+  },
+  "fresh_statistical_feature_ms": 2092.5844159974076,
+  "fresh_statistical_and_fusion_ms": 2242.606416999479,
+  "fresh_sessions": 120,
+  "fresh_pairs": 7140,
+  "complexity": "O(n\u00b2) comparable pairs; graph construction is linear in retained edges",
+  "production_enabled": false
+}

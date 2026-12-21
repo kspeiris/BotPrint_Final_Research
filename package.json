@@ -1,0 +1,1 @@
+{"name":"botprint-research-prototype","version":"0.2.0","private":true,"type":"module","scripts":{"start":"node start.mjs","start:live":"node start-live.mjs","build":"node sdk/build.mjs && node dashboard/build.mjs","test":"node --test dashboard/tests/*.test.mjs sdk/tests/*.test.mjs local-receiver/*.test.mjs"},"engines":{"node":">=18"}}

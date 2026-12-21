@@ -1,0 +1,243 @@
+{
+  "mode": "ACTUAL_CHROMIUM_COORDINATION_DEMONSTRATION",
+  "database": "/var/folders/j6/jvrjkjv5551gypntp8_jndrw0000gp/T/botprint-coordination-demo-pk3k_2lp/coordination_demo.sqlite",
+  "backend_port": 8011,
+  "group_size": 3,
+  "statuses": [
+    {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+      "page": "practice",
+      "queued": 0,
+      "delivered": 34,
+      "dropped": 0,
+      "lastError": null
+    },
+    {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8491357e-694d-4089-b802-9da784fcabe5",
+      "page": "practice",
+      "queued": 0,
+      "delivered": 34,
+      "dropped": 0,
+      "lastError": null
+    },
+    {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+      "page": "practice",
+      "queued": 0,
+      "delivered": 34,
+      "dropped": 0,
+      "lastError": null
+    }
+  ],
+  "page_errors": [],
+  "research": {
+    "mode": "LOCAL_RESEARCH_DEMONSTRATION",
+    "enabled": true,
+    "production_enabled": false,
+    "version": "final-candidate-freeze-v1",
+    "detector": "Statistical Temporal Analysis",
+    "candidate_discovery": {
+      "method": "timestamp_bucket_index",
+      "tolerance_ms": 100.0,
+      "candidate_pairs": 3,
+      "exhaustive_pairs": 3,
+      "reduction_ratio": 0.0,
+      "eligible_pairs": 3,
+      "eligible_sessions": 3
+    },
+    "analysis": {
+      "status": "completed_with_candidates",
+      "reason": "Statistical temporal analysis produced accepted edges under the frozen policy.",
+      "completed_at": "2026-12-21T14:29:20.383680+00:00",
+      "source": "current local SQLite sessions"
+    },
+    "configuration": {
+      "threshold": 0.85,
+      "group_policy": "complete_link",
+      "ml_is_a_mandatory_gate": false,
+      "ml_role": "separate session-level behavioural evidence"
+    },
+    "timings_ms": {
+      "candidate_discovery": 0.1105840019590687,
+      "feature_extraction": 1.8850419983209576,
+      "graph_construction": 0.0212500017369166,
+      "total": 2.105832998495316
+    },
+    "sessions": [
+      {
+        "SessionId": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+        "events": 34,
+        "detection": {
+          "SessionId": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+          "outcome": "Individual Bot",
+          "model_version": "v2.2-internal",
+          "primary_model": "three-class session classifier",
+          "session_class_score": 0.9887205387205387,
+          "human_bot_score": 3.893413802689966e-05,
+          "coordination_evidence_score": null,
+          "candidate_group_id": null,
+          "supporting_policy_outcome": "Inconclusive",
+          "evidence_available": false,
+          "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+        },
+        "coordination": {
+          "detector": "statistical_temporal_v3_1",
+          "role": "primary_experimental_coordination_detector",
+          "score": 0.9016704754058205,
+          "evidence_available": true,
+          "candidate_group_id": null,
+          "threshold": 0.85,
+          "index_tolerance_ms": 100.0,
+          "group_policy": "complete_link",
+          "limitation": "Internal research score; not a calibrated probability or ground-truth label."
+        }
+      },
+      {
+        "SessionId": "8491357e-694d-4089-b802-9da784fcabe5",
+        "events": 34,
+        "detection": {
+          "SessionId": "8491357e-694d-4089-b802-9da784fcabe5",
+          "outcome": "Individual Bot",
+          "model_version": "v2.2-internal",
+          "primary_model": "three-class session classifier",
+          "session_class_score": 0.9887205387205387,
+          "human_bot_score": 3.8209739018223807e-05,
+          "coordination_evidence_score": null,
+          "candidate_group_id": null,
+          "supporting_policy_outcome": "Inconclusive",
+          "evidence_available": false,
+          "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+        },
+        "coordination": {
+          "detector": "statistical_temporal_v3_1",
+          "role": "primary_experimental_coordination_detector",
+          "score": 0.905782935959521,
+          "evidence_available": true,
+          "candidate_group_id": "research-cl-001",
+          "threshold": 0.85,
+          "index_tolerance_ms": 100.0,
+          "group_policy": "complete_link",
+          "limitation": "Internal research score; not a calibrated probability or ground-truth label."
+        }
+      },
+      {
+        "SessionId": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+        "events": 34,
+        "detection": {
+          "SessionId": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+          "outcome": "Individual Bot",
+          "model_version": "v2.2-internal",
+          "primary_model": "three-class session classifier",
+          "session_class_score": 0.9887205387205387,
+          "human_bot_score": 3.822453994620447e-05,
+          "coordination_evidence_score": null,
+          "candidate_group_id": null,
+          "supporting_policy_outcome": "Inconclusive",
+          "evidence_available": false,
+          "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+        },
+        "coordination": {
+          "detector": "statistical_temporal_v3_1",
+          "role": "primary_experimental_coordination_detector",
+          "score": 0.905782935959521,
+          "evidence_available": true,
+          "candidate_group_id": "research-cl-001",
+          "threshold": 0.85,
+          "index_tolerance_ms": 100.0,
+          "group_policy": "complete_link",
+          "limitation": "Internal research score; not a calibrated probability or ground-truth label."
+        }
+      }
+    ],
+    "groups": [
+      {
+        "id": "research-cl-001",
+        "session_ids": [
+          "8491357e-694d-4089-b802-9da784fcabe5",
+          "0e99751a-51bb-4260-b940-fa1b37b0da1f"
+        ],
+        "size": 2,
+        "edges": [
+          {
+            "left_session_id": "8491357e-694d-4089-b802-9da784fcabe5",
+            "right_session_id": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+            "score": 0.905782935959521,
+            "evidence_available": true,
+            "eligible": true,
+            "selected": true,
+            "reason": null
+          }
+        ],
+        "group_policy": "complete_link"
+      }
+    ],
+    "edges": [
+      {
+        "left_session_id": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+        "right_session_id": "8491357e-694d-4089-b802-9da784fcabe5",
+        "score": 0.9016704754058205,
+        "evidence_available": true,
+        "eligible": true,
+        "selected": true,
+        "reason": null
+      },
+      {
+        "left_session_id": "8491357e-694d-4089-b802-9da784fcabe5",
+        "right_session_id": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+        "score": 0.905782935959521,
+        "evidence_available": true,
+        "eligible": true,
+        "selected": true,
+        "reason": null
+      }
+    ],
+    "candidate_pairs": [
+      {
+        "left_session_id": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+        "right_session_id": "8491357e-694d-4089-b802-9da784fcabe5",
+        "score": 0.9016704754058205,
+        "evidence_available": true,
+        "eligible": true,
+        "selected": true,
+        "reason": null
+      },
+      {
+        "left_session_id": "20d1c62c-b0c6-4c13-97b5-0b489de01bb5",
+        "right_session_id": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+        "score": 0.6855477048336442,
+        "evidence_available": true,
+        "eligible": true,
+        "selected": false,
+        "reason": null
+      },
+      {
+        "left_session_id": "8491357e-694d-4089-b802-9da784fcabe5",
+        "right_session_id": "0e99751a-51bb-4260-b940-fa1b37b0da1f",
+        "score": 0.905782935959521,
+        "evidence_available": true,
+        "eligible": true,
+        "selected": true,
+        "reason": null
+      }
+    ],
+    "limitations": [
+      "No human ground-truth is inferred from live predictions.",
+      "ML classification and statistical coordination evidence are separate.",
+      "Scores are not calibrated probabilities.",
+      "This is an explicitly enabled local research demonstration."
+    ]
+  },
+  "detected_groups": 1,
+  "accepted_edges": 2,
+  "result": "candidate_group_detected",
+  "limitation": "Functional demonstration only; not an independent accuracy experiment."
+}

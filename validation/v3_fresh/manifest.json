@@ -1,0 +1,6002 @@
+[
+  {
+    "session_index": 0,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881300000,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "52c5e426-9e24-480c-808a-63f061ea9e36",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403411.872,
+        "release_ms": 1797839403454.303
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403556.765,
+        "release_ms": 1797839403598.44
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403658.604,
+        "release_ms": 1797839403721.181
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403770.352,
+        "release_ms": 1797839403916.507
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839403974.957,
+        "release_ms": 1797839404017.13
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "52c5e426-9e24-480c-808a-63f061ea9e36",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 1,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881300001,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "ff27a993-caa2-4f83-93e5-89ea20e1aa35",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403575.745,
+        "release_ms": 1797839403705.144
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403770.437,
+        "release_ms": 1797839403863.596
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403917.208,
+        "release_ms": 1797839404072.494
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839404118.688,
+        "release_ms": 1797839404263.876
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404340.12,
+        "release_ms": 1797839404365.005
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ff27a993-caa2-4f83-93e5-89ea20e1aa35",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 2,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881300002,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "677853a2-1b81-4d08-999d-defc907282f2",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403439.894,
+        "release_ms": 1797839403502.402
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403575.701,
+        "release_ms": 1797839403717.191
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403770.376,
+        "release_ms": 1797839403782.729
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403853.622,
+        "release_ms": 1797839403927.621
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839403974.932,
+        "release_ms": 1797839404130.268
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "677853a2-1b81-4d08-999d-defc907282f2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 3,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881300003,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "56598d32-78d7-4e44-bb4a-b6a7ab9e102b",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403482.235,
+        "release_ms": 1797839403595.751
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403670.308,
+        "release_ms": 1797839403829.597
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403867.474,
+        "release_ms": 1797839403936.542
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403985.14,
+        "release_ms": 1797839404080.613
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404135.432,
+        "release_ms": 1797839404206.476
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "56598d32-78d7-4e44-bb4a-b6a7ab9e102b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 4,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881300004,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "4a962b2f-80b9-4053-b05d-f6bcd22fd10d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403466.404,
+        "release_ms": 1797839403610.926
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403689.256,
+        "release_ms": 1797839403743.286
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403786.05,
+        "release_ms": 1797839403897.343
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403955.71,
+        "release_ms": 1797839404014.022
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404069.615,
+        "release_ms": 1797839404129.11
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4a962b2f-80b9-4053-b05d-f6bcd22fd10d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 5,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": "fresh-group-00",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881310000,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "4c1fc78e-be9a-49f1-94a0-b4d34ed1de3e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403487.988,
+        "release_ms": 1797839403535.413
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403607.637,
+        "release_ms": 1797839403758.993
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403801.107,
+        "release_ms": 1797839403915.469
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403974.964,
+        "release_ms": 1797839404044.643
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404084.665,
+        "release_ms": 1797839404162.024
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4c1fc78e-be9a-49f1-94a0-b4d34ed1de3e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 6,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": "fresh-group-00",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881310001,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "af3d868c-3ee8-4b4d-8733-df708dcac58b",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403500.7,
+        "release_ms": 1797839403620.874
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403689.214,
+        "release_ms": 1797839403797.882
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403853.656,
+        "release_ms": 1797839403912.452
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403955.342,
+        "release_ms": 1797839403996.882
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404052.416,
+        "release_ms": 1797839404191.394
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "af3d868c-3ee8-4b4d-8733-df708dcac58b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 7,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": "fresh-group-00",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881310002,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "962b05b2-3145-4c55-9c27-585f4c2e9a8d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403501.929,
+        "release_ms": 1797839403608.193
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403689.233,
+        "release_ms": 1797839403800.603
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403853.642,
+        "release_ms": 1797839403864.509
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403936.285,
+        "release_ms": 1797839404068.714
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404118.656,
+        "release_ms": 1797839404196.672
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "962b05b2-3145-4c55-9c27-585f4c2e9a8d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 8,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": "fresh-group-00",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881310003,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "4df40e0a-0f23-407d-a9a4-2ddef6ba134d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403435.399,
+        "release_ms": 1797839403562.018
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403637.959,
+        "release_ms": 1797839403780.855
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403834.919,
+        "release_ms": 1797839403897.531
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403955.688,
+        "release_ms": 1797839403999.497
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404052.378,
+        "release_ms": 1797839404235.644
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4df40e0a-0f23-407d-a9a4-2ddef6ba134d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 9,
+    "matched_pair_id": "fresh-pair-00",
+    "experimental_group_id": "fresh-group-00",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 0,
+    "seed": 881310004,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "bfa8f341-1f47-4c3e-a254-e4c6b295167d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839403506.447,
+        "release_ms": 1797839403605.913
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839403689.329,
+        "release_ms": 1797839403770.452
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839403818.657,
+        "release_ms": 1797839403925.343
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839403974.977,
+        "release_ms": 1797839404014.225
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839404069.777,
+        "release_ms": 1797839404218.71
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bfa8f341-1f47-4c3e-a254-e4c6b295167d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 10,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881300100,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "6bd2eacf-db94-47bb-9770-6c06ef43e966",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405416.359,
+        "release_ms": 1797839405510.497
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405729.656,
+        "release_ms": 1797839405758.869
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839405848.184,
+        "release_ms": 1797839405926.32
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406113.949,
+        "release_ms": 1797839406194.472
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406308.088,
+        "release_ms": 1797839406457.373
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6bd2eacf-db94-47bb-9770-6c06ef43e966",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 11,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881300101,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "0e3f1100-7682-4932-9cc8-0336d4322c15",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405431.397,
+        "release_ms": 1797839405530.59
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405647.318,
+        "release_ms": 1797839405714.967
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839405900.374,
+        "release_ms": 1797839406032.436
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406243.552,
+        "release_ms": 1797839406397.019
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406572.47,
+        "release_ms": 1797839406576.918
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0e3f1100-7682-4932-9cc8-0336d4322c15",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 12,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881300102,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "284895b4-7fb2-4d1f-b430-044a0104ef19",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405442.25,
+        "release_ms": 1797839405443.387
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405648.138,
+        "release_ms": 1797839405745.863
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839405908.836,
+        "release_ms": 1797839406003.824
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406101.875,
+        "release_ms": 1797839406225.739
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406443.833,
+        "release_ms": 1797839406572.573
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "284895b4-7fb2-4d1f-b430-044a0104ef19",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 13,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881300103,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8312c99e-6b4b-4169-aae0-bac64086a830",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405485.548,
+        "release_ms": 1797839405530.788
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405660.238,
+        "release_ms": 1797839405689.841
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839405811.74,
+        "release_ms": 1797839405821.303
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406050.936,
+        "release_ms": 1797839406186.995
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406447.424,
+        "release_ms": 1797839406472.895
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8312c99e-6b4b-4169-aae0-bac64086a830",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 14,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881300104,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "a786ce5a-656e-49f3-b016-27449b1effc5",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405576.581,
+        "release_ms": 1797839405625.633
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405896.338,
+        "release_ms": 1797839405957.493
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406073.432,
+        "release_ms": 1797839406135.826
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406312.34,
+        "release_ms": 1797839406355.486
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406454.984,
+        "release_ms": 1797839406615.281
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a786ce5a-656e-49f3-b016-27449b1effc5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 15,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": "fresh-group-01",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881310100,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "2599ac61-e846-4fbe-8e28-4339c17c5767",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405625.602,
+        "release_ms": 1797839405678.426
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405961.781,
+        "release_ms": 1797839406089.254
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406308.15,
+        "release_ms": 1797839406382.99
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406628.027,
+        "release_ms": 1797839406665.85
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406859.365,
+        "release_ms": 1797839407025.782
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2599ac61-e846-4fbe-8e28-4339c17c5767",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 16,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": "fresh-group-01",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881310101,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "7234abf9-7b69-4a20-98bb-0c020a09829e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405605.955,
+        "release_ms": 1797839405653.962
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405824.176,
+        "release_ms": 1797839406002.629
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406149.559,
+        "release_ms": 1797839406309.947
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406453.72,
+        "release_ms": 1797839406729.427
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406923.988,
+        "release_ms": 1797839406995.277
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "7234abf9-7b69-4a20-98bb-0c020a09829e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 17,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": "fresh-group-01",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881310102,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "b3113797-9e81-4830-97fc-10ea7ffe43d4",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405497.325,
+        "release_ms": 1797839405677.717
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405926.308,
+        "release_ms": 1797839406044.729
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406216.362,
+        "release_ms": 1797839406368.858
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406557.667,
+        "release_ms": 1797839406733.494
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406899.657,
+        "release_ms": 1797839406930.469
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b3113797-9e81-4830-97fc-10ea7ffe43d4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 18,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": "fresh-group-01",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881310103,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "43e26cb4-2f9e-4be5-98f0-586dd0f1d9c6",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405510.641,
+        "release_ms": 1797839405712.999
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405921.606,
+        "release_ms": 1797839406101.458
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406217.322,
+        "release_ms": 1797839406377.048
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406537.984,
+        "release_ms": 1797839406655.677
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406805.267,
+        "release_ms": 1797839406930.278
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "43e26cb4-2f9e-4be5-98f0-586dd0f1d9c6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 19,
+    "matched_pair_id": "fresh-pair-01",
+    "experimental_group_id": "fresh-group-01",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 1,
+    "seed": 881310104,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "fc12129c-b9a5-40ed-9253-12303f5fb21a",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839405523.4,
+        "release_ms": 1797839405704.596
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839405989.087,
+        "release_ms": 1797839406104.444
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839406243.534,
+        "release_ms": 1797839406346.368
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839406600.389,
+        "release_ms": 1797839406720.525
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839406887.855,
+        "release_ms": 1797839406944.667
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fc12129c-b9a5-40ed-9253-12303f5fb21a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 20,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881300200,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "4719f9c4-48fb-4c55-ae52-d98322eb51d2",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408723.935,
+        "release_ms": 1797839408838.786
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409243.388,
+        "release_ms": 1797839409292.524
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409551.669,
+        "release_ms": 1797839409581.66
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839409888.202,
+        "release_ms": 1797839410005.996
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410182.164,
+        "release_ms": 1797839410258.868
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4719f9c4-48fb-4c55-ae52-d98322eb51d2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 21,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881300201,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "c18b7bb6-950d-4b17-83da-873c71c337dc",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408911.255,
+        "release_ms": 1797839408997.003
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409303.624,
+        "release_ms": 1797839409309.078
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409689.667,
+        "release_ms": 1797839409812.544
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410182.234,
+        "release_ms": 1797839410294.956
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410501.538,
+        "release_ms": 1797839410561.92
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c18b7bb6-950d-4b17-83da-873c71c337dc",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 22,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881300202,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "ae33e39f-f8f0-41a6-abf1-d035ec48bcf7",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408891.79,
+        "release_ms": 1797839409004.493
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409196.951,
+        "release_ms": 1797839409324.059
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409630.701,
+        "release_ms": 1797839409745.028
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410000.83,
+        "release_ms": 1797839410021.775
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410249.657,
+        "release_ms": 1797839410263.058
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ae33e39f-f8f0-41a6-abf1-d035ec48bcf7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 23,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881300203,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "1cfd5410-f344-40f6-b1ed-b5550281b2c1",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839409028.438,
+        "release_ms": 1797839409186.595
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409511.815,
+        "release_ms": 1797839409669.08
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839410042.979,
+        "release_ms": 1797839410166.024
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410395.848,
+        "release_ms": 1797839410413.74
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410620.637,
+        "release_ms": 1797839410716.013
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1cfd5410-f344-40f6-b1ed-b5550281b2c1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 24,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881300204,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "46094fce-06d2-45d4-bd4b-9fc93b9832a8",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839409066.008,
+        "release_ms": 1797839409103.823
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409470.505,
+        "release_ms": 1797839409535.455
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409716.253,
+        "release_ms": 1797839409716.543
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839409987.757,
+        "release_ms": 1797839410144.598
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410489.319,
+        "release_ms": 1797839410613.749
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "46094fce-06d2-45d4-bd4b-9fc93b9832a8",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 25,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": "fresh-group-02",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881310200,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "13f965c6-8ad2-475a-9186-a6c7d7bc76c9",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408944.955,
+        "release_ms": 1797839409333.61
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409531.01,
+        "release_ms": 1797839409765.945
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409994.314,
+        "release_ms": 1797839410351.508
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410585.902,
+        "release_ms": 1797839410675.706
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410926.868,
+        "release_ms": 1797839411038.542
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "13f965c6-8ad2-475a-9186-a6c7d7bc76c9",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 26,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": "fresh-group-02",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881310201,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "826f082d-e758-4777-a593-83edf86d7487",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839409260.891,
+        "release_ms": 1797839409360.102
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409730.717,
+        "release_ms": 1797839409845.835
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839410062.3,
+        "release_ms": 1797839410280.867
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410560.86,
+        "release_ms": 1797839410744.764
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410969.565,
+        "release_ms": 1797839411097.196
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "826f082d-e758-4777-a593-83edf86d7487",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 27,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": "fresh-group-02",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881310202,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "1cc535fd-74e1-4e49-96a7-ec084c61a366",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408938.36,
+        "release_ms": 1797839409283.129
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409678.386,
+        "release_ms": 1797839409832.269
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839410251.152,
+        "release_ms": 1797839410262.445
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410627.81,
+        "release_ms": 1797839410700.934
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410905.343,
+        "release_ms": 1797839411095.777
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1cc535fd-74e1-4e49-96a7-ec084c61a366",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 28,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": "fresh-group-02",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881310203,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "ba15e96d-991e-404d-8ae6-edbe13b73f31",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839409016.71,
+        "release_ms": 1797839409326.547
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409650.633,
+        "release_ms": 1797839409747.666
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409945.737,
+        "release_ms": 1797839410291.029
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410485.6,
+        "release_ms": 1797839410670.398
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410984.578,
+        "release_ms": 1797839411038.776
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ba15e96d-991e-404d-8ae6-edbe13b73f31",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 29,
+    "matched_pair_id": "fresh-pair-02",
+    "experimental_group_id": "fresh-group-02",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 2,
+    "seed": 881310204,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "fd24ef08-e598-4d4f-a870-46fef6d18225",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839408926.965,
+        "release_ms": 1797839409327.008
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839409602.846,
+        "release_ms": 1797839409744.409
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839409973.833,
+        "release_ms": 1797839410302.306
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839410572.528,
+        "release_ms": 1797839410698.463
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839410981.483,
+        "release_ms": 1797839411086.417
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fd24ef08-e598-4d4f-a870-46fef6d18225",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 30,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881300300,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "bc4f580f-2092-406a-8ab5-feb43ba0de40",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413312.394,
+        "release_ms": 1797839413464.842
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413535.758,
+        "release_ms": 1797839413629.709
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413684.618,
+        "release_ms": 1797839413788.373
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413832.679,
+        "release_ms": 1797839413871.259
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413917.164,
+        "release_ms": 1797839414030.317
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bc4f580f-2092-406a-8ab5-feb43ba0de40",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 31,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881300301,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "32e03d21-9c5c-4891-9b04-92867cac6fa2",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413440.104,
+        "release_ms": 1797839413443.528
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413521.385,
+        "release_ms": 1797839413537.642
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413601.78,
+        "release_ms": 1797839413665.117
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413718.079,
+        "release_ms": 1797839413845.996
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413883.523,
+        "release_ms": 1797839414037.624
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "32e03d21-9c5c-4891-9b04-92867cac6fa2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 32,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881300302,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "1c24ed52-b0b0-4390-ac5c-96c466944fb7",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413316.938,
+        "release_ms": 1797839413416.516
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413505.254,
+        "release_ms": 1797839413570.238
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413617.438,
+        "release_ms": 1797839413718.459
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413768.144,
+        "release_ms": 1797839413782.777
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413850.274,
+        "release_ms": 1797839413872.408
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1c24ed52-b0b0-4390-ac5c-96c466944fb7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 33,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881300303,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "4cfc536f-3390-4861-8791-54e5c3bd1f54",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413474.204,
+        "release_ms": 1797839413532.666
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413602.671,
+        "release_ms": 1797839413650.961
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413702.119,
+        "release_ms": 1797839413721.049
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413783.143,
+        "release_ms": 1797839413926.219
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413967.961,
+        "release_ms": 1797839414008.911
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "4cfc536f-3390-4861-8791-54e5c3bd1f54",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 34,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881300304,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "9795e7a7-9f2e-41f8-a2b9-e7ad8c0e4020",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413291.201,
+        "release_ms": 1797839413438.66
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413521.363,
+        "release_ms": 1797839413599.381
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413650.939,
+        "release_ms": 1797839413725.345
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413768.121,
+        "release_ms": 1797839413896.925
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413951.185,
+        "release_ms": 1797839414013.173
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "9795e7a7-9f2e-41f8-a2b9-e7ad8c0e4020",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 35,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": "fresh-group-03",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881310300,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "d05d8105-fe20-4790-9acf-4f7f11f37707",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413357.349,
+        "release_ms": 1797839413461.247
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413535.796,
+        "release_ms": 1797839413661.099
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413702.292,
+        "release_ms": 1797839413813.95
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413867.096,
+        "release_ms": 1797839413917.198
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413967.892,
+        "release_ms": 1797839414162.27
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "d05d8105-fe20-4790-9acf-4f7f11f37707",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 36,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": "fresh-group-03",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881310301,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "1e1cc257-89e3-4471-a265-13d3fcd6a6bc",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413446.384,
+        "release_ms": 1797839413478.42
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413552.813,
+        "release_ms": 1797839413664.418
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413718.126,
+        "release_ms": 1797839413841.838
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413883.542,
+        "release_ms": 1797839413946.931
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839414001.471,
+        "release_ms": 1797839414154.596
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1e1cc257-89e3-4471-a265-13d3fcd6a6bc",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 37,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": "fresh-group-03",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881310302,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "0cc1b75f-5926-4258-a2a4-f6bd29b60666",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413319.184,
+        "release_ms": 1797839413535.371
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413602.482,
+        "release_ms": 1797839413684.086
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413734.322,
+        "release_ms": 1797839413796.618
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413832.693,
+        "release_ms": 1797839414009.097
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839414050.361,
+        "release_ms": 1797839414056.142
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0cc1b75f-5926-4258-a2a4-f6bd29b60666",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 38,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": "fresh-group-03",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881310303,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a566951c-1ff4-45e0-bcdd-5caeba1d8fa6",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413381.714,
+        "release_ms": 1797839413455.622
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413535.69,
+        "release_ms": 1797839413659.192
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413702.241,
+        "release_ms": 1797839413851.959
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413900.295,
+        "release_ms": 1797839413926.401
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839413983.625,
+        "release_ms": 1797839414122.997
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a566951c-1ff4-45e0-bcdd-5caeba1d8fa6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 39,
+    "matched_pair_id": "fresh-pair-03",
+    "experimental_group_id": "fresh-group-03",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 3,
+    "seed": 881310304,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "2775b35c-9c97-4296-846e-6a487ea53002",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839413315.455,
+        "release_ms": 1797839413477.795
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839413552.793,
+        "release_ms": 1797839413662.697
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839413702.323,
+        "release_ms": 1797839413752.706
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839413799.981,
+        "release_ms": 1797839413965.739
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839414017.97,
+        "release_ms": 1797839414066.347
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2775b35c-9c97-4296-846e-6a487ea53002",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 40,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881300400,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "be5670a2-5ded-4204-bb0b-07f58e8c745d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415411.227,
+        "release_ms": 1797839415496.285
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415795.404,
+        "release_ms": 1797839415859.324
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416118.383,
+        "release_ms": 1797839416159.657
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416390.214,
+        "release_ms": 1797839416428.968
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416544.018,
+        "release_ms": 1797839416593.891
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "be5670a2-5ded-4204-bb0b-07f58e8c745d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 41,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881300401,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "83c3fcbb-a483-492d-9f06-d1cffd351a61",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415690.072,
+        "release_ms": 1797839415804.969
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839416038.234,
+        "release_ms": 1797839416050.17
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416214.416,
+        "release_ms": 1797839416346.219
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416485.774,
+        "release_ms": 1797839416502.332
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416696.802,
+        "release_ms": 1797839416840.29
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "83c3fcbb-a483-492d-9f06-d1cffd351a61",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 42,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881300402,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8c8c5237-437d-43c2-92ca-1dd8b8af8865",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415547.018,
+        "release_ms": 1797839415563.36
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415771.343,
+        "release_ms": 1797839415836.71
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839415952.639,
+        "release_ms": 1797839416005.62
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416129.616,
+        "release_ms": 1797839416146.782
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416395.157,
+        "release_ms": 1797839416434.262
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8c8c5237-437d-43c2-92ca-1dd8b8af8865",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 43,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881300403,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "d34fab36-f205-47c6-9d81-631758118b1a",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415639.551,
+        "release_ms": 1797839415740.688
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415901.544,
+        "release_ms": 1797839415970.827
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416146.952,
+        "release_ms": 1797839416214.976
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416313.195,
+        "release_ms": 1797839416319.765
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416576.292,
+        "release_ms": 1797839416694.987
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "d34fab36-f205-47c6-9d81-631758118b1a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 44,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881300404,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "30614a2d-63c2-4a52-96db-f9fa691a8488",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415478.575,
+        "release_ms": 1797839415628.03
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415820.858,
+        "release_ms": 1797839415929.708
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416194.859,
+        "release_ms": 1797839416268.432
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416364.859,
+        "release_ms": 1797839416425.375
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416624.825,
+        "release_ms": 1797839416745.478
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "30614a2d-63c2-4a52-96db-f9fa691a8488",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 45,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": "fresh-group-04",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881310400,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "76492608-f3e0-4ffe-978d-1a6c0908392a",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415407.221,
+        "release_ms": 1797839415697.589
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415980.096,
+        "release_ms": 1797839416010.049
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416184.692,
+        "release_ms": 1797839416361.191
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416513.481,
+        "release_ms": 1797839416703.031
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416845.969,
+        "release_ms": 1797839417000.616
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "76492608-f3e0-4ffe-978d-1a6c0908392a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 46,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": "fresh-group-04",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881310401,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "68f68960-844b-4580-ba48-f164df2366b8",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415546.994,
+        "release_ms": 1797839415701.634
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415938.954,
+        "release_ms": 1797839416026.571
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416264.579,
+        "release_ms": 1797839416335.186
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416569.538,
+        "release_ms": 1797839416710.976
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416808.769,
+        "release_ms": 1797839416962.738
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "68f68960-844b-4580-ba48-f164df2366b8",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 47,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": "fresh-group-04",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881310402,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "3252e6ea-6608-457a-a7dd-13734e739d23",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415503.759,
+        "release_ms": 1797839415730.795
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415981.69,
+        "release_ms": 1797839416007.8
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416199.547,
+        "release_ms": 1797839416351.729
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416529.748,
+        "release_ms": 1797839416637.624
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416824.142,
+        "release_ms": 1797839416909.886
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "3252e6ea-6608-457a-a7dd-13734e739d23",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 48,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": "fresh-group-04",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881310403,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a3379427-aeb2-4ad4-aae3-511f57e21c84",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415670.913,
+        "release_ms": 1797839415699.144
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415814.66,
+        "release_ms": 1797839416071.76
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416292.595,
+        "release_ms": 1797839416307.885
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416396.945,
+        "release_ms": 1797839416601.349
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416807.976,
+        "release_ms": 1797839416950.728
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a3379427-aeb2-4ad4-aae3-511f57e21c84",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 49,
+    "matched_pair_id": "fresh-pair-04",
+    "experimental_group_id": "fresh-group-04",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 0,
+    "seed": 881310404,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a136a022-6224-4de7-89d9-ec0858a5ab32",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839415518.937,
+        "release_ms": 1797839415697.334
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839415871.912,
+        "release_ms": 1797839416014.495
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839416262.993,
+        "release_ms": 1797839416352.01
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839416594.314,
+        "release_ms": 1797839416615.38
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839416880.101,
+        "release_ms": 1797839416980.992
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a136a022-6224-4de7-89d9-ec0858a5ab32",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 50,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881300500,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "d0780c1b-9cd5-4d99-bd51-4d5c32e352f3",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418762.018,
+        "release_ms": 1797839418810.222
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419046.539,
+        "release_ms": 1797839419133.775
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419390.348,
+        "release_ms": 1797839419447.076
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839419800.227,
+        "release_ms": 1797839419928.535
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420115.274,
+        "release_ms": 1797839420232.193
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "d0780c1b-9cd5-4d99-bd51-4d5c32e352f3",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 51,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881300501,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8f584eda-86c4-4a94-9781-bbbc8eaea84f",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418696.879,
+        "release_ms": 1797839418840.945
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419125.794,
+        "release_ms": 1797839419214.856
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419552.229,
+        "release_ms": 1797839419617.09
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839419866.554,
+        "release_ms": 1797839419920.693
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420236.226,
+        "release_ms": 1797839420366.188
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8f584eda-86c4-4a94-9781-bbbc8eaea84f",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 52,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881300502,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "88010ee8-5b7f-40e7-b608-aae60695d75c",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418746.721,
+        "release_ms": 1797839418894.065
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419178.987,
+        "release_ms": 1797839419268.027
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419417.443,
+        "release_ms": 1797839419537.214
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839419803.33,
+        "release_ms": 1797839419808.997
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839419989.871,
+        "release_ms": 1797839420149.571
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "88010ee8-5b7f-40e7-b608-aae60695d75c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 53,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881300503,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "fc512f26-5df2-45b7-b391-5865a6476b46",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418644.019,
+        "release_ms": 1797839418645.832
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839418863.241,
+        "release_ms": 1797839418935.663
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419174.619,
+        "release_ms": 1797839419210.556
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839419447.972,
+        "release_ms": 1797839419452.739
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839419765.416,
+        "release_ms": 1797839419850.425
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fc512f26-5df2-45b7-b391-5865a6476b46",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 54,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881300504,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8c19e890-1125-4a46-9f7e-e20faf0cc4bb",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418728.326,
+        "release_ms": 1797839418819.418
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419046.564,
+        "release_ms": 1797839419144.676
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419367.577,
+        "release_ms": 1797839419428.782
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839419659.143,
+        "release_ms": 1797839419814.399
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420094.252,
+        "release_ms": 1797839420245.492
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8c19e890-1125-4a46-9f7e-e20faf0cc4bb",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 55,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": "fresh-group-05",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881310500,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "520aaa87-873c-4398-8140-503ec33331c7",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418674.17,
+        "release_ms": 1797839418901.833
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419187.282,
+        "release_ms": 1797839419481.051
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419846.249,
+        "release_ms": 1797839419954.351
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839420168.798,
+        "release_ms": 1797839420281.806
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420557.644,
+        "release_ms": 1797839420783.671
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "520aaa87-873c-4398-8140-503ec33331c7",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 56,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": "fresh-group-05",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881310501,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "acd6bf5b-cce3-47a6-a072-54a601207e34",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418894.036,
+        "release_ms": 1797839418925.432
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419332.168,
+        "release_ms": 1797839419481.972
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419661.351,
+        "release_ms": 1797839419885.582
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839420073.406,
+        "release_ms": 1797839420353.024
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420611.884,
+        "release_ms": 1797839420753.234
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "acd6bf5b-cce3-47a6-a072-54a601207e34",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 57,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": "fresh-group-05",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881310502,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "634d22f5-d27c-4305-b85c-fcfb64452274",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418768.339,
+        "release_ms": 1797839418984.8
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419378.638,
+        "release_ms": 1797839419431.561
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419612.785,
+        "release_ms": 1797839419952.625
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839420197.043,
+        "release_ms": 1797839420370.077
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420581.024,
+        "release_ms": 1797839420739.03
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "634d22f5-d27c-4305-b85c-fcfb64452274",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 58,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": "fresh-group-05",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881310503,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "d2ae80b8-a6de-4c9c-a154-3afb870d5946",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418642.256,
+        "release_ms": 1797839418928.819
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419160.192,
+        "release_ms": 1797839419417.454
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419765.487,
+        "release_ms": 1797839419911.574
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839420269.307,
+        "release_ms": 1797839420297.759
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420683.435,
+        "release_ms": 1797839420799.655
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "d2ae80b8-a6de-4c9c-a154-3afb870d5946",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 59,
+    "matched_pair_id": "fresh-pair-05",
+    "experimental_group_id": "fresh-group-05",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 1,
+    "seed": 881310504,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "bad3cdda-1d16-448e-b62c-9e42f541bae3",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839418583.849,
+        "release_ms": 1797839419013.626
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839419250.341,
+        "release_ms": 1797839419431.124
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839419656.852,
+        "release_ms": 1797839419951.835
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839420204.731,
+        "release_ms": 1797839420287.764
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839420506.542,
+        "release_ms": 1797839420766.515
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bad3cdda-1d16-448e-b62c-9e42f541bae3",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 60,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881300600,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "52ab45eb-86ee-4a04-b836-d2f62673d2de",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422761.822,
+        "release_ms": 1797839422884.959
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839422951.357,
+        "release_ms": 1797839422952.138
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423002.108,
+        "release_ms": 1797839423067.782
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423116.437,
+        "release_ms": 1797839423136.99
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423200.197,
+        "release_ms": 1797839423315.46
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "52ab45eb-86ee-4a04-b836-d2f62673d2de",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 61,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881300601,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "67aab658-a1c0-4269-a497-4a0a9c94cff4",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422768.637,
+        "release_ms": 1797839422850.54
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839422921.6,
+        "release_ms": 1797839422938.841
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423001.937,
+        "release_ms": 1797839423128.014
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423167.238,
+        "release_ms": 1797839423299.046
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423350.538,
+        "release_ms": 1797839423408.486
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "67aab658-a1c0-4269-a497-4a0a9c94cff4",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 62,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881300602,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "551d0c28-ec06-491f-ae0e-65246ecf63f5",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422944.156,
+        "release_ms": 1797839422947.923
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423019.679,
+        "release_ms": 1797839423121.371
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423167.343,
+        "release_ms": 1797839423313.117
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423368.214,
+        "release_ms": 1797839423384.822
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423450.973,
+        "release_ms": 1797839423608.255
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "551d0c28-ec06-491f-ae0e-65246ecf63f5",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 63,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881300603,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "f20ea121-453f-4d6a-81a5-19a6bc91237b",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422915.38,
+        "release_ms": 1797839422972.898
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423051.861,
+        "release_ms": 1797839423135.068
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423183.149,
+        "release_ms": 1797839423229.524
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423283.927,
+        "release_ms": 1797839423315.896
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423368.077,
+        "release_ms": 1797839423501.685
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f20ea121-453f-4d6a-81a5-19a6bc91237b",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 64,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881300604,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "b9511c18-2c27-455d-a674-882dcd353e4d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422825.723,
+        "release_ms": 1797839422837.897
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839422921.53,
+        "release_ms": 1797839422931.525
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423001.902,
+        "release_ms": 1797839423005.891
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423051.837,
+        "release_ms": 1797839423128.103
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423167.256,
+        "release_ms": 1797839423171.571
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b9511c18-2c27-455d-a674-882dcd353e4d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 65,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": "fresh-group-06",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881310600,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "1def608a-4b21-4843-a2d8-7cbe14180be0",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422734.453,
+        "release_ms": 1797839423055.874
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423134.713,
+        "release_ms": 1797839423193.152
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423233.071,
+        "release_ms": 1797839423301.072
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423350.568,
+        "release_ms": 1797839423475.943
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423516.98,
+        "release_ms": 1797839423691.998
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "1def608a-4b21-4843-a2d8-7cbe14180be0",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 66,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": "fresh-group-06",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881310601,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "45d950b6-c022-43cd-a7cd-983db488cded",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422931.28,
+        "release_ms": 1797839422978.519
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423051.849,
+        "release_ms": 1797839423183.718
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423233.09,
+        "release_ms": 1797839423313.272
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423368.152,
+        "release_ms": 1797839423556.411
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423601.214,
+        "release_ms": 1797839423641.252
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "45d950b6-c022-43cd-a7cd-983db488cded",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 67,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": "fresh-group-06",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881310602,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "0f032d78-3446-45ca-bec6-4b1d7fc92fcf",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422812.858,
+        "release_ms": 1797839422957.742
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423034.839,
+        "release_ms": 1797839423203.341
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423251.339,
+        "release_ms": 1797839423394.91
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423432.973,
+        "release_ms": 1797839423529.586
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423584.11,
+        "release_ms": 1797839423686.656
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0f032d78-3446-45ca-bec6-4b1d7fc92fcf",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 68,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": "fresh-group-06",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881310603,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "de8703e1-a079-4446-97ca-3554eafc087c",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422854.276,
+        "release_ms": 1797839423004.307
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423067.763,
+        "release_ms": 1797839423252.571
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423299.219,
+        "release_ms": 1797839423375.598
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423417.333,
+        "release_ms": 1797839423518.164
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423566.163,
+        "release_ms": 1797839423673.812
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "de8703e1-a079-4446-97ca-3554eafc087c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 69,
+    "matched_pair_id": "fresh-pair-06",
+    "experimental_group_id": "fresh-group-06",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 2,
+    "seed": 881310604,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "f7c4b60f-ee6f-48c0-9ed7-885b846c3f59",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839422951.377,
+        "release_ms": 1797839422970.68
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839423034.862,
+        "release_ms": 1797839423200.22
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839423251.361,
+        "release_ms": 1797839423410.279
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839423450.993,
+        "release_ms": 1797839423560.202
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839423601.237,
+        "release_ms": 1797839423658.138
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f7c4b60f-ee6f-48c0-9ed7-885b846c3f59",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 70,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881300700,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "47b7d438-0ec5-4ddf-8002-a877753393ad",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424895.136,
+        "release_ms": 1797839425027.093
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425290.922,
+        "release_ms": 1797839425336.132
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425545.201,
+        "release_ms": 1797839425644.141
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425846.118,
+        "release_ms": 1797839425944.488
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426146.594,
+        "release_ms": 1797839426149.849
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "47b7d438-0ec5-4ddf-8002-a877753393ad",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 71,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881300701,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "79cbe7a9-5748-46cf-ba43-05aa2d0a81ba",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424741.977,
+        "release_ms": 1797839424790.515
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425028.342,
+        "release_ms": 1797839425112.757
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425316.476,
+        "release_ms": 1797839425462.638
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425638.955,
+        "release_ms": 1797839425668.198
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839425891.703,
+        "release_ms": 1797839425961.53
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "79cbe7a9-5748-46cf-ba43-05aa2d0a81ba",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 72,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881300702,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "16a54461-cc36-4256-bd21-901a2b1b2de6",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839425077.061,
+        "release_ms": 1797839425089.317
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425218.351,
+        "release_ms": 1797839425374.88
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425612.999,
+        "release_ms": 1797839425699.073
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425967.502,
+        "release_ms": 1797839425980.987
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426128.051,
+        "release_ms": 1797839426236.38
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "16a54461-cc36-4256-bd21-901a2b1b2de6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 73,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881300703,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "bdb8581b-d11d-40f3-b929-85af4e61d01e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424960.401,
+        "release_ms": 1797839425077.072
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425359.998,
+        "release_ms": 1797839425386.138
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425565.945,
+        "release_ms": 1797839425592.925
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425745.244,
+        "release_ms": 1797839425807.751
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426040.992,
+        "release_ms": 1797839426135.185
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bdb8581b-d11d-40f3-b929-85af4e61d01e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 74,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881300704,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "01837ae0-68fe-4aba-b171-a3e5faaa0f52",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424711.781,
+        "release_ms": 1797839424838.143
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425138.321,
+        "release_ms": 1797839425149.512
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425327.415,
+        "release_ms": 1797839425349.659
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425620.146,
+        "release_ms": 1797839425773.185
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426002.14,
+        "release_ms": 1797839426036.165
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "01837ae0-68fe-4aba-b171-a3e5faaa0f52",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 75,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": "fresh-group-07",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881310700,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "2ac92fb7-f002-45eb-9dca-a10891d3eb90",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839425047.228,
+        "release_ms": 1797839425090.226
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425306.261,
+        "release_ms": 1797839425418.774
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425545.214,
+        "release_ms": 1797839425789.696
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425927.489,
+        "release_ms": 1797839426175.598
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426431.649,
+        "release_ms": 1797839426462.641
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2ac92fb7-f002-45eb-9dca-a10891d3eb90",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 76,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": "fresh-group-07",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881310701,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "96d9f19c-68a1-40a8-b2e2-5547a7f91c81",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424854.817,
+        "release_ms": 1797839425086.815
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425230.236,
+        "release_ms": 1797839425418.612
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425533.005,
+        "release_ms": 1797839425775.991
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425936.35,
+        "release_ms": 1797839426120.072
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426220.13,
+        "release_ms": 1797839426549.944
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "96d9f19c-68a1-40a8-b2e2-5547a7f91c81",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 77,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": "fresh-group-07",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881310702,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "6db5c5aa-01e8-4f11-a723-d1683228bc23",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424841.483,
+        "release_ms": 1797839425107.261
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425388.811,
+        "release_ms": 1797839425393.09
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425533.235,
+        "release_ms": 1797839425742.075
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425905.85,
+        "release_ms": 1797839426165.461
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426376.911,
+        "release_ms": 1797839426451.515
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "6db5c5aa-01e8-4f11-a723-d1683228bc23",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 78,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": "fresh-group-07",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881310703,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "86ae1b9e-fc42-447b-9bd7-ae412443ea41",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839425045.674,
+        "release_ms": 1797839425165.133
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425353.99,
+        "release_ms": 1797839425501.711
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425721.112,
+        "release_ms": 1797839425793.103
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839425957.689,
+        "release_ms": 1797839426175.7
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426354.736,
+        "release_ms": 1797839426481.288
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "86ae1b9e-fc42-447b-9bd7-ae412443ea41",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 79,
+    "matched_pair_id": "fresh-pair-07",
+    "experimental_group_id": "fresh-group-07",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 3,
+    "seed": 881310704,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a613bd74-b069-4182-b52d-08e8cb8faa3e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839424980.774,
+        "release_ms": 1797839425097.304
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839425245.117,
+        "release_ms": 1797839425482.867
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839425649.606,
+        "release_ms": 1797839425835.263
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839426072.431,
+        "release_ms": 1797839426184.742
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839426333.353,
+        "release_ms": 1797839426443.079
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a613bd74-b069-4182-b52d-08e8cb8faa3e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 80,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881300800,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8eacbaa9-3989-444b-b636-0b3040912e30",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428603.46,
+        "release_ms": 1797839428748.87
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429107.749,
+        "release_ms": 1797839429170.13
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429538.864,
+        "release_ms": 1797839429553.84
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429846.544,
+        "release_ms": 1797839429911.496
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430234.427,
+        "release_ms": 1797839430315.192
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8eacbaa9-3989-444b-b636-0b3040912e30",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 81,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881300801,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "693c2479-2969-4b81-8f67-f955eaaf4289",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428659.234,
+        "release_ms": 1797839428807.996
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429051.665,
+        "release_ms": 1797839429150.581
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429333.108,
+        "release_ms": 1797839429377.044
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429659.458,
+        "release_ms": 1797839429685.763
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839429924.509,
+        "release_ms": 1797839430084.487
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "693c2479-2969-4b81-8f67-f955eaaf4289",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 82,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881300802,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "05de523c-87ac-4998-a20d-245994e513e1",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428680.301,
+        "release_ms": 1797839428750.495
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429019.838,
+        "release_ms": 1797839429050.117
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429427.64,
+        "release_ms": 1797839429485.259
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429690.766,
+        "release_ms": 1797839429729.407
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839429916.251,
+        "release_ms": 1797839430065.209
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "05de523c-87ac-4998-a20d-245994e513e1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 83,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881300803,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "97b392bc-037d-4a90-a5e5-df63d52ea80a",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428817.538,
+        "release_ms": 1797839428920.164
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429166.302,
+        "release_ms": 1797839429176.918
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429349.632,
+        "release_ms": 1797839429463.365
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429777.43,
+        "release_ms": 1797839429917.975
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430144.502,
+        "release_ms": 1797839430293.112
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "97b392bc-037d-4a90-a5e5-df63d52ea80a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 84,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881300804,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "b9a131fa-fbf0-4c51-8192-eee90089c5c8",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428567.045,
+        "release_ms": 1797839428675.636
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839428865.09,
+        "release_ms": 1797839428980.674
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429340.734,
+        "release_ms": 1797839429349.189
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429654.371,
+        "release_ms": 1797839429668.114
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839429987.868,
+        "release_ms": 1797839430022.729
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "b9a131fa-fbf0-4c51-8192-eee90089c5c8",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 85,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": "fresh-group-08",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881310800,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "689283fc-b915-49b9-be50-74c5807a0af1",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428622.249,
+        "release_ms": 1797839428807.856
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429111.07,
+        "release_ms": 1797839429166.175
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429379.464,
+        "release_ms": 1797839429588.544
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429900.337,
+        "release_ms": 1797839430037.696
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430302.66,
+        "release_ms": 1797839430401.927
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "689283fc-b915-49b9-be50-74c5807a0af1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 86,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": "fresh-group-08",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881310801,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "832895da-7c1d-46f6-b50d-89af8d42b7e2",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428606.484,
+        "release_ms": 1797839428786.851
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429005.994,
+        "release_ms": 1797839429238.859
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429401.191,
+        "release_ms": 1797839429667.427
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429898.867,
+        "release_ms": 1797839430045.038
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430306.94,
+        "release_ms": 1797839430422.701
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "832895da-7c1d-46f6-b50d-89af8d42b7e2",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 87,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": "fresh-group-08",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881310802,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "812779ab-a7c7-475d-96c6-43f729701b31",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428547.587,
+        "release_ms": 1797839428765.687
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839428963.155,
+        "release_ms": 1797839429188.502
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429546.755,
+        "release_ms": 1797839429639.489
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429972.181,
+        "release_ms": 1797839430043.868
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430212.021,
+        "release_ms": 1797839430355.964
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "812779ab-a7c7-475d-96c6-43f729701b31",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 88,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": "fresh-group-08",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881310803,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "caa70078-41df-41cb-986c-90d27b89695a",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428720.994,
+        "release_ms": 1797839428766.638
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429152.739,
+        "release_ms": 1797839429255.517
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429500.039,
+        "release_ms": 1797839429663.102
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429941.402,
+        "release_ms": 1797839430090.535
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430317.74,
+        "release_ms": 1797839430384.797
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "caa70078-41df-41cb-986c-90d27b89695a",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 89,
+    "matched_pair_id": "fresh-pair-08",
+    "experimental_group_id": "fresh-group-08",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 0,
+    "seed": 881310804,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "2cdde1aa-c09e-417f-8b98-1d2ab8da9fec",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839428716.265,
+        "release_ms": 1797839428808.264
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839429123.288,
+        "release_ms": 1797839429227.369
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839429470.949,
+        "release_ms": 1797839429616.525
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839429861.853,
+        "release_ms": 1797839430036.835
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839430246.043,
+        "release_ms": 1797839430364.785
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2cdde1aa-c09e-417f-8b98-1d2ab8da9fec",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 90,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881300900,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "786d3568-b378-4680-bedf-b63f010ffa19",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432090.108,
+        "release_ms": 1797839432116.863
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432205.323,
+        "release_ms": 1797839432275.822
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432316.298,
+        "release_ms": 1797839432327.261
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432365.303,
+        "release_ms": 1797839432437.023
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432483.148,
+        "release_ms": 1797839432593.647
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "786d3568-b378-4680-bedf-b63f010ffa19",
+      "page": "home",
+      "queued": 0,
+      "delivered": 19,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 91,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881300901,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "ee08884c-ff3e-414e-ac6b-44c71ecfde09",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432212.159,
+        "release_ms": 1797839432243.711
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432317.522,
+        "release_ms": 1797839432349.815
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432399.677,
+        "release_ms": 1797839432524.885
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432567.117,
+        "release_ms": 1797839432594.699
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432648.425,
+        "release_ms": 1797839432760.532
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "ee08884c-ff3e-414e-ac6b-44c71ecfde09",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 92,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881300902,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "5e4af002-0c5c-43cb-a311-0260dcb1e528",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432349.938,
+        "release_ms": 1797839432452.02
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432516.715,
+        "release_ms": 1797839432644.127
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432683.281,
+        "release_ms": 1797839432686.825
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432732.495,
+        "release_ms": 1797839432770.677
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432816.15,
+        "release_ms": 1797839432852.221
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "5e4af002-0c5c-43cb-a311-0260dcb1e528",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 93,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881300903,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "fe788e60-4470-4f1c-9c2a-ed426b253a18",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432254.596,
+        "release_ms": 1797839432361.175
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432434.186,
+        "release_ms": 1797839432450.031
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432515.787,
+        "release_ms": 1797839432545.126
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432599.128,
+        "release_ms": 1797839432662.279
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432718.72,
+        "release_ms": 1797839432741.0
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "fe788e60-4470-4f1c-9c2a-ed426b253a18",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 94,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881300904,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "bee4605c-559a-4168-992e-e25c123ed9d6",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432180.641,
+        "release_ms": 1797839432285.838
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432366.065,
+        "release_ms": 1797839432485.304
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432533.076,
+        "release_ms": 1797839432671.386
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432718.747,
+        "release_ms": 1797839432872.633
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432915.75,
+        "release_ms": 1797839432939.854
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bee4605c-559a-4168-992e-e25c123ed9d6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 95,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": "fresh-group-09",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881310900,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a52ee1b2-f173-4d61-a4d4-b735af0f1560",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432250.526,
+        "release_ms": 1797839432508.755
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432584.54,
+        "release_ms": 1797839432670.513
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432718.752,
+        "release_ms": 1797839432735.439
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432800.278,
+        "release_ms": 1797839432956.02
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432998.33,
+        "release_ms": 1797839433084.113
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a52ee1b2-f173-4d61-a4d4-b735af0f1560",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 96,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": "fresh-group-09",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881310901,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "95f1bbfa-2afd-45d2-82ea-095ba19596cb",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432331.43,
+        "release_ms": 1797839432487.332
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432567.276,
+        "release_ms": 1797839432645.674
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432700.055,
+        "release_ms": 1797839432820.707
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432872.707,
+        "release_ms": 1797839432962.865
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839433015.081,
+        "release_ms": 1797839433115.592
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "95f1bbfa-2afd-45d2-82ea-095ba19596cb",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 97,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": "fresh-group-09",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881310902,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "be8b69fe-c719-4c61-b0a6-6c652b296451",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432384.044,
+        "release_ms": 1797839432520.3
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432584.514,
+        "release_ms": 1797839432610.175
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432666.67,
+        "release_ms": 1797839432836.8
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432883.311,
+        "release_ms": 1797839432984.997
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839433032.239,
+        "release_ms": 1797839433050.662
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "be8b69fe-c719-4c61-b0a6-6c652b296451",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 98,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": "fresh-group-09",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881310903,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "a7db6496-a7ac-4c49-b42e-017b54155781",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432415.138,
+        "release_ms": 1797839432513.457
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432584.546,
+        "release_ms": 1797839432601.324
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432666.531,
+        "release_ms": 1797839432783.672
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432833.095,
+        "release_ms": 1797839432923.648
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839432965.482,
+        "release_ms": 1797839433134.856
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "a7db6496-a7ac-4c49-b42e-017b54155781",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 99,
+    "matched_pair_id": "fresh-pair-09",
+    "experimental_group_id": "fresh-group-09",
+    "true_class": "Coordinated Bot",
+    "profile": "fast",
+    "task_variant": 1,
+    "seed": 881310904,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "af48a5c9-4332-48ff-8cab-e9bf72873b98",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839432275.438,
+        "release_ms": 1797839432501.626
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839432567.165,
+        "release_ms": 1797839432630.866
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839432683.4,
+        "release_ms": 1797839432757.054
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839432800.24,
+        "release_ms": 1797839432964.029
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839433015.066,
+        "release_ms": 1797839433036.304
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "af48a5c9-4332-48ff-8cab-e9bf72873b98",
+      "page": "home",
+      "queued": 0,
+      "delivered": 20,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 100,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881301000,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "f3b8d50d-97b7-488d-bec9-5f4d65afd49c",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434003.709,
+        "release_ms": 1797839434145.948
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434352.671,
+        "release_ms": 1797839434384.282
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434484.816,
+        "release_ms": 1797839434568.465
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839434772.376,
+        "release_ms": 1797839434830.677
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839434983.208,
+        "release_ms": 1797839435000.447
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f3b8d50d-97b7-488d-bec9-5f4d65afd49c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 101,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881301001,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "afb7fb8d-e6a2-4989-a747-0959489d148c",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434146.209,
+        "release_ms": 1797839434273.66
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434468.257,
+        "release_ms": 1797839434511.572
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434702.568,
+        "release_ms": 1797839434861.396
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839435064.472,
+        "release_ms": 1797839435081.845
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435286.908,
+        "release_ms": 1797839435319.155
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "afb7fb8d-e6a2-4989-a747-0959489d148c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 102,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881301002,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "8ca99fbe-d8bc-4dc7-bee5-64cc1237c94e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434116.824,
+        "release_ms": 1797839434215.932
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434362.453,
+        "release_ms": 1797839434518.023
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434680.06,
+        "release_ms": 1797839434710.453
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839434951.989,
+        "release_ms": 1797839435071.533
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435226.418,
+        "release_ms": 1797839435333.193
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8ca99fbe-d8bc-4dc7-bee5-64cc1237c94e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 103,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881301003,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "76573215-671e-4d25-b7ed-542dae72ab07",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434163.576,
+        "release_ms": 1797839434255.519
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434445.236,
+        "release_ms": 1797839434536.897
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434709.304,
+        "release_ms": 1797839434821.207
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839435015.113,
+        "release_ms": 1797839435152.952
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435250.434,
+        "release_ms": 1797839435349.323
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "76573215-671e-4d25-b7ed-542dae72ab07",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 104,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881301004,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "624d8715-b2fa-40a8-a24f-3fb92c35e8e0",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434152.224,
+        "release_ms": 1797839434306.468
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434487.366,
+        "release_ms": 1797839434578.754
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434718.382,
+        "release_ms": 1797839434719.024
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839434969.548,
+        "release_ms": 1797839435034.482
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435171.137,
+        "release_ms": 1797839435263.934
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "624d8715-b2fa-40a8-a24f-3fb92c35e8e0",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 105,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": "fresh-group-10",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881311000,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "bf734fad-074f-4f88-a876-c0ec1bc59019",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434092.482,
+        "release_ms": 1797839434194.512
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434350.662,
+        "release_ms": 1797839434547.226
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434702.602,
+        "release_ms": 1797839434879.874
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839434984.892,
+        "release_ms": 1797839435214.08
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435336.742,
+        "release_ms": 1797839435529.135
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "bf734fad-074f-4f88-a876-c0ec1bc59019",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 106,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": "fresh-group-10",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881311001,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "f5232d3d-1700-4cdb-977d-cc1003970dc6",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434091.902,
+        "release_ms": 1797839434174.683
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434330.814,
+        "release_ms": 1797839434579.56
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434821.176,
+        "release_ms": 1797839434860.939
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839434953.53,
+        "release_ms": 1797839435254.407
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435433.975,
+        "release_ms": 1797839435513.874
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "f5232d3d-1700-4cdb-977d-cc1003970dc6",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 107,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": "fresh-group-10",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881311002,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "8b2c5eb4-18ce-41d6-9329-c72ddc16a1fc",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434152.9,
+        "release_ms": 1797839434246.774
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434520.586,
+        "release_ms": 1797839434575.374
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434753.552,
+        "release_ms": 1797839434937.575
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839435152.317,
+        "release_ms": 1797839435172.217
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435324.578,
+        "release_ms": 1797839435530.057
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "8b2c5eb4-18ce-41d6-9329-c72ddc16a1fc",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 108,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": "fresh-group-10",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881311003,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "e1cfc0cf-4cf6-4397-be76-91b630681453",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434012.493,
+        "release_ms": 1797839434262.48
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434484.169,
+        "release_ms": 1797839434618.218
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434848.902,
+        "release_ms": 1797839434920.734
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839435077.871,
+        "release_ms": 1797839435217.341
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435348.81,
+        "release_ms": 1797839435483.35
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "e1cfc0cf-4cf6-4397-be76-91b630681453",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 109,
+    "matched_pair_id": "fresh-pair-10",
+    "experimental_group_id": "fresh-group-10",
+    "true_class": "Coordinated Bot",
+    "profile": "random",
+    "task_variant": 2,
+    "seed": 881311004,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "037eb125-d943-4d3f-8d27-7350bd6d52df",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839434076.411,
+        "release_ms": 1797839434166.441
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839434422.549,
+        "release_ms": 1797839434596.455
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839434771.2,
+        "release_ms": 1797839434867.045
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839435019.393,
+        "release_ms": 1797839435216.254
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839435352.919,
+        "release_ms": 1797839435494.112
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "037eb125-d943-4d3f-8d27-7350bd6d52df",
+      "page": "home",
+      "queued": 0,
+      "delivered": 21,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 110,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881301100,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "c421cd99-e5a0-4f30-8a87-5f62abe7e615",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437566.765,
+        "release_ms": 1797839437575.434
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839437862.391,
+        "release_ms": 1797839438020.158
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438340.807,
+        "release_ms": 1797839438488.315
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438783.364,
+        "release_ms": 1797839438891.662
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439043.945,
+        "release_ms": 1797839439174.015
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "c421cd99-e5a0-4f30-8a87-5f62abe7e615",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 111,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881301101,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "26a39274-76e9-46f2-ac5f-c7de72214d39",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437596.135,
+        "release_ms": 1797839437605.28
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839437991.513,
+        "release_ms": 1797839438034.313
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438201.794,
+        "release_ms": 1797839438246.653
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438482.781,
+        "release_ms": 1797839438602.494
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839438758.454,
+        "release_ms": 1797839438898.158
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "26a39274-76e9-46f2-ac5f-c7de72214d39",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 112,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881301102,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "443e4f07-18a1-4d6e-a5ad-932bae0fe953",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437800.547,
+        "release_ms": 1797839437933.9
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438158.149,
+        "release_ms": 1797839438265.428
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438467.261,
+        "release_ms": 1797839438581.994
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438871.682,
+        "release_ms": 1797839438954.526
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439167.108,
+        "release_ms": 1797839439228.83
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "443e4f07-18a1-4d6e-a5ad-932bae0fe953",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 113,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881301103,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "54625ce4-85dd-4eeb-b5f5-e306180e829c",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437674.419,
+        "release_ms": 1797839437716.676
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839437966.746,
+        "release_ms": 1797839438021.698
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438217.378,
+        "release_ms": 1797839438285.216
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438505.088,
+        "release_ms": 1797839438565.168
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839438811.519,
+        "release_ms": 1797839438854.829
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "54625ce4-85dd-4eeb-b5f5-e306180e829c",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 114,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": null,
+    "true_class": "Individual Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881301104,
+    "coordination_mechanism": "independent task scheduler",
+    "status": "finished",
+    "session_id": "2b5b88e6-c658-46ff-8433-861b908a83a1",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437515.949,
+        "release_ms": 1797839437620.274
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839437872.161,
+        "release_ms": 1797839437945.102
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438320.318,
+        "release_ms": 1797839438321.844
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438503.71,
+        "release_ms": 1797839438585.954
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839438798.642,
+        "release_ms": 1797839438864.069
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "2b5b88e6-c658-46ff-8433-861b908a83a1",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 115,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": "fresh-group-11",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881311100,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "3f79e332-8e06-4405-9a95-f74d82c6e037",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437601.805,
+        "release_ms": 1797839437827.678
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438119.184,
+        "release_ms": 1797839438228.452
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438448.435,
+        "release_ms": 1797839438677.645
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438989.759,
+        "release_ms": 1797839438993.735
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439202.889,
+        "release_ms": 1797839439401.471
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "3f79e332-8e06-4405-9a95-f74d82c6e037",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 116,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": "fresh-group-11",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881311101,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "62396da9-b7c8-43f2-8d25-92fb338cc160",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437431.133,
+        "release_ms": 1797839437782.089
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438031.849,
+        "release_ms": 1797839438202.288
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438389.633,
+        "release_ms": 1797839438652.555
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438940.332,
+        "release_ms": 1797839439085.599
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439328.764,
+        "release_ms": 1797839439416.25
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "62396da9-b7c8-43f2-8d25-92fb338cc160",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 117,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": "fresh-group-11",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881311102,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "59f609d8-5ade-47b2-97e9-6a1b7d05b60e",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437708.187,
+        "release_ms": 1797839437827.882
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438122.367,
+        "release_ms": 1797839438180.725
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438417.104,
+        "release_ms": 1797839438636.241
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438965.79,
+        "release_ms": 1797839439025.179
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439217.334,
+        "release_ms": 1797839439450.037
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "59f609d8-5ade-47b2-97e9-6a1b7d05b60e",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 118,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": "fresh-group-11",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881311103,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "56dcbd78-9729-4649-a8a7-2917a7cb82cc",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437566.845,
+        "release_ms": 1797839437731.669
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438047.199,
+        "release_ms": 1797839438192.835
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438491.546,
+        "release_ms": 1797839438608.135
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438847.667,
+        "release_ms": 1797839439005.275
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439368.44,
+        "release_ms": 1797839439425.578
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "56dcbd78-9729-4649-a8a7-2917a7cb82cc",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  },
+  {
+    "session_index": 119,
+    "matched_pair_id": "fresh-pair-11",
+    "experimental_group_id": "fresh-group-11",
+    "true_class": "Coordinated Bot",
+    "profile": "mimic",
+    "task_variant": 3,
+    "seed": 881311104,
+    "coordination_mechanism": "five barrier checkpoints with bounded post-barrier jitter",
+    "status": "finished",
+    "session_id": "0f34e63b-159c-4251-be3d-18dd34a9560d",
+    "checkpoints": [
+      {
+        "index": 0,
+        "arrive_ms": 1797839437667.576,
+        "release_ms": 1797839437819.097
+      },
+      {
+        "index": 1,
+        "arrive_ms": 1797839438172.506,
+        "release_ms": 1797839438234.557
+      },
+      {
+        "index": 2,
+        "arrive_ms": 1797839438607.081,
+        "release_ms": 1797839438699.436
+      },
+      {
+        "index": 3,
+        "arrive_ms": 1797839438904.536,
+        "release_ms": 1797839439013.141
+      },
+      {
+        "index": 4,
+        "arrive_ms": 1797839439190.155,
+        "release_ms": 1797839439397.681
+      }
+    ],
+    "receipt": {
+      "version": "0.1.0",
+      "schema": "botprint.events.v1",
+      "status": "ended",
+      "sessionId": "0f34e63b-159c-4251-be3d-18dd34a9560d",
+      "page": "home",
+      "queued": 0,
+      "delivered": 22,
+      "dropped": 0,
+      "lastError": null
+    }
+  }
+]

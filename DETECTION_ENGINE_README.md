@@ -1,0 +1,9 @@
+# BotPrint Detection Engine V1
+
+Run `python -m research_engine.pipeline --validate`, then `python -m research_engine.detection` from the repository root with Python 3.12 and `requirements-research.txt` installed. Inputs are locally generated processed CSVs. No network service, model training, or participant export is involved.
+
+The default fingerprint uses click and key interval mean and median, in milliseconds, with at least two positive observations per source event type. Historical mouse and scroll speed units cannot be verified from the available independent SDK, so they are excluded from this detection vector. Missing values remain missing. `Standardizer.fit()` must receive training rows only. The deterministic holdout assigns every fifth sorted matched-pair identifier to holdout; all sessions of a pair stay together. Threshold selection uses training pair edges only.
+
+`behavioural_fingerprints.csv` contains the four interval values and a row index; identifiers and ground truth live in `fingerprint_metadata.csv`. `pairwise_similarity.csv` includes behavioural scores for all bot pairs. `matched_pair_evidence.csv` contains sequence and relative-timing evidence for the controlled matched-pair analysis; its selection is based on experimental metadata and must not be used as an open-world predictor. Candidate groups use only behavioural scores on all held-out session pairs. Ground-truth metadata is used for controlled evaluation, never for candidate edges. Relative timing uses monotonic `ElapsedMs` observations; absolute clock synchronization has not been verified. A graph component is only a candidate, not proof of coordination.
+
+The pairwise method has quadratic scaling. Reports under `datasets/reports/` give actual measured performance and held-out metrics. The human versus bot dataset remains exploratory until feature units and participant identity can be verified. No supervised classifier has been trained.

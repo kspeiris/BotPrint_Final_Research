@@ -1,0 +1,381 @@
+{
+  "data": {
+    "sessions": 120,
+    "events": 2458,
+    "finished": 120,
+    "fresh_untouched_after_design": true
+  },
+  "v2_2_baseline": {
+    "outcomes": {
+      "Individual Bot": 120
+    },
+    "coordinated_recall": 0.0
+  },
+  "v3_session_scope": {
+    "outcomes": {
+      "Individual Bot": 91,
+      "Coordinated Bot": 29
+    },
+    "coordinated_recall": 0.38333333333333336,
+    "individual_false_coordination_alarms": 6
+  },
+  "v3_pairwise_edges": {
+    "tp": 13,
+    "fp": 4,
+    "fn": 107,
+    "tn": 7016,
+    "precision": 0.7647058823529411,
+    "recall": 0.10833333333333334,
+    "f1": 0.1897810218978102,
+    "false_positive_rate": 0.0005698005698005698,
+    "false_negative_rate": 0.8916666666666667,
+    "pairs": 7140
+  },
+  "v3_group_co_membership": {
+    "tp": 17,
+    "fp": 5,
+    "fn": 103,
+    "tn": 7015,
+    "precision": 0.7727272727272727,
+    "recall": 0.14166666666666666,
+    "f1": 0.23943661971830985,
+    "false_positive_rate": 0.0007122507122507123,
+    "false_negative_rate": 0.8583333333333333,
+    "pairs": 7140
+  },
+  "synchronization_audit": {
+    "Individual Bot": {
+      "checkpoints": 60,
+      "median_spread_ms": 316.5,
+      "mean_spread_ms": 299.3666666666667,
+      "max_spread_ms": 584.0,
+      "spreads_ms": [
+        225.0,
+        264.0,
+        349.0,
+        349.0,
+        349.0,
+        183.0,
+        266.0,
+        317.0,
+        200.0,
+        165.0,
+        350.0,
+        384.0,
+        584.0,
+        416.0,
+        448.0,
+        98.0,
+        101.0,
+        115.0,
+        118.0,
+        150.0,
+        298.0,
+        216.0,
+        352.0,
+        351.0,
+        398.0,
+        232.0,
+        333.0,
+        419.0,
+        485.0,
+        516.0,
+        130.0,
+        182.0,
+        318.0,
+        284.0,
+        432.0,
+        299.0,
+        266.0,
+        350.0,
+        316.0,
+        265.0,
+        248.0,
+        184.0,
+        200.0,
+        249.0,
+        299.0,
+        313.0,
+        366.0,
+        368.0,
+        434.0,
+        367.0,
+        150.0,
+        201.0,
+        281.0,
+        317.0,
+        349.0,
+        333.0,
+        334.0,
+        334.0,
+        380.0,
+        382.0
+      ]
+    },
+    "Coordinated Bot": {
+      "checkpoints": 60,
+      "median_spread_ms": 81.5,
+      "mean_spread_ms": 75.38333333333334,
+      "max_spread_ms": 117.0,
+      "spreads_ms": [
+        82.0,
+        51.0,
+        37.0,
+        66.0,
+        85.0,
+        67.0,
+        100.0,
+        83.0,
+        83.0,
+        84.0,
+        83.0,
+        98.0,
+        81.0,
+        67.0,
+        55.0,
+        66.0,
+        32.0,
+        100.0,
+        83.0,
+        99.0,
+        32.0,
+        66.0,
+        52.0,
+        101.0,
+        100.0,
+        115.0,
+        66.0,
+        66.0,
+        84.0,
+        67.0,
+        99.0,
+        67.0,
+        100.0,
+        84.0,
+        51.0,
+        65.0,
+        115.0,
+        100.0,
+        65.0,
+        117.0,
+        50.0,
+        83.0,
+        88.0,
+        49.0,
+        66.0,
+        18.0,
+        52.0,
+        84.0,
+        66.0,
+        84.0,
+        101.0,
+        66.0,
+        85.0,
+        84.0,
+        51.0,
+        100.0,
+        50.0,
+        101.0,
+        81.0,
+        50.0
+      ]
+    }
+  },
+  "by_profile": {
+    "fast": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 33,
+      "tn": 738,
+      "precision": 0.7777777777777778,
+      "recall": 0.175,
+      "f1": 0.2857142857142857,
+      "false_positive_rate": 0.002702702702702703,
+      "false_negative_rate": 0.825,
+      "pairs": 780
+    },
+    "mimic": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 38,
+      "tn": 739,
+      "precision": 0.6666666666666666,
+      "recall": 0.05,
+      "f1": 0.09302325581395349,
+      "false_positive_rate": 0.0013513513513513514,
+      "false_negative_rate": 0.95,
+      "pairs": 780
+    },
+    "random": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 36,
+      "tn": 739,
+      "precision": 0.8,
+      "recall": 0.1,
+      "f1": 0.17777777777777778,
+      "false_positive_rate": 0.0013513513513513514,
+      "false_negative_rate": 0.9,
+      "pairs": 780
+    }
+  },
+  "candidate_groups": [
+    {
+      "candidate_id": 0,
+      "size": 3,
+      "members": [
+        "56598d32-78d7-4e44-bb4a-b6a7ab9e102b",
+        "af3d868c-3ee8-4b4d-8733-df708dcac58b",
+        "962b05b2-3145-4c55-9c27-585f4c2e9a8d"
+      ],
+      "truth_composition": {
+        "independent": 1,
+        "fresh-group-00": 2
+      },
+      "purity": 0.6666666666666666
+    },
+    {
+      "candidate_id": 1,
+      "size": 2,
+      "members": [
+        "4df40e0a-0f23-407d-a9a4-2ddef6ba134d",
+        "bfa8f341-1f47-4c3e-a254-e4c6b295167d"
+      ],
+      "truth_composition": {
+        "fresh-group-00": 2
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 2,
+      "size": 3,
+      "members": [
+        "b3113797-9e81-4830-97fc-10ea7ffe43d4",
+        "43e26cb4-2f9e-4be5-98f0-586dd0f1d9c6",
+        "fc12129c-b9a5-40ed-9253-12303f5fb21a"
+      ],
+      "truth_composition": {
+        "fresh-group-01": 3
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 3,
+      "size": 2,
+      "members": [
+        "13f965c6-8ad2-475a-9186-a6c7d7bc76c9",
+        "ba15e96d-991e-404d-8ae6-edbe13b73f31"
+      ],
+      "truth_composition": {
+        "fresh-group-02": 2
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 4,
+      "size": 3,
+      "members": [
+        "d05d8105-fe20-4790-9acf-4f7f11f37707",
+        "1e1cc257-89e3-4471-a265-13d3fcd6a6bc",
+        "a566951c-1ff4-45e0-bcdd-5caeba1d8fa6"
+      ],
+      "truth_composition": {
+        "fresh-group-03": 3
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 5,
+      "size": 3,
+      "members": [
+        "76492608-f3e0-4ffe-978d-1a6c0908392a",
+        "68f68960-844b-4580-ba48-f164df2366b8",
+        "a136a022-6224-4de7-89d9-ec0858a5ab32"
+      ],
+      "truth_composition": {
+        "fresh-group-04": 3
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 6,
+      "size": 2,
+      "members": [
+        "d0780c1b-9cd5-4d99-bd51-4d5c32e352f3",
+        "8c19e890-1125-4a46-9f7e-e20faf0cc4bb"
+      ],
+      "truth_composition": {
+        "independent": 2
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 7,
+      "size": 2,
+      "members": [
+        "67aab658-a1c0-4269-a497-4a0a9c94cff4",
+        "551d0c28-ec06-491f-ae0e-65246ecf63f5"
+      ],
+      "truth_composition": {
+        "independent": 2
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 8,
+      "size": 3,
+      "members": [
+        "45d950b6-c022-43cd-a7cd-983db488cded",
+        "0f032d78-3446-45ca-bec6-4b1d7fc92fcf",
+        "f7c4b60f-ee6f-48c0-9ed7-885b846c3f59"
+      ],
+      "truth_composition": {
+        "fresh-group-06": 3
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 9,
+      "size": 2,
+      "members": [
+        "be8b69fe-c719-4c61-b0a6-6c652b296451",
+        "af48a5c9-4332-48ff-8cab-e9bf72873b98"
+      ],
+      "truth_composition": {
+        "fresh-group-09": 2
+      },
+      "purity": 1.0
+    },
+    {
+      "candidate_id": 10,
+      "size": 2,
+      "members": [
+        "f3b8d50d-97b7-488d-bec9-5f4d65afd49c",
+        "f5232d3d-1700-4cdb-977d-cc1003970dc6"
+      ],
+      "truth_composition": {
+        "independent": 1,
+        "fresh-group-10": 1
+      },
+      "purity": 0.5
+    },
+    {
+      "candidate_id": 11,
+      "size": 2,
+      "members": [
+        "3f79e332-8e06-4405-9a95-f74d82c6e037",
+        "0f34e63b-159c-4251-be3d-18dd34a9560d"
+      ],
+      "truth_composition": {
+        "fresh-group-11": 2
+      },
+      "purity": 1.0
+    }
+  ],
+  "limitations": [
+    "No human sessions are in this fresh controlled workload",
+    "V3 policy was trained on Validation V1",
+    "Session outcome is derived from graph membership for bot-only comparison",
+    "This is a held-out workload for this development artifact, not a production model validation"
+  ]
+}

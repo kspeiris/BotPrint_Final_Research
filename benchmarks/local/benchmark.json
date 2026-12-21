@@ -1,0 +1,1367 @@
+{
+  "environment": {
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "backend": "http://127.0.0.1:8010",
+    "demo": "http://localhost:5174",
+    "workload": "fictional clicks and approved typing; browser contexts isolated",
+    "repeats": 5
+  },
+  "multi_session": {
+    "kind": "actual_browser_multi_session",
+    "runs": [
+      {
+        "count": 5,
+        "sessions": [
+          {
+            "session_id": "cc7cb7c2-6e38-400a-ba38-8d1d8e8b4556",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 250
+              },
+              {
+                "status": 200,
+                "bytes": 290
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "cc7cb7c2-6e38-400a-ba38-8d1d8e8b4556",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.0001161736925461168,
+              "coordination_evidence_score": 0.9332988322078309,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "4295070e-a21b-4123-be50-037360b4d5e2",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "4295070e-a21b-4123-be50-037360b4d5e2",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011390036391691507,
+              "coordination_evidence_score": 0.9332988322078309,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "fb346914-1770-4545-a22d-937feb1d76fc",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1251
+              },
+              {
+                "status": 200,
+                "bytes": 1291
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "fb346914-1770-4545-a22d-937feb1d76fc",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9369096100548643,
+              "human_bot_score": 0.0006846191443339989,
+              "coordination_evidence_score": 0.00388489144376706,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "6f9c10a4-fdc3-4062-98ba-4f4ba66c765f",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1011
+              },
+              {
+                "status": 200,
+                "bytes": 1171
+              },
+              {
+                "status": 200,
+                "bytes": 410
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "6f9c10a4-fdc3-4062-98ba-4f4ba66c765f",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9549483499441788,
+              "human_bot_score": 0.002662018808077396,
+              "coordination_evidence_score": 0.008980491248048636,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "8922fe94-fc0b-4ce9-ab2f-65fe94ae47bb",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 891
+              },
+              {
+                "status": 200,
+                "bytes": 571
+              },
+              {
+                "status": 200,
+                "bytes": 1131
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "8922fe94-fc0b-4ce9-ab2f-65fe94ae47bb",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.8731565647836065,
+              "human_bot_score": 0.009543540585633012,
+              "coordination_evidence_score": 0.008980491248048636,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          }
+        ],
+        "batch_ms": 14.135624999653373,
+        "total_ms": 18767.51825000065,
+        "eligible": 5,
+        "candidate_count": 5,
+        "outcomes": {
+          "Human": 0,
+          "Individual Bot": 5,
+          "Coordinated Bot": 0,
+          "Inconclusive": 0
+        }
+      },
+      {
+        "count": 10,
+        "sessions": [
+          {
+            "session_id": "1150509f-6f31-449e-a5b0-3dd033002ff4",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "1150509f-6f31-449e-a5b0-3dd033002ff4",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011452588003038463,
+              "coordination_evidence_score": 0.9413054153649301,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "c9770784-544e-40ae-9c93-f819aaf84b01",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "c9770784-544e-40ae-9c93-f819aaf84b01",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011255176404329895,
+              "coordination_evidence_score": 0.940732375812274,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "b7d0b13e-177d-43d3-ad9a-310d7b2b1525",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "b7d0b13e-177d-43d3-ad9a-310d7b2b1525",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011350072010490548,
+              "coordination_evidence_score": 0.9408121284959531,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "b68567d8-b3c1-49ba-b4a2-e4642382aebd",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "b68567d8-b3c1-49ba-b4a2-e4642382aebd",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011272400477466933,
+              "coordination_evidence_score": 0.9413054153649301,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "0ec54043-1ba9-4c20-a30e-fa1210676759",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "0ec54043-1ba9-4c20-a30e-fa1210676759",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.00011238075108274224,
+              "coordination_evidence_score": 0.9347903370811179,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "6921423e-fd53-49c4-ad87-3e419ca434c6",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 491
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "6921423e-fd53-49c4-ad87-3e419ca434c6",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9887205387205387,
+              "human_bot_score": 4.52203482182972e-05,
+              "coordination_evidence_score": 0.03621007795013866,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "9c33a028-8002-4e00-b13e-950f78fe7512",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2011
+              },
+              {
+                "status": 200,
+                "bytes": 531
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "9c33a028-8002-4e00-b13e-950f78fe7512",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9377930687014807,
+              "human_bot_score": 0.00017956569756283542,
+              "coordination_evidence_score": 0.6289282806243836,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "405f3ca8-863f-4ffc-a8d6-4935f5a6db2f",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1251
+              },
+              {
+                "status": 200,
+                "bytes": 1291
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "405f3ca8-863f-4ffc-a8d6-4935f5a6db2f",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9369096100548643,
+              "human_bot_score": 0.000690377593194041,
+              "coordination_evidence_score": 0.0069358349553007995,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "1d53a48f-da84-4088-b4a3-d906f0cd623a",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1011
+              },
+              {
+                "status": 200,
+                "bytes": 1051
+              },
+              {
+                "status": 200,
+                "bytes": 531
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "1d53a48f-da84-4088-b4a3-d906f0cd623a",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9549483499441788,
+              "human_bot_score": 0.0026279204510545016,
+              "coordination_evidence_score": 0.0068023624534817315,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "470ca4fc-b5f4-4a02-8cb5-8be59c3c50e2",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 891
+              },
+              {
+                "status": 200,
+                "bytes": 571
+              },
+              {
+                "status": 200,
+                "bytes": 1131
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "470ca4fc-b5f4-4a02-8cb5-8be59c3c50e2",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.8731565647836065,
+              "human_bot_score": 0.009715626978858298,
+              "coordination_evidence_score": 0.0068023624534817315,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          }
+        ],
+        "batch_ms": 15.238707999742473,
+        "total_ms": 29950.73083399984,
+        "eligible": 10,
+        "candidate_count": 15,
+        "outcomes": {
+          "Human": 0,
+          "Individual Bot": 10,
+          "Coordinated Bot": 0,
+          "Inconclusive": 0
+        }
+      },
+      {
+        "count": 20,
+        "sessions": [
+          {
+            "session_id": "97dec962-7069-418e-8b11-57956842aa94",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "97dec962-7069-418e-8b11-57956842aa94",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011384607741123356,
+              "coordination_evidence_score": 0.9414175952953919,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "3388e13a-7350-4230-a864-7f684e63d5e1",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 491
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "3388e13a-7350-4230-a864-7f684e63d5e1",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9267854526978541,
+              "human_bot_score": 0.0001070422177361278,
+              "coordination_evidence_score": 0.925138718205822,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "e66f1e7e-de30-439b-b4e2-074f9f29804c",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "e66f1e7e-de30-439b-b4e2-074f9f29804c",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011157946782760459,
+              "coordination_evidence_score": 0.9412797769894026,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "5ae1c7af-9ff7-4136-9275-81c90263c748",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "5ae1c7af-9ff7-4136-9275-81c90263c748",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.0001115169530959137,
+              "coordination_evidence_score": 0.9413152727087043,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "88df33c4-2b9b-45e4-a96d-f4ae27009581",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "88df33c4-2b9b-45e4-a96d-f4ae27009581",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011364130740690499,
+              "coordination_evidence_score": 0.9320574163697078,
+              "candidate_group_id": "candidate-1",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "28e7c906-da73-4dcb-ab4d-9efd3c3e95b9",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "28e7c906-da73-4dcb-ab4d-9efd3c3e95b9",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.00011028868160225265,
+              "coordination_evidence_score": 0.9367087557556204,
+              "candidate_group_id": null,
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "e8d28158-ec79-4cad-9758-af8e05046981",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "e8d28158-ec79-4cad-9758-af8e05046981",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.00011040216702661544,
+              "coordination_evidence_score": 0.9410089937892955,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "8d37b4e8-46c3-40e5-936b-1c2fb6445968",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "8d37b4e8-46c3-40e5-936b-1c2fb6445968",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.0001120852118817474,
+              "coordination_evidence_score": 0.9414175952953919,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "5548419f-e0dc-4e72-b0d0-795f3648685e",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 370
+              },
+              {
+                "status": 200,
+                "bytes": 170
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "5548419f-e0dc-4e72-b0d0-795f3648685e",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9171558230682244,
+              "human_bot_score": 0.0001101102620393171,
+              "coordination_evidence_score": 0.9412797769894026,
+              "candidate_group_id": "candidate-0",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "01404ccb-d4bf-4f84-b676-75a635e6ba46",
+            "mode": "similar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 250
+              },
+              {
+                "status": 200,
+                "bytes": 290
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "01404ccb-d4bf-4f84-b676-75a635e6ba46",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9236141564015576,
+              "human_bot_score": 0.00011577918081587359,
+              "coordination_evidence_score": 0.9320574163697078,
+              "candidate_group_id": "candidate-1",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "26d3b79b-1f99-4e04-b03b-2fcdedf98554",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 491
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "26d3b79b-1f99-4e04-b03b-2fcdedf98554",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9887205387205387,
+              "human_bot_score": 4.605204000296632e-05,
+              "coordination_evidence_score": 0.9245135553239409,
+              "candidate_group_id": "candidate-2",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "8229aee9-4348-41ed-94be-59a40a170f18",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1891
+              },
+              {
+                "status": 200,
+                "bytes": 651
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "8229aee9-4348-41ed-94be-59a40a170f18",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9377930687014807,
+              "human_bot_score": 0.00018227413947042944,
+              "coordination_evidence_score": 0.9407551506320563,
+              "candidate_group_id": "candidate-3",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "01216eb6-b65d-463f-a43e-c0fb073590f7",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1251
+              },
+              {
+                "status": 200,
+                "bytes": 1291
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "01216eb6-b65d-463f-a43e-c0fb073590f7",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9369096100548643,
+              "human_bot_score": 0.0006994305791167708,
+              "coordination_evidence_score": 0.8637580457139297,
+              "candidate_group_id": "candidate-4",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "2d007366-d7f0-4b84-bdc9-fd76639b4028",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1011
+              },
+              {
+                "status": 200,
+                "bytes": 1051
+              },
+              {
+                "status": 200,
+                "bytes": 531
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "2d007366-d7f0-4b84-bdc9-fd76639b4028",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9549483499441788,
+              "human_bot_score": 0.0026543796042390235,
+              "coordination_evidence_score": 0.8912301424900119,
+              "candidate_group_id": "candidate-5",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "4b747ca1-5b8f-4400-8e7f-3dc1126db94a",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 891
+              },
+              {
+                "status": 200,
+                "bytes": 571
+              },
+              {
+                "status": 200,
+                "bytes": 1131
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "4b747ca1-5b8f-4400-8e7f-3dc1126db94a",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.8731565647836065,
+              "human_bot_score": 0.009789422508450071,
+              "coordination_evidence_score": 0.9250166426094288,
+              "candidate_group_id": "candidate-6",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "ce621181-a989-4d5d-aa32-9c610e1c5ef2",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 2051
+              },
+              {
+                "status": 200,
+                "bytes": 491
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "ce621181-a989-4d5d-aa32-9c610e1c5ef2",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9887205387205387,
+              "human_bot_score": 4.617344850933756e-05,
+              "coordination_evidence_score": 0.9245135553239409,
+              "candidate_group_id": "candidate-2",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "db44f68b-209c-4070-a956-39492257fdc7",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1891
+              },
+              {
+                "status": 200,
+                "bytes": 651
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "db44f68b-209c-4070-a956-39492257fdc7",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9377930687014807,
+              "human_bot_score": 0.00018189150590954795,
+              "coordination_evidence_score": 0.9407551506320563,
+              "candidate_group_id": "candidate-3",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "7c447f17-de85-4302-b0aa-9dcd6554e2ee",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1251
+              },
+              {
+                "status": 200,
+                "bytes": 1291
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "7c447f17-de85-4302-b0aa-9dcd6554e2ee",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9369096100548643,
+              "human_bot_score": 0.0006675745931957598,
+              "coordination_evidence_score": 0.8637580457139297,
+              "candidate_group_id": "candidate-4",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "adb485b0-ea06-4639-8339-4685dc85aaf2",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 1011
+              },
+              {
+                "status": 200,
+                "bytes": 1171
+              },
+              {
+                "status": 200,
+                "bytes": 410
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "adb485b0-ea06-4639-8339-4685dc85aaf2",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.9549483499441788,
+              "human_bot_score": 0.002545647090409208,
+              "coordination_evidence_score": 0.8912301424900119,
+              "candidate_group_id": "candidate-5",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          },
+          {
+            "session_id": "720f4f4b-186b-429f-8231-08616b8ea1eb",
+            "mode": "dissimilar",
+            "events": 61,
+            "delivered": 61,
+            "dropped": 0,
+            "outcome": "Individual Bot",
+            "network": [
+              {
+                "status": 200,
+                "bytes": 891
+              },
+              {
+                "status": 200,
+                "bytes": 571
+              },
+              {
+                "status": 200,
+                "bytes": 1131
+              }
+            ],
+            "page_errors": [],
+            "batch_detection": {
+              "SessionId": "720f4f4b-186b-429f-8231-08616b8ea1eb",
+              "outcome": "Individual Bot",
+              "model_version": "v2.2-internal",
+              "primary_model": "three-class session classifier",
+              "session_class_score": 0.8731565647836065,
+              "human_bot_score": 0.00983987353169099,
+              "coordination_evidence_score": 0.9250166426094288,
+              "candidate_group_id": "candidate-6",
+              "supporting_policy_outcome": "Individual Bot",
+              "evidence_available": true,
+              "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+            },
+            "eligible": true
+          }
+        ],
+        "batch_ms": 17.192584000440547,
+        "total_ms": 59549.95433299973,
+        "eligible": 20,
+        "candidate_count": 35,
+        "outcomes": {
+          "Human": 0,
+          "Individual Bot": 20,
+          "Coordinated Bot": 0,
+          "Inconclusive": 0
+        }
+      }
+    ]
+  },
+  "browser_performance": {
+    "kind": "actual_browser_performance",
+    "bundle_bytes": {
+      "raw": 10895,
+      "gzip": 3979,
+      "brotli": null
+    },
+    "measurements": {
+      "sdk_init_ms": {
+        "count": 5,
+        "mean": 0.8400000002235174,
+        "median": 0.8000000007450581,
+        "sd": 0.05477225588654498,
+        "p95": 0.900000000372529
+      },
+      "sdk_event_ms": {
+        "count": 5,
+        "mean": 0.31999999973922966,
+        "median": 0.2999999998137355,
+        "sd": 0.08366600234172741,
+        "p95": 0.39999999944120646
+      },
+      "baseline_event_ms": {
+        "count": 5,
+        "mean": 0.2999999998137355,
+        "median": 0.2999999998137355,
+        "sd": 0.07071067785523695,
+        "p95": 0.39999999944120646
+      },
+      "heap_delta_bytes": {
+        "count": 5,
+        "mean": 0,
+        "median": 0,
+        "sd": 0.0,
+        "p95": 0
+      }
+    },
+    "limitations": [
+      "headless Chromium timings include browser scheduling",
+      "memory unavailable when performance.memory is unsupported"
+    ]
+  },
+  "latency": {
+    "batch_detection_ms": {
+      "count": 5,
+      "mean": 12.128466600006504,
+      "median": 11.701250000442087,
+      "sd": 1.0382680887351021,
+      "p95": 13.974708000205283
+    }
+  },
+  "limitations": [
+    "classification outcomes are model outputs, not ground truth",
+    "HTTP batch timing includes feature extraction, inference and SQLite write; stages not separately instrumented"
+  ]
+}

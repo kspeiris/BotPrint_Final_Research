@@ -1,0 +1,12 @@
+{
+  "tp": 78,
+  "actual": 120,
+  "predicted": 224,
+  "precision": 0.3482142857142857,
+  "recall": 0.65,
+  "f1": 0.45348837209302323,
+  "pairs": 7140,
+  "independent": 95,
+  "mixed": 18,
+  "unrelated": 33
+}

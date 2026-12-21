@@ -1,0 +1,9 @@
+{
+  "assigned": 180,
+  "finished": 180,
+  "failed": [],
+  "sessions_with_events": 180,
+  "events": 3599,
+  "acknowledgement_failures": 0,
+  "primary_evaluation_ready": true
+}

@@ -1,0 +1,114 @@
+{
+  "architectures": {
+    "statistical_temporal": {
+      "indexed_direct_pair": {
+        "threshold": 0.85,
+        "tp": 186,
+        "fp": 199,
+        "fn": 10,
+        "tn": 15715,
+        "support": 16110,
+        "accuracy": 0.9870266914959652,
+        "precision": 0.4831168831168831,
+        "recall": 0.9489795918367347,
+        "f1": 0.6402753872633391,
+        "macro_f1": 0.8168348079526027,
+        "false_positive_rate": 0.012504712831469146,
+        "false_negative_rate": 0.05102040816326531
+      },
+      "indexed_session": {
+        "tp": 87,
+        "fp": 65,
+        "fn": 3,
+        "tn": 25,
+        "support": 180,
+        "accuracy": 0.6222222222222222,
+        "precision": 0.5723684210526315,
+        "recall": 0.9666666666666667,
+        "f1": 0.71900826446281,
+        "macro_f1": 0.571368539011066,
+        "false_positive_rate": 0.7222222222222222,
+        "false_negative_rate": 0.03333333333333333,
+        "candidate_sessions": 152,
+        "sessions": 180,
+        "coverage": 1.0,
+        "independent_bot_false_positive_rate": 0.7222222222222222,
+        "coordinated_bot_false_negative_rate": 0.03333333333333333
+      }
+    },
+    "hard_hybrid": {
+      "indexed_direct_pair": {
+        "threshold": 0.85,
+        "tp": 140,
+        "fp": 171,
+        "fn": 56,
+        "tn": 15743,
+        "support": 16110,
+        "accuracy": 0.9859093730602111,
+        "precision": 0.45016077170418006,
+        "recall": 0.7142857142857143,
+        "f1": 0.5522682445759369,
+        "macro_f1": 0.7725551483656022,
+        "false_positive_rate": 0.010745255749654393,
+        "false_negative_rate": 0.2857142857142857
+      },
+      "indexed_session": {
+        "tp": 69,
+        "fp": 56,
+        "fn": 21,
+        "tn": 34,
+        "support": 180,
+        "accuracy": 0.5722222222222222,
+        "precision": 0.552,
+        "recall": 0.7666666666666667,
+        "f1": 0.641860465116279,
+        "macro_f1": 0.5554129911788291,
+        "false_positive_rate": 0.6222222222222222,
+        "false_negative_rate": 0.23333333333333334,
+        "candidate_sessions": 125,
+        "sessions": 180,
+        "coverage": 1.0,
+        "independent_bot_false_positive_rate": 0.6222222222222222,
+        "coordinated_bot_false_negative_rate": 0.23333333333333334
+      }
+    },
+    "soft_hybrid": {
+      "indexed_direct_pair": {
+        "threshold": 0.9,
+        "tp": 109,
+        "fp": 87,
+        "fn": 87,
+        "tn": 15827,
+        "support": 16110,
+        "accuracy": 0.9891992551210428,
+        "precision": 0.5561224489795918,
+        "recall": 0.5561224489795918,
+        "f1": 0.5561224489795918,
+        "macro_f1": 0.7753277822376908,
+        "false_positive_rate": 0.005466884504210129,
+        "false_negative_rate": 0.44387755102040816
+      },
+      "indexed_session": {
+        "tp": 59,
+        "fp": 31,
+        "fn": 31,
+        "tn": 59,
+        "support": 180,
+        "accuracy": 0.6555555555555556,
+        "precision": 0.6555555555555556,
+        "recall": 0.6555555555555556,
+        "f1": 0.6555555555555556,
+        "macro_f1": 0.6555555555555556,
+        "false_positive_rate": 0.34444444444444444,
+        "false_negative_rate": 0.34444444444444444,
+        "candidate_sessions": 90,
+        "sessions": 180,
+        "coverage": 1.0,
+        "independent_bot_false_positive_rate": 0.34444444444444444,
+        "coordinated_bot_false_negative_rate": 0.34444444444444444
+      }
+    }
+  },
+  "constant_bot_and_shuffled_controls": "Development controls are in validation/hybrid_refinement/ml_contribution_ablation.json; no final ML retuning was performed.",
+  "ml_role": "session-level supporting evidence only"
+}

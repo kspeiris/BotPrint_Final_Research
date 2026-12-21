@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "variant": "exhaustive",
+      "repeat": 0,
+      "candidate_pairs": 16110,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 5.517999998119194,
+      "feature_extraction_ms": 27186.13587499931,
+      "statistical_scoring_ms": 0.00404199818149209,
+      "graph_construction_ms": 97.75954100041417,
+      "total_pipeline_ms": 28156.051792000653,
+      "peak_traced_memory_bytes": 24372916
+    },
+    {
+      "variant": "exhaustive",
+      "repeat": 1,
+      "candidate_pairs": 16110,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 6.366999998135725,
+      "feature_extraction_ms": 27429.252040998108,
+      "statistical_scoring_ms": 0.0038329999370034784,
+      "graph_construction_ms": 109.73937499875319,
+      "total_pipeline_ms": 28424.566125002457,
+      "peak_traced_memory_bytes": 24257436
+    },
+    {
+      "variant": "exhaustive",
+      "repeat": 2,
+      "candidate_pairs": 16110,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 6.254250001802575,
+      "feature_extraction_ms": 27300.525124999695,
+      "statistical_scoring_ms": 0.003584002115530893,
+      "graph_construction_ms": 97.42158299923176,
+      "total_pipeline_ms": 28270.2087079997,
+      "peak_traced_memory_bytes": 24254028
+    },
+    {
+      "variant": "indexed",
+      "repeat": 0,
+      "candidate_pairs": 2554,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 38.76533400034532,
+      "feature_extraction_ms": 4793.933584001934,
+      "statistical_scoring_ms": 0.0028329995984677225,
+      "graph_construction_ms": 97.2912079996604,
+      "total_pipeline_ms": 5076.497416001075,
+      "peak_traced_memory_bytes": 4937876
+    },
+    {
+      "variant": "indexed",
+      "repeat": 1,
+      "candidate_pairs": 2554,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 37.85674999744515,
+      "feature_extraction_ms": 4778.079584000807,
+      "statistical_scoring_ms": 0.0019170001905877143,
+      "graph_construction_ms": 96.87045800092164,
+      "total_pipeline_ms": 5058.247791999747,
+      "peak_traced_memory_bytes": 4937876
+    },
+    {
+      "variant": "indexed",
+      "repeat": 2,
+      "candidate_pairs": 2554,
+      "exhaustive_pairs": 16110,
+      "candidate_discovery_ms": 37.789750000229105,
+      "feature_extraction_ms": 4785.268999999971,
+      "statistical_scoring_ms": 0.0018749997252598405,
+      "graph_construction_ms": 97.0019170017622,
+      "total_pipeline_ms": 5065.943957997661,
+      "peak_traced_memory_bytes": 4937876
+    }
+  ],
+  "index_tolerance_ms": 100.0,
+  "notes": [
+    "ML inference is measured separately before pair processing.",
+    "Indexed non-candidate pairs are assigned zero coordination score for evaluation, so missed relationships remain false negatives."
+  ],
+  "ml_session_inference_total_ms": 233.90670799926738
+}
