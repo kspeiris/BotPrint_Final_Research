@@ -1,0 +1,42 @@
+{
+  "version": "final-candidate-freeze-v1",
+  "production_enabled": false,
+  "ml_model": "models/research_v2_2/session_primary_with_evidence.joblib",
+  "ml_model_sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+  "v3_1_feature_artifact_sha256": "6b64de8b2f121d5b4b0f10a66e26eeca2682633e19b0abf9cffc4076cdeed779",
+  "statistical_features": [
+    "overlap_fraction",
+    "click_sync_25_chance_adjusted",
+    "click_sync_50_chance_adjusted",
+    "click_sync_100_chance_adjusted",
+    "click_sync_200_chance_adjusted",
+    "keypress_sync_100_chance_adjusted",
+    "click_offset_consistency",
+    "click_median_lag_ms",
+    "click_lag_mad_ms",
+    "relative_click_timing_similarity",
+    "relative_event_sequence_similarity",
+    "navigation_path_similarity",
+    "behavioural_distance_log",
+    "behavioural_missing",
+    "absolute_clock_eligible"
+  ],
+  "statistical_weight": 0.7,
+  "soft_hybrid_ml_weight": 0.3,
+  "hard_gate_minimum_bot_evidence": 0.5,
+  "operating_thresholds": {
+    "statistical_temporal": 0.85,
+    "hard_hybrid": 0.85,
+    "soft_hybrid": 0.9
+  },
+  "index_tolerance_ms": 100.0,
+  "graph_policies": [
+    {"name": "connected", "minimum_density": null},
+    {"name": "density", "minimum_density": 0.66, "minimum_degree": 1},
+    {"name": "complete_link", "minimum_density": 1.0}
+  ],
+  "training_scope": "Validation V1 and V3 Fresh development workloads",
+  "candidate_freeze": "validation/hybrid_refinement/candidate_freeze.json",
+  "final_validation_protocol": "validation/hybrid_refinement/FINAL_VALIDATION_PROTOCOL.md",
+  "final_evaluation": "validation/final_independent_01/FINAL_RESEARCH_EVALUATION.md"
+}

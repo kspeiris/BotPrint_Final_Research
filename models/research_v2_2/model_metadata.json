@@ -1,0 +1,25 @@
+{
+  "model_path": "models/research_v2_2/session_primary_with_evidence.joblib",
+  "sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+  "version": "v2.2-internal",
+  "feature_order": [
+    "ClickIntervalMs_mean",
+    "ClickIntervalMs_median",
+    "InterKeyIntervalMs_mean",
+    "InterKeyIntervalMs_median"
+  ],
+  "units": [
+    "ms",
+    "ms",
+    "ms",
+    "ms"
+  ],
+  "architecture": "three-class Random Forest primary; coordination evidence supporting",
+  "training_dataset": "local processed BotPrint V2.2 sessions",
+  "known_limitations": [
+    "no independent participant IDs",
+    "historical speed excluded",
+    "absolute synchronization disabled",
+    "internal evaluation only"
+  ]
+}

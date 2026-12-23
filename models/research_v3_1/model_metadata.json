@@ -1,0 +1,23 @@
+{
+  "version": "v3.1-development-provisional",
+  "feature_order": [
+    "overlap_fraction",
+    "click_sync_25_chance_adjusted",
+    "click_sync_50_chance_adjusted",
+    "click_sync_100_chance_adjusted",
+    "click_sync_200_chance_adjusted",
+    "keypress_sync_100_chance_adjusted",
+    "click_offset_consistency",
+    "click_median_lag_ms",
+    "click_lag_mad_ms",
+    "relative_click_timing_similarity",
+    "relative_event_sequence_similarity",
+    "navigation_path_similarity",
+    "behavioural_distance_log",
+    "behavioural_missing",
+    "absolute_clock_eligible"
+  ],
+  "sha256": "6b64de8b2f121d5b4b0f10a66e26eeca2682633e19b0abf9cffc4076cdeed779",
+  "training_scope": "Validation V1 and V3 Fresh development data",
+  "production_enabled": false
+}

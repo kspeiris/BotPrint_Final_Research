@@ -1,0 +1,34 @@
+{
+  "version": "v3-development-provisional",
+  "feature_order": [
+    "overlap_fraction",
+    "click_alignment_25ms",
+    "click_alignment_50ms",
+    "click_alignment_100ms",
+    "keypress_alignment_50ms",
+    "keypress_alignment_100ms",
+    "click_lag_correlation",
+    "keypress_lag_correlation",
+    "relative_event_sequence_similarity",
+    "navigation_sequence_similarity",
+    "behavioural_distance_log",
+    "relative_click_timing_similarity"
+  ],
+  "units": [
+    "fraction",
+    "fraction",
+    "fraction",
+    "fraction",
+    "fraction",
+    "fraction",
+    "score",
+    "score",
+    "score",
+    "score",
+    "log_ms_distance",
+    "score"
+  ],
+  "sha256": "15beee547ee99d3be460eaba684c6c3a1a08f8ca8f94cc50385d3d01ce5e1fda",
+  "training_scope": "validation V1 development only",
+  "production_enabled": false
+}

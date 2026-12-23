@@ -1,0 +1,32 @@
+{
+  "model": "logistic",
+  "feature_order": [
+    "ClickIntervalMs_mean",
+    "ClickIntervalMs_median",
+    "InterKeyIntervalMs_mean",
+    "InterKeyIntervalMs_median"
+  ],
+  "units": [
+    "ms",
+    "ms",
+    "ms",
+    "ms"
+  ],
+  "classes": [
+    "Bot",
+    "Human"
+  ],
+  "training_sessions": 328,
+  "dataset": "local processed BotPrint research datasets",
+  "software": {
+    "python": "3.12.16",
+    "sklearn": "1.10.0"
+  },
+  "limitations": [
+    "no verified human participant IDs",
+    "historical V1 raw speed mismatches source formula",
+    "tracker deployment provenance unverified",
+    "internal cross-validation only",
+    "not a production detector"
+  ]
+}

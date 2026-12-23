@@ -1,0 +1,18 @@
+{
+  "feature_order": [
+    "behaviour_score",
+    "sequence_score",
+    "relative_timing_score"
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "training_pairs": 30,
+  "training_examples": 1350,
+  "evaluation": "internal grouped cross-validation only",
+  "limitations": [
+    "not an open-world candidate generator",
+    "training pair scopes depend on experimental metadata"
+  ]
+}

@@ -15,8 +15,50 @@ BotPrint-Selenium/
 __pycache__/
 .venv/
 data/
-models/
+# Keep only the reviewed, frozen model artifacts in version control. Local
+# service databases and generated model outputs remain local-only.
+/models/*
+!/models/research_hybrid/
+!/models/research_v2/
+!/models/research_v2_1/
+!/models/research_v2_2/
+!/models/research_v3/
+!/models/research_v3_1/
+/models/**/*.sqlite
+/models/**/*.db
 results/
 *.log
 *.png
 botprint-local-telemetry.json
+
+# Historical ZIP exports duplicate the canonical source and report trees.
+BotPrint-*.zip
+
+# Local-only analyses and run outputs may contain row-level data or transient IDs.
+/BotPrint_Comparative_Analysis/
+/audits/final_application_verification/coordination_demo/
+/audits/final_application_verification/logs/
+/experiments/.DS_Store
+/experiments/feature_expansion/phase_2a/dataset_provenance.json
+/experiments/feature_expansion/phase_2a/experimental_split_manifest.json
+/experiments/feature_expansion/phase_2a/reports/source_summary.json
+/experiments/feature_expansion/phase_2b/reports/a_common_cohort.json
+/experiments/feature_expansion/phase_2b/reports/b_common_cohort.json
+/experiments/feature_expansion/phase_2b/reports/confounding_analysis.json
+/experiments/feature_expansion/phase_2b/models/
+/experiments/feature_expansion/phase_3/readiness_audit.json
+/experiments/feature_expansion/phase_3/models/
+/experiments/feature_expansion/phase_4/predicted_groups.json
+/experiments/feature_expansion/phase_4b/golden_reference_fixtures.json
+/experiments/feature_expansion/phase_4b/leakage_audit.json
+/experiments/feature_expansion/phase_4b/phase_4b_2_fold_manifest.json
+/experiments/feature_expansion/phase_4b/phase_4b_3_workload_manifest.json
+/experiments/feature_expansion/phase_4b/models/
+/experiments/feature_expansion/phase_4b/phase_4b_4/phase_4b_4_B_golden_predictions.json
+/experiments/feature_expansion/phase_4b/phase_4b_4/phase_4b_4_C_golden_predictions.json
+/experiments/feature_expansion/phase_4b/reports/phase_4b_2_experimental_protocol.json
+/experiments/feature_expansion/phase_4b/reports/phase_4b_2_fold_manifest.json
+/experiments/feature_expansion/phase_4b/reports/phase_4b_2_leakage_audit.json
+/experiments/feature_expansion/phase_4b/reports/phase_4b_3_feature_parity.json
+/experiments/feature_expansion/phase_4c/reports/validation_dataset_integrity.json
+/experiments/feature_expansion/reports/source_inventory.json
