@@ -51,13 +51,13 @@
     },
     {
       "id": "final.evaluation",
-      "label": "Final architecture metrics",
+      "label": "Historical final architecture metrics",
       "page": "models",
       "source": "validation/final_independent_01/final_evaluation.json",
       "api": "/research-reports/final-evaluation.json",
       "unit": "F1, recall, false-positive rate",
       "mode": "saved report",
-      "caveat": "180-session controlled automated workload"
+      "caveat": "Historical controlled workload; superseded for final research claims by Phase 4C"
     },
     {
       "id": "final.ml_contribution",
@@ -71,13 +71,33 @@
     },
     {
       "id": "final.performance",
-      "label": "Indexed/exhaustive benchmark",
+      "label": "Historical indexed/exhaustive benchmark",
       "page": "performance",
       "source": "validation/final_independent_01/performance.json and indexed_vs_exhaustive.json",
       "api": "/research-reports/final-performance.json and /research-reports/final-indexed-comparison.json",
       "unit": "milliseconds, bytes and candidate pairs",
       "mode": "saved report",
-      "caveat": "Pipeline benchmark medians, not per-session user latency"
+      "caveat": "Historical pipeline benchmark; not the Phase 4C final benchmark or per-session user latency"
+    },
+    {
+      "id": "phase4c.evaluation",
+      "label": "Phase 4C fresh independent validation",
+      "page": "models,dataset",
+      "source": "experiments/feature_expansion/phase_4c/architecture_comparison.csv",
+      "api": "/research-reports/phase5-final-results.json",
+      "unit": "full-universe pair metrics and frozen acceptance gates",
+      "mode": "saved report",
+      "caveat": "240 automated sessions; no candidate qualified; no human generalisation or production accuracy claim"
+    },
+    {
+      "id": "phase4c.performance",
+      "label": "Phase 4C measured computational benchmark",
+      "page": "performance",
+      "source": "experiments/feature_expansion/phase_4c/computational_performance.csv",
+      "api": "/research-reports/phase5-final-performance.json",
+      "unit": "whole-pipeline milliseconds, pairs, model bytes and traced allocation",
+      "mode": "saved report",
+      "caveat": "Local controlled workload; search reduction is not universal scalability"
     },
     {
       "id": "dataset.quality",

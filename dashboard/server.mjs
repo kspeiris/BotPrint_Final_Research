@@ -25,6 +25,8 @@ const reports=new Map([
  ['final-collection.json','validation/final_independent_01/collection_summary.json'],
  ['final-environment.json','validation/final_independent_01/environment.json'],
  ['final-failure-analysis.json','validation/final_independent_01/failure_analysis.json'],
+ ['phase5-final-results.json','experiments/feature_expansion/phase_5/reports/dashboard_phase4c_results.json'],
+ ['phase5-final-performance.json','experiments/feature_expansion/phase_5/reports/dashboard_phase4c_performance.json'],
  ['dataset-quality.json','datasets/reports/data_quality_report.json'],
  ['human-analysis.json','datasets/reports/human_analysis_report.json'],
  ['human-ml-evaluation.json','datasets/reports/human_bot_ml_evaluation.json'],

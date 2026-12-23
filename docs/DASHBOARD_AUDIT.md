@@ -17,8 +17,8 @@ artifacts listed in `DASHBOARD_DATA_PROVENANCE.json`.
 | Bot detection | `/api/statistics`, `/api/sessions` | Frozen V2.2 session-level outcomes and explicit separation from statistical evidence | Complete | Chromium screenshot and source review |
 | Coordination | `/api/research/coordination` | Candidate discovery, threshold, 100 ms index, complete-link groups, accepted edges and actual graph | Complete | Chromium screenshot; no graph is rendered when no accepted group exists |
 | Fingerprints | `/api/sessions`, `/api/research/sessions/<id>` | The four measured V2.2 interval inputs, units, missing-data policy and evidence availability | Complete | Chromium route audit and source review |
-| Model evaluation | Saved final validation reports | ML-only, statistical, hard-hybrid and soft-hybrid comparison, confusion matrix and limitations | Complete | Report loading plus Chromium screenshot |
-| System performance | Saved final/refined benchmark reports | Indexed versus exhaustive medians, pair counts, memory, SDK/browser/backend benchmark stages | Complete | Report loading plus Chromium screenshot |
+| Model evaluation | Phase 4C consolidated saved report | Candidate A/B/C and statistical comparator full-universe metrics, frozen B gates and explicit no-promotion decision | Complete | Phase 5 report adapter plus Chromium screenshot |
+| System performance | Phase 4C consolidated benchmark report | B/C indexed versus exhaustive medians, pair counts, model sizes and traced allocation | Complete | Phase 5 report adapter plus Chromium screenshot |
 | Dataset quality | Saved data-quality, V1, V3 and final reports plus `/api/statistics` | Separate dataset inventory, quality counts and current local observation counts | Complete | Report loading plus Chromium screenshot |
 | SDK integration | `/api/health`, `/api/statistics`, `/api/research/coordination` | Loopback endpoint, consent-first SDK path, acknowledged telemetry and research configuration | Complete | Chromium screenshot and live-stack run |
 
@@ -31,9 +31,9 @@ artifacts listed in `DASHBOARD_DATA_PROVENANCE.json`.
 * The current local database may contain no accepted groups. That is a valid
   completed analysis state, not a missing chart. The UI reports the analysis
   status and reason instead of fabricating a graph.
-* The saved final workload is separate: 180 controlled automated sessions, 90
-  independent and 90 coordinated, with 21 controlled groups. Its measurements
-  must not be presented as current live observations.
+* Historical saved workloads remain separate. The final research consolidation
+  uses the Phase 4C fresh snapshot: 240 automated sessions, 15,057 events and
+  28,680 unrestricted pairs. No candidate qualified under the frozen gates.
 * The frozen operating point remains statistical threshold `0.85`, timestamp
   index tolerance `100 ms`, complete-link grouping, and production disabled.
 
