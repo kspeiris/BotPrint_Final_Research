@@ -68,4 +68,10 @@ See [docs/SDK.md](docs/SDK.md) for the full SDK contract and [docs/FINAL_RESEARC
 
 Implementation: native JavaScript, CSS, SVG, Node.js built-ins and the local Python research engine. The standalone bundle is readable, not minified. The final validation reports are measurements from an automated bot workload; genuine-human generalization and production scalability are not established.
 
-# BotPrint_Final_Research
+## Final research status
+
+Phase 5 consolidates the completed research record. Phase 4C evaluated the frozen candidates on 240 fresh automated sessions and did not qualify any coordination detector for promotion. No model is promoted, genuine-human generalisation remains unverified, and the statistical detector remains an experimental comparator alongside the session-level ML model.
+
+Start with the [Phase 5 final research report](experiments/feature_expansion/phase_5/PHASE_5_FINAL_RESEARCH_REPORT.md) and [final prototype audit](audits/final_application_verification/FINAL_APPLICATION_AUDIT_REPORT.md). The latter records the local runtime audit and its external collector limitation.
+
+Phase reports and model artefacts are kept under `experiments/feature_expansion/`. Generated row-level CSV/SQLite data and model folders remain excluded by the repository ignore rules. Follow each phase's integrity and data-handling notes before sharing derived outputs.

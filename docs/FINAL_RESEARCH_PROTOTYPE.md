@@ -46,7 +46,12 @@ No model is retrained, no historical dataset is changed, and live predictions ar
 
 ## Final measurements
 
-The final independent workload contains 180 automated sessions and 3,599 events. It is a bot workload, not genuine-human validation. The saved reports show V2.2 coordination recall `0.0`, statistical direct-pair F1 `0.6403`, complete-link session F1 `0.7411`, and a measured indexed/exhaustive median pipeline ratio of approximately `5.58x`. These are research measurements, not production guarantees. Genuine-human generalization and false-alarm rate remain unavailable.
+The final fresh independent validation contains 240 automated sessions, 15,057
+real SDK events and 28,680 unrestricted pairs. Candidate B recall and F1 were
+both `0.0000`; Candidate C recall/F1 were `0.1246`/`0.0564`; the statistical
+temporal comparator recall/F1 were `0.0957`/`0.1692`. No candidate satisfied
+the frozen promotion criteria. These are research measurements, not production
+guarantees. Genuine-human generalisation remains unavailable.
 
 The dashboard's Model evaluation and Performance pages load these saved JSON reports, while Overview, Live sessions, Coordination, Fingerprints and SDK integration use the current local SQLite backend when live mode is selected.
 
