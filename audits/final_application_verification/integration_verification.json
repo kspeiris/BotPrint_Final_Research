@@ -1,0 +1,50 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "commands": [
+    "python dashboard/tests/live_all_pages.py",
+    "python dashboard/tests/live_integration.py",
+    "python scripts/coordination_demo.py --help",
+    "python scripts/coordination_demo.py --output audits/final_application_verification/coordination_demo --backend-port 8012 --group-size 3"
+  ],
+  "live_all_pages": {
+    "status": "PASS",
+    "routes": 9,
+    "page_errors": [],
+    "request_failures": [],
+    "evidence": "benchmarks/dashboard/LIVE_ALL_PAGES_REPORT.json"
+  },
+  "live_integration": {
+    "status": "PASS",
+    "observed_session": true,
+    "sdk_status": "ended",
+    "backend_prediction": "Individual Bot",
+    "dashboard_fingerprint_and_inference_displayed": true,
+    "evidence": "dashboard/tests/live_integration.py command output"
+  },
+  "coordination_demo": {
+    "status": "PASS_FUNCTIONAL_NO_GROUP",
+    "group_size": 3,
+    "delivered_events_per_session": [
+      34,
+      34,
+      34
+    ],
+    "detected_groups": 0,
+    "accepted_edges": 0,
+    "analysis_status": "completed_no_edges",
+    "evidence": "coordination_demo/result.json",
+    "scientific_boundary": "Functional demonstration only; not an independent accuracy experiment."
+  },
+  "path_verified": [
+    "browser interaction",
+    "standalone SDK",
+    "batch acknowledgement",
+    "Python backend",
+    "SQLite persistence",
+    "session reconstruction",
+    "fingerprint extraction",
+    "ML inference",
+    "temporal analysis",
+    "dashboard visualisation"
+  ]
+}

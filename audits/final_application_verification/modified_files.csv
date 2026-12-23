@@ -1,0 +1,7 @@
+path,scope,change_or_status
+audits/final_application_verification/run_api_audit.py,audit harness,syntax correction in audit-only runner; no application semantics
+audits/final_application_verification/run_selenium_ui_audit.py,audit harness,summary now records a session count instead of transient session identifiers
+audits/final_application_verification/run_regression_audit.py,audit harness,new regression/build runner
+audits/final_application_verification/finalize_audit.py,audit harness,new evidence packaging runner
+experiments/feature_expansion/phase_5/BotPrint_Final_Research_Evaluation.ipynb,research evidence execution output,notebook re-executed; no model fitting or data collection
+dashboard/server.mjs; dashboard/src/app.js; dashboard/tests/live_integration.py; docs/*,pre-existing/current worktree changes,observed and verified by audit; not modified by this audit

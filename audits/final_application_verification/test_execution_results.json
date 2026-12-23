@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "name": "npm_test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 412.76,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/npm_test.log",
+      "stdout_tail": "ejects instead of returning demo data\n  ---\n  duration_ms: 0.813833\n  ...\n# Subtest: report path validation rejects traversal\nok 7 - report path validation rejects traversal\n  ---\n  duration_ms: 1.045583\n  ...\n# Subtest: accept ordered events, acknowledge duplicates without storing twice, complete session\nok 8 - accept ordered events, acknowledge duplicates without storing twice, complete session\n  ---\n  duration_ms: 3.20525\n  ...\n# Subtest: reject unknown fields including raw key or typed text atomically\nok 9 - reject unknown fields including raw key or typed text atomically\n  ---\n  duration_ms: 0.48675\n  ...\n# Subtest: reject duplicate start, out-of-order events, conflicting IDs and post-end events\nok 10 - reject duplicate start, out-of-order events, conflicting IDs and post-end events\n  ---\n  duration_ms: 0.730375\n  ...\n# Subtest: enforce capacity atomically and reject invalid numeric fields\nok 11 - enforce capacity atomically and reject invalid numeric fields\n  ---\n  duration_ms: 0.295209\n  ...\n# Subtest: consent gate, framework-independent collectors, privacy, navigation, explicit finish and restart\nok 12 - consent gate, framework-independent collectors, privacy, navigation, explicit finish and restart\n  ---\n  duration_ms: 7.5885\n  ...\n# Subtest: network failure and lost acknowledgement retain IDs and retry without duplicate events\nok 13 - network failure and lost acknowledgement retain IDs and retry without duplicate events\n  ---\n  duration_ms: 2.8645\n  ...\n# Subtest: buffer bounded during outage, reserve end marker and report dropped events\nok 14 - buffer bounded during outage, reserve end marker and report dropped events\n  ---\n  duration_ms: 4.17975\n  ...\n# Subtest: pagehide does not manufacture end event; withdrawal stops new collection\nok 15 - pagehide does not manufacture end event; withdrawal stops new collection\n  ---\n  duration_ms: 1.000917\n  ...\n1..15\n# tests 15\n# suites 0\n# pass 15\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 116.890417\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "npm_build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 308.56,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/npm_build.log",
+      "stdout_tail": "\n> botprint-research-prototype@0.2.0 build\n> node sdk/build.mjs && node dashboard/build.mjs\n\nStandalone IIFE built: dist/botprint.js (10895 bytes, readable build)\nStatic dashboard built in dist/. Run node server.mjs --dist to preview.\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "selenium_npm_build",
+      "command": [
+        "npm",
+        "run",
+        "build",
+        "--prefix",
+        "BotPrint-Selenium"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 1483.56,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/selenium_npm_build.log",
+      "stdout_tail": "\n> botprint@2.0.0 build\n> vite build\n\nvite v8.3.4 building client environment for production...\ntransforming...\n\u2713 2153 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.42 kB \u2502 gzip:   0.29 kB\ndist/assets/index-srKy9oWG.css   19.27 kB \u2502 gzip:   5.02 kB\ndist/assets/index-Cu84bSSz.js   767.63 kB \u2502 gzip: 217.17 kB\n\n\u2713 built in 957ms\n",
+      "stderr_tail": "[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n"
+    },
+    {
+      "name": "research_engine_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/research_engine",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 4102.32,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/research_engine_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "l_stage_timings_and_response_contract) ... ok\ntest_unknown_session_http_404 (test_service.ServiceTests.test_unknown_session_http_404) ... ok\ntest_inference_abstains_on_bad_features_and_uses_peer_evidence (test_v21.IntegratedMethodTests.test_inference_abstains_on_bad_features_and_uses_peer_evidence) ... ok\ntest_mutual_neighbours_reduce_chaining (test_v21.IntegratedMethodTests.test_mutual_neighbours_reduce_chaining) ... ok\ntest_pair_labels_do_not_enter_numeric_features (test_v21.IntegratedMethodTests.test_pair_labels_do_not_enter_numeric_features) ... ok\ntest_stage1_false_bot_stays_candidate (test_v21.IntegratedMethodTests.test_stage1_false_bot_stays_candidate) ... ok\ntest_cross_session_features_use_shared_iso_timestamp (test_v3.V3Tests.test_cross_session_features_use_shared_iso_timestamp) ... ok\ntest_mutual_components_rejects_one_sided_neighbour (test_v3.V3Tests.test_mutual_components_rejects_one_sided_neighbour) ... ok\ntest_pair_matrix_has_only_observable_feature_columns (test_v3.V3Tests.test_pair_matrix_has_only_observable_feature_columns) ... ok\ntest_candidate_matrix_extracts_only_requested_pairs (test_v31.V31Tests.test_candidate_matrix_extracts_only_requested_pairs) ... ok\ntest_clock_audit_rejects_missing_iso_timestamps (test_v31.V31Tests.test_clock_audit_rejects_missing_iso_timestamps) ... ok\ntest_elapsed_ms_is_not_an_absolute_fallback (test_v31.V31Tests.test_elapsed_ms_is_not_an_absolute_fallback) ... ok\ntest_pair_features_are_invariant_to_session_order (test_v31.V31Tests.test_pair_features_are_invariant_to_session_order) ... ok\ntest_workload_mismatch_disables_absolute_comparison (test_v31.V31Tests.test_workload_mismatch_disables_absolute_comparison) ... ok\ntest_bad_record_is_reported (test_verification.VerificationTests.test_bad_record_is_reported) ... ok\ntest_formula_alignment_and_unit (test_verification.VerificationTests.test_formula_alignment_and_unit) ... ok\n\n----------------------------------------------------------------------\nRan 54 tests in 1.873s\n\nOK\n"
+    },
+    {
+      "name": "feature_recovery_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 148.73,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/feature_recovery_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_acceleration_is_change_in_speed_over_time (test_feature_recovery.FeatureRecoveryTests.test_acceleration_is_change_in_speed_over_time) ... ok\ntest_invalid_timestamp_breaks_movement_chain (test_feature_recovery.FeatureRecoveryTests.test_invalid_timestamp_breaks_movement_chain) ... ok\ntest_mouse_speed_is_recovered_in_pixels_per_second (test_feature_recovery.FeatureRecoveryTests.test_mouse_speed_is_recovered_in_pixels_per_second) ... ok\ntest_page_boundaries_are_not_bridged (test_feature_recovery.FeatureRecoveryTests.test_page_boundaries_are_not_bridged) ... ok\ntest_scroll_speed_uses_documented_collector_units (test_feature_recovery.FeatureRecoveryTests.test_scroll_speed_uses_documented_collector_units) ... ok\ntest_session_features_keep_metadata_separate_from_candidate_features (test_feature_recovery.FeatureRecoveryTests.test_session_features_keep_metadata_separate_from_candidate_features) ... ok\ntest_timestamp_parser_supports_iso_seconds_and_milliseconds (test_feature_recovery.FeatureRecoveryTests.test_timestamp_parser_supports_iso_seconds_and_milliseconds) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "name": "phase_2a_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_2a/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 152.98,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_2a_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_configuration_membership_and_quality_exclusion (test_phase_2a.Phase2ATests.test_configuration_membership_and_quality_exclusion) ... ok\ntest_conflicting_identity_is_not_merged (test_phase_2a.Phase2ATests.test_conflicting_identity_is_not_merged) ... ok\ntest_documented_unit_conversion_and_invalid_measurement_handling (test_phase_2a.Phase2ATests.test_documented_unit_conversion_and_invalid_measurement_handling) ... ok\ntest_exact_duplicate_detection_and_canonical_choice (test_phase_2a.Phase2ATests.test_exact_duplicate_detection_and_canonical_choice) ... ok\ntest_generated_integrity_and_metadata_policy (test_phase_2a.Phase2ATests.test_generated_integrity_and_metadata_policy) ... ok\ntest_grouped_splits_keep_matched_sessions_together (test_phase_2a.Phase2ATests.test_grouped_splits_keep_matched_sessions_together) ... ok\ntest_missing_is_not_encoded_as_zero (test_phase_2a.Phase2ATests.test_missing_is_not_encoded_as_zero) ... ok\ntest_prefix_overlap_keeps_complete_export (test_phase_2a.Phase2ATests.test_prefix_overlap_keeps_complete_export) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "name": "phase_2b_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_2b/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 2015.4,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_2b_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": ".12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.\n  warnings.warn(depr_msg, FutureWarning)\n/Users/kavindup/Projects/BotPrint/.venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.\n  warnings.warn(depr_msg, FutureWarning)\n/Users/kavindup/Projects/BotPrint/.venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.\n  warnings.warn(depr_msg, FutureWarning)\nok\ntest_metadata_and_labels_are_not_predictive_features (test_phase_2b.Phase2BProtocolTests.test_metadata_and_labels_are_not_predictive_features) ... ok\ntest_missing_values_are_not_zero_imputed (test_phase_2b.Phase2BProtocolTests.test_missing_values_are_not_zero_imputed) ... ok\ntest_model_serializes (test_phase_2b.Phase2BProtocolTests.test_model_serializes) ... ok\ntest_preprocessing_is_inside_pipeline (test_phase_2b.Phase2BProtocolTests.test_preprocessing_is_inside_pipeline) ... ok\ntest_same_seed_is_reproducible (test_phase_2b.Phase2BProtocolTests.test_same_seed_is_reproducible) ... ok\ntest_validation_lock_is_420_and_exclusion_is_zero (test_phase_2b.Phase2BProtocolTests.test_validation_lock_is_420_and_exclusion_is_zero) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.261s\n\nOK\n"
+    },
+    {
+      "name": "phase_3_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_3/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 2163.11,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_3_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_candidate_index_does_not_shift_timestamps (test_phase_3.TestPhase3.test_candidate_index_does_not_shift_timestamps) ... ok\ntest_exact_phase3_configurations (test_phase_3.TestPhase3.test_exact_phase3_configurations) ... ok\ntest_final_outputs_and_integrity (test_phase_3.TestPhase3.test_final_outputs_and_integrity) ... ok\ntest_fusion_does_not_create_unbounded_scores (test_phase_3.TestPhase3.test_fusion_does_not_create_unbounded_scores) ... ok\ntest_group_metrics_report_false_assignments (test_phase_3.TestPhase3.test_group_metrics_report_false_assignments) ... ok\ntest_pair_features_are_symmetric_and_missing_is_not_zero (test_phase_3.TestPhase3.test_pair_features_are_symmetric_and_missing_is_not_zero) ... ok\ntest_pair_model_has_training_partition_preprocessing (test_phase_3.TestPhase3.test_pair_model_has_training_partition_preprocessing) ... ok\ntest_pair_outer_partitions_keep_endpoints_disjoint (test_phase_3.TestPhase3.test_pair_outer_partitions_keep_endpoints_disjoint) ... ok\ntest_positive_label_requires_same_coordination_group (test_phase_3.TestPhase3.test_positive_label_requires_same_coordination_group) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.520s\n\nOK\n"
+    },
+    {
+      "name": "phase_4_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_4/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 3109.04,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_4_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_exact_pair_truth_count (test_phase_4.Phase4ValidationTests.test_exact_pair_truth_count) ... ok\ntest_fresh_collection_shape_and_ground_truth_separation (test_phase_4.Phase4ValidationTests.test_fresh_collection_shape_and_ground_truth_separation) ... ok\ntest_frozen_hash_threshold_and_dimensions (test_phase_4.Phase4ValidationTests.test_frozen_hash_threshold_and_dimensions) ... ok\ntest_index_is_same_run_and_no_timestamp_shift (test_phase_4.Phase4ValidationTests.test_index_is_same_run_and_no_timestamp_shift) ... ok\ntest_integrity_pass (test_phase_4.Phase4ValidationTests.test_integrity_pass) ... ok\ntest_missing_measurement_is_unavailable (test_phase_4.Phase4ValidationTests.test_missing_measurement_is_unavailable) ... ok\ntest_pair_symmetry (test_phase_4.Phase4ValidationTests.test_pair_symmetry) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 1.401s\n\nOK\n"
+    },
+    {
+      "name": "phase_4a_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_4a/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 591.44,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_4a_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_contract_and_integrity (test_phase_4a.Phase4ATest.test_contract_and_integrity) ... ok\ntest_index_audit (test_phase_4a.Phase4ATest.test_index_audit) ... ok\ntest_phase4_counts_and_errors (test_phase_4a.Phase4ATest.test_phase4_counts_and_errors) ... ok\ntest_predictive_inputs_have_no_ground_truth_columns (test_phase_4a.Phase4ATest.test_predictive_inputs_have_no_ground_truth_columns) ... ok\ntest_required_outputs_exist (test_phase_4a.Phase4ATest.test_required_outputs_exist) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.140s\n\nOK\n"
+    },
+    {
+      "name": "phase_4b_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_4b/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 2336.18,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_4b_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "t_to_session_parity_passed) ... ok\ntest_freeze_is_validation_only_and_references_actual_models (test_final_candidate_freeze.FinalCandidateFreezeTests.test_freeze_is_validation_only_and_references_actual_models) ... ok\ntest_parity_and_integrity_gates_pass (test_final_candidate_freeze.FinalCandidateFreezeTests.test_parity_and_integrity_gates_pass) ... ok\ntest_protocol_is_frozen_before_collection (test_final_candidate_freeze.FinalCandidateFreezeTests.test_protocol_is_frozen_before_collection) ... ok\ntest_incompatible_contract_is_rejected (test_final_candidate_inference.FinalCandidateInferenceTests.test_incompatible_contract_is_rejected) ... ok\ntest_reversed_pair_is_symmetric_and_invalid_inputs_abstain (test_final_candidate_inference.FinalCandidateInferenceTests.test_reversed_pair_is_symmetric_and_invalid_inputs_abstain) ... ok\ntest_scalar_batch_and_serialized_predictions_match (test_final_candidate_inference.FinalCandidateInferenceTests.test_scalar_batch_and_serialized_predictions_match) ... ok\ntest_every_candidate_fold_has_real_inner_selection (test_grouped_nested_evaluation.GroupedNestedEvaluationTests.test_every_candidate_fold_has_real_inner_selection) ... ok\ntest_identical_common_membership (test_grouped_nested_evaluation.GroupedNestedEvaluationTests.test_identical_common_membership) ... ok\ntest_no_session_or_group_leakage (test_grouped_nested_evaluation.GroupedNestedEvaluationTests.test_no_session_or_group_leakage) ... ok\ntest_protocol_and_unrestricted_cohort (test_grouped_nested_evaluation.GroupedNestedEvaluationTests.test_protocol_and_unrestricted_cohort) ... ok\ntest_confusion_matrices_are_the_declared_oof_rows (test_indexed_oof_verification.IndexedOOFVerificationTests.test_confusion_matrices_are_the_declared_oof_rows) ... ok\ntest_report_and_exact_pair_join_pass (test_indexed_oof_verification.IndexedOOFVerificationTests.test_report_and_exact_pair_join_pass) ... ok\n\n----------------------------------------------------------------------\nRan 37 tests in 1.364s\n\nOK\n"
+    },
+    {
+      "name": "phase_4c_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_4c/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 109.42,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_4c_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_b_frozen_acceptance_result_is_not_promoted (test_phase4c_validation.Phase4CValidationTests.test_b_frozen_acceptance_result_is_not_promoted) ... ok\ntest_benchmark_and_robustness_are_explicit (test_phase4c_validation.Phase4CValidationTests.test_benchmark_and_robustness_are_explicit) ... ok\ntest_collection_integrity (test_phase4c_validation.Phase4CValidationTests.test_collection_integrity) ... ok\ntest_ground_truth_is_separate_from_raw_events (test_phase4c_validation.Phase4CValidationTests.test_ground_truth_is_separate_from_raw_events) ... ok\ntest_index_retained_all_positive_pairs_but_not_b_predictions (test_phase4c_validation.Phase4CValidationTests.test_index_retained_all_positive_pairs_but_not_b_predictions) ... ok\ntest_original_artefacts_unchanged (test_phase4c_validation.Phase4CValidationTests.test_original_artefacts_unchanged) ... ok\ntest_pair_universe_and_architecture_outputs (test_phase4c_validation.Phase4CValidationTests.test_pair_universe_and_architecture_outputs) ... ok\ntest_precollection_and_contract_verification_pass (test_phase4c_validation.Phase4CValidationTests.test_precollection_and_contract_verification_pass) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.016s\n\nOK\n"
+    },
+    {
+      "name": "phase_5_tests",
+      "command": [
+        "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/feature_expansion/phase_5/tests",
+        "-v"
+      ],
+      "cwd": "/Users/kavindup/Projects/BotPrint",
+      "returncode": 0,
+      "status": "PASS",
+      "elapsed_ms": 89.01,
+      "log": "/Users/kavindup/Projects/BotPrint/audits/final_application_verification/logs/phase_5_tests.log",
+      "stdout_tail": "",
+      "stderr_tail": "test_claim_registry_blocks_unsupported_language (test_phase5_consolidation.Phase5ConsolidationTests.test_claim_registry_blocks_unsupported_language) ... ok\ntest_dashboard_reports_are_phase4c_backed (test_phase5_consolidation.Phase5ConsolidationTests.test_dashboard_reports_are_phase4c_backed) ... ok\ntest_final_status_preserves_negative_decision (test_phase5_consolidation.Phase5ConsolidationTests.test_final_status_preserves_negative_decision) ... ok\ntest_model_registry_matches_frozen_hashes (test_phase5_consolidation.Phase5ConsolidationTests.test_model_registry_matches_frozen_hashes) ... ok\ntest_phase4c_candidate_b_metrics_are_not_rewritten (test_phase5_consolidation.Phase5ConsolidationTests.test_phase4c_candidate_b_metrics_are_not_rewritten) ... ok\ntest_required_registries_and_outputs_exist (test_phase5_consolidation.Phase5ConsolidationTests.test_required_registries_and_outputs_exist) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.002s\n\nOK\n"
+    }
+  ],
+  "runtime_checks": {
+    "dashboard_routes": "9/9 PASS",
+    "dashboard_browser_errors": 0,
+    "dashboard_request_failures": 0,
+    "live_integration": "PASS",
+    "coordination_demo": "PASS functional / no candidate group",
+    "selenium_ui": "PASS local / PARTIAL remote collector",
+    "notebook": "PASS 22 cells / 0 errors"
+  }
+}

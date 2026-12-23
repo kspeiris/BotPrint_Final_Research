@@ -1,0 +1,74 @@
+{
+  "captured_at_utc": "2026-12-23T09:46:37.903693+00:00",
+  "os": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "version": "Darwin Kernel Version 27.2.0: Wed Oct 14 23:46:57 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8103",
+    "machine": "arm64"
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "node": "v22.14.0",
+    "npm": "10.9.2",
+    "python_executable": "/Users/kavindup/Projects/BotPrint/.venv/bin/python"
+  },
+  "requirements_exact": {
+    "joblib": "1.4.2",
+    "numpy": "2.2.2",
+    "pandas": "2.2.3",
+    "openpyxl": "3.1.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.15.1",
+    "matplotlib": "3.10.0"
+  },
+  "installed_python_packages": {
+    "numpy": "2.2.2",
+    "pandas": "2.2.3",
+    "joblib": "1.4.2",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.15.1",
+    "matplotlib": "3.10.0",
+    "playwright": "1.66.1",
+    "nbconvert": "7.18.0",
+    "ipykernel": "7.4.0"
+  },
+  "pip_check": "WARNING: The directory '/Users/kavindup/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\nNo broken requirements found.",
+  "javascript_dependencies": {
+    "root_node_modules_present": false,
+    "selenium_node_modules_present": true,
+    "selenium_npm_ls": "botprint@2.0.0 /Users/kavindup/Projects/BotPrint/BotPrint-Selenium\n├── @vitejs/plugin-react@6.1.2\n├── jszip@3.10.2\n├── lucide-react@0.468.0\n├── react-dom@19.3.1\n├── react@19.3.1\n├── recharts@2.15.4\n└── vite@8.3.4"
+  },
+  "playwright": {
+    "python_package": "1.66.1",
+    "chromium_executable": "/Users/kavindup/Library/Caches/ms-playwright/chromium-1260/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "chromium_present": true
+  },
+  "ports": {
+    "8000": {
+      "available_after_audit": true
+    },
+    "8010": {
+      "available_after_audit": true
+    },
+    "8011": {
+      "available_after_audit": true
+    },
+    "8012": {
+      "available_after_audit": true
+    },
+    "5173": {
+      "available_after_audit": true
+    },
+    "5174": {
+      "available_after_audit": true
+    },
+    "5175": {
+      "available_after_audit": true
+    }
+  },
+  "environment_variable_policy": "Only variable names were inspected; credential values were not recorded.",
+  "relevant_environment_variable_names": [],
+  "dependency_compatibility_result": "PASS; local frozen model loaded with scikit-learn 1.10.0, NumPy 2.2.2 and Joblib 1.4.2; no external __cinit__ error reproduced.",
+  "status": "PASS",
+  "pip_cache_note": "pip emitted a non-fatal cache-permission warning; dependency consistency itself passed."
+}

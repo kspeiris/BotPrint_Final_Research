@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "model_path": "/Users/kavindup/Projects/BotPrint/models/research_v2_2/session_primary_with_evidence.joblib",
+  "sha256_actual": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+  "sha256_metadata": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+  "sha256_match": true,
+  "metadata": {
+    "version": "v2.2-internal",
+    "feature_order": [
+      "ClickIntervalMs_mean",
+      "ClickIntervalMs_median",
+      "InterKeyIntervalMs_mean",
+      "InterKeyIntervalMs_median"
+    ],
+    "units": [
+      "ms",
+      "ms",
+      "ms",
+      "ms"
+    ],
+    "architecture": "three-class Random Forest primary; coordination evidence supporting"
+  },
+  "loaded_object": {
+    "type": "dict",
+    "keys": [
+      "feature_order",
+      "pair_model",
+      "pair_scaler",
+      "policy",
+      "primary_architecture",
+      "session_model",
+      "session_primary",
+      "stage1",
+      "units",
+      "version"
+    ]
+  },
+  "class_ordering": {
+    "stage1": [
+      "Bot",
+      "Human"
+    ],
+    "session_primary": [
+      "Coordinated Bot",
+      "Human",
+      "Individual Bot"
+    ],
+    "session_model": [
+      "False",
+      "True"
+    ],
+    "pair_model": [
+      "0",
+      "1"
+    ]
+  },
+  "valid_controlled_inference": {
+    "SessionId": "model-runtime-audit",
+    "outcome": "Individual Bot",
+    "model_version": "v2.2-internal",
+    "primary_model": "three-class session classifier",
+    "session_class_score": 0.9331165066065884,
+    "human_bot_score": 0.0009772852509887383,
+    "coordination_evidence_score": null,
+    "candidate_group_id": null,
+    "supporting_policy_outcome": "Inconclusive",
+    "evidence_available": false,
+    "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+  },
+  "missing_feature_inference": {
+    "SessionId": "model-runtime-invalid",
+    "outcome": "Inconclusive",
+    "reason": "required positive finite intervals unavailable",
+    "model_version": "v2.2-internal"
+  },
+  "candidate_promotion_check": {
+    "status": "PASS",
+    "registry": "experiments/feature_expansion/phase_5/final_model_registry.json",
+    "deployment_status": "no_model_promoted"
+  },
+  "scientific_boundary": "Successful predictions verify runtime compatibility only; they do not establish classification accuracy or human generalisation."
+}

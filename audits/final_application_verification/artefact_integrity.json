@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "method": "Frozen Phase 4C and Phase 5 integrity manifests were compared with current SHA-256 values; additional files were snapshotted explicitly.",
+  "historical_dataset_report": {
+    "event_count": 15057,
+    "raw_events_sha256": "d8f5ab40e326f82dbfc0aee983f5bf014d9fa49e06007a0de6786ff6ddd34010",
+    "ground_truth_sha256": "36f50f74124a9b02c9d57bbeb644ba7a807bd30929dc716cefc865aa56244bfb",
+    "ground_truth_separate_file": true
+  },
+  "checks": [
+    {
+      "path": "experiments/feature_expansion/phase_4b/phase_4b_4_candidate_freeze.json",
+      "baseline_sha256": "c40cb00809874e55d7d67d3614cf256166a65237fb5e74ed6bbbd085bd72cc88",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "c40cb00809874e55d7d67d3614cf256166a65237fb5e74ed6bbbd085bd72cc88",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_4/B_genuine_F12.joblib",
+      "baseline_sha256": "eee713e8a5b69a87d82bcd482151a2f69c71d54af6260b4f6a87afbb93b3a8ea",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "eee713e8a5b69a87d82bcd482151a2f69c71d54af6260b4f6a87afbb93b3a8ea",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_4/C_minimal_abs.joblib",
+      "baseline_sha256": "8cacc491a36965e938d13847f0a5bab8db8bfc12b4f849eeed8382cf41288f9b",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "8cacc491a36965e938d13847f0a5bab8db8bfc12b4f849eeed8382cf41288f9b",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib",
+      "baseline_sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+      "unchanged": true
+    },
+    {
+      "path": "models/research_v2_2/session_primary_with_evidence.joblib",
+      "baseline_sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/canonical_feature_transform.py",
+      "baseline_sha256": "af8e5ca6884d3f91f24a0708509724f0cf8d4737f67ddbc9d479f0f570cf0a34",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "af8e5ca6884d3f91f24a0708509724f0cf8d4737f67ddbc9d479f0f570cf0a34",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/feature_contracts.json",
+      "baseline_sha256": "3f01643af6e3c2be2d23cd2306c5d886bcd583553b49da60a4c1ba625fde1124",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "3f01643af6e3c2be2d23cd2306c5d886bcd583553b49da60a4c1ba625fde1124",
+      "unchanged": true
+    },
+    {
+      "path": "sdk/src/botprint.js",
+      "baseline_sha256": "62a85bc3bd366264d44608695a3daa4051770d5a1f1ca8881bc78fd3e2e6c1e2",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "62a85bc3bd366264d44608695a3daa4051770d5a1f1ca8881bc78fd3e2e6c1e2",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_0.joblib",
+      "baseline_sha256": "3f3ef7c1a89350bcf7e4387ef66c33144e7e656bfd613ff4718ca683013167cb",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "3f3ef7c1a89350bcf7e4387ef66c33144e7e656bfd613ff4718ca683013167cb",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_0.joblib",
+      "baseline_sha256": "f563345b4ffa4a55b5b03d21da9a87fcd202d7c1ed2329afb3109288cb66b793",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "f563345b4ffa4a55b5b03d21da9a87fcd202d7c1ed2329afb3109288cb66b793",
+      "unchanged": true
+    },
+    {
+      "path": "models/research_hybrid/hybrid_policy_metadata.json",
+      "baseline_sha256": "944aa390288a88f3404e1c5380dc212cf019ee5dbc63993c4aec5ce825f7eabe",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "944aa390288a88f3404e1c5380dc212cf019ee5dbc63993c4aec5ce825f7eabe",
+      "unchanged": true
+    },
+    {
+      "path": "validation/hybrid_refinement/candidate_freeze.json",
+      "baseline_sha256": "997fe6da3988e4520b13f70de24c14b73b0992f918958ec5acda58cffc24f43a",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "997fe6da3988e4520b13f70de24c14b73b0992f918958ec5acda58cffc24f43a",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4c/validation_ground_truth.csv",
+      "baseline_sha256": "36f50f74124a9b02c9d57bbeb644ba7a807bd30929dc716cefc865aa56244bfb",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "36f50f74124a9b02c9d57bbeb644ba7a807bd30929dc716cefc865aa56244bfb",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4c/data/raw_sdk_events.jsonl",
+      "baseline_sha256": "d8f5ab40e326f82dbfc0aee983f5bf014d9fa49e06007a0de6786ff6ddd34010",
+      "baseline_source": "Phase 4C/Phase 5 integrity report",
+      "exists": true,
+      "after_sha256": "d8f5ab40e326f82dbfc0aee983f5bf014d9fa49e06007a0de6786ff6ddd34010",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_4c/PHASE_4C_INDEPENDENT_VALIDATION_REPORT.md",
+      "baseline_sha256": "d4bb6c8014bf3235f89afbf6d0361b31cee66c756c4db1dcf01fdcd00283b06f",
+      "after_sha256": "d4bb6c8014bf3235f89afbf6d0361b31cee66c756c4db1dcf01fdcd00283b06f",
+      "baseline_source": "audit_start_snapshot",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_5/PHASE_5_FINAL_RESEARCH_REPORT.md",
+      "baseline_sha256": "a8bbbc845fdd97a63d493aacaa1afd6017edcc262f0f11e9cc23eeecc980926c",
+      "after_sha256": "a8bbbc845fdd97a63d493aacaa1afd6017edcc262f0f11e9cc23eeecc980926c",
+      "baseline_source": "audit_start_snapshot",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "experiments/feature_expansion/phase_5/final_model_registry.json",
+      "baseline_sha256": "a2e618ec6121e1bd333e35ba28f6af0a78f2981304a99816f13b38b05291074b",
+      "after_sha256": "a2e618ec6121e1bd333e35ba28f6af0a78f2981304a99816f13b38b05291074b",
+      "baseline_source": "audit_start_snapshot",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "path": "models/research_service.sqlite",
+      "baseline_sha256": "6248bdcebfa9d084709af5e1faa7b15a80d60bf0ccb0e8e623714f1f732743cb",
+      "after_sha256": "6248bdcebfa9d084709af5e1faa7b15a80d60bf0ccb0e8e623714f1f732743cb",
+      "baseline_source": "audit_start_snapshot",
+      "exists": true,
+      "unchanged": true
+    }
+  ],
+  "application_source_changes_by_this_audit": []
+}

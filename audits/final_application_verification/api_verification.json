@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "initial": {
+    "phase": "initial",
+    "base": "http://127.0.0.1:8011",
+    "database": "/private/tmp/botprint-final-application-audit.sqlite",
+    "checks": {
+      "health": {
+        "status": 200,
+        "body": {
+          "status": "ok",
+          "model_available": true,
+          "model_version": "v2.2-internal",
+          "research_demo_enabled": true
+        }
+      },
+      "model_info": {
+        "status": 200,
+        "version": "v2.2-internal",
+        "checksum_verified": true,
+        "features": 4
+      },
+      "valid_batch_ack": {
+        "status": 200,
+        "body": {
+          "accepted": 8,
+          "duplicates": 1,
+          "acknowledged": [
+            "audit-start",
+            "audit-click-1",
+            "audit-click-2",
+            "audit-click-3",
+            "audit-key-1",
+            "audit-key-2",
+            "audit-key-3",
+            "audit-end",
+            "audit-end"
+          ]
+        }
+      },
+      "empty_batch_rejected": {
+        "status": 400,
+        "body": {
+          "error": "events must be a nonempty array within request limit"
+        }
+      },
+      "conflicting_duplicate_rejected": {
+        "status": 400,
+        "body": {
+          "error": "conflicting duplicate EventID"
+        }
+      },
+      "nonfinite_rejected": {
+        "status": 400,
+        "body": {
+          "error": "Out of range float values are not JSON compliant: nan"
+        }
+      },
+      "session_inference": {
+        "status": 200,
+        "outcome": "Individual Bot",
+        "body": {
+          "SessionId": "runtime-audit-session",
+          "outcome": "Individual Bot",
+          "model_version": "v2.2-internal",
+          "primary_model": "three-class session classifier",
+          "session_class_score": 0.9331165066065884,
+          "human_bot_score": 0.0009772852509887383,
+          "coordination_evidence_score": null,
+          "candidate_group_id": null,
+          "supporting_policy_outcome": "Inconclusive",
+          "evidence_available": false,
+          "limitation": "Coordinated Bot is a controlled session class; a real coordinated group is not confirmed by this output"
+        }
+      },
+      "incomplete_session_ingest": {
+        "status": 200,
+        "body": {
+          "accepted": 1,
+          "duplicates": 0,
+          "acknowledged": [
+            "incomplete-start"
+          ]
+        }
+      },
+      "incomplete_session_inconclusive": {
+        "status": 200,
+        "outcome": "Inconclusive"
+      },
+      "unknown_session_404": {
+        "status": 404,
+        "body": {
+          "error": "session not found"
+        }
+      },
+      "unknown_research_session_404": {
+        "status": 404,
+        "body": {
+          "error": "session not found"
+        }
+      },
+      "allowed_cors": {
+        "status": 204
+      },
+      "blocked_cors": {
+        "status": 403,
+        "body": {
+          "error": "origin not allowed"
+        }
+      },
+      "statistics": {
+        "status": 200,
+        "body": {
+          "sessions": 2,
+          "events": 9,
+          "detections": 2,
+          "awaiting_detection": 0,
+          "outcomes": {
+            "Human": 0,
+            "Individual Bot": 1,
+            "Coordinated Bot": 0,
+            "Inconclusive": 1
+          },
+          "coordination_candidates": 0,
+          "candidate_groups": 0
+        }
+      },
+      "coordination_execution": {
+        "status": 200,
+        "analysis_status": "completed_no_candidates",
+        "candidate_pairs": 0,
+        "groups": 0
+      }
+    },
+    "database_counts_before_restart": {
+      "events": 9,
+      "detections": 2
+    }
+  },
+  "recovery": {
+    "phase": "recovery",
+    "base": "http://127.0.0.1:8011",
+    "database": "/private/tmp/botprint-final-application-audit.sqlite",
+    "checks": {
+      "/api/health": {
+        "status": 200,
+        "has_body": true
+      },
+      "/api/model/info": {
+        "status": 200,
+        "has_body": true
+      },
+      "/api/sessions": {
+        "status": 200,
+        "has_body": true
+      },
+      "/api/sessions/runtime-audit-session": {
+        "status": 200,
+        "has_body": true
+      },
+      "/api/statistics": {
+        "status": 200,
+        "has_body": true
+      },
+      "/api/research/coordination": {
+        "status": 200,
+        "has_body": true
+      }
+    },
+    "recovery": {
+      "status": 200,
+      "session_id": "runtime-audit-session",
+      "events": 8,
+      "detection_present": true
+    },
+    "database_counts_after_restart": {
+      "events": 9,
+      "detections": 2,
+      "integrity": "ok"
+    }
+  },
+  "storage_policy": "All API smoke data used /private/tmp isolated databases; root research DB was not used."
+}

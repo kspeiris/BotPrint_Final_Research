@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "database": "/private/tmp/botprint-final-application-audit.sqlite",
+  "initial_counts": {
+    "events": 9,
+    "detections": 2
+  },
+  "recovery_counts": {
+    "events": 9,
+    "detections": 2,
+    "integrity": "ok"
+  },
+  "recovery_session": {
+    "status": 200,
+    "session_id": "runtime-audit-session",
+    "events": 8,
+    "detection_present": true
+  },
+  "integrity_check": "ok",
+  "storage_policy": "All API smoke data used /private/tmp isolated databases; root research DB was not used."
+}

@@ -1,0 +1,58 @@
+{
+  "url": "http://127.0.0.1:5175",
+  "pages": [
+    {
+      "route": "overview",
+      "title": "Overview",
+      "rendered": true
+    },
+    {
+      "route": "human",
+      "title": "Human collection",
+      "rendered": true
+    },
+    {
+      "route": "generator",
+      "title": "Bot generator",
+      "rendered": true
+    },
+    {
+      "route": "dataset",
+      "title": "Dataset explorer",
+      "rendered": true
+    },
+    {
+      "route": "settings",
+      "title": "Settings",
+      "rendered": true
+    }
+  ],
+  "human_flow": {
+    "completed": true,
+    "events_in_local_archive": 27,
+    "event_types": [
+      "click",
+      "field_interaction",
+      "form_submit",
+      "mousemove",
+      "scroll",
+      "session_end",
+      "session_start"
+    ],
+    "contains_typed_fixture_text": false,
+    "session_count": 2
+  },
+  "generator": {
+    "profile": "MimicBot",
+    "script_downloaded": true,
+    "zip_downloaded": true
+  },
+  "dataset": {
+    "search_rendered": true,
+    "visible_text": "Research bot ZIP package generated.\n\u00d7\nRESEARCH DATA / EXPLORER\nDataset explorer\n\nInspect collected events, verify labels, and export research data.\n\nExport CSV\nTotal events\n27\nStored in this browser\nUnique sessions\n2\nSession-level aggregation\nBot events\n0\nLabelled automated events\nEvent types\n7\nDistinct categories\nEvent records\n\n0 records shown \u00b7 newest first\n\nAll\nHuman\nBot\nSESSION\tTYPE\tEVENT\tPAGE\tTIME\n\nNo events yet\n\nEvents will appear here after tracking begins.\n\nLocal dataset \u00b7 27 events\nClea"
+  },
+  "mobile_no_horizontal_overflow": true,
+  "console_errors": [],
+  "request_failures": [],
+  "remote_collector_note": "The plain Vite app has no /api/collect function; local archive and retry behaviour were exercised, so failed collector requests are expected and remote delivery is BLOCKED without Apps Script/Netlify."
+}

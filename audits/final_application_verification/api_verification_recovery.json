@@ -1,0 +1,42 @@
+{
+  "phase": "recovery",
+  "base": "http://127.0.0.1:8011",
+  "database": "/private/tmp/botprint-final-application-audit.sqlite",
+  "checks": {
+    "/api/health": {
+      "status": 200,
+      "has_body": true
+    },
+    "/api/model/info": {
+      "status": 200,
+      "has_body": true
+    },
+    "/api/sessions": {
+      "status": 200,
+      "has_body": true
+    },
+    "/api/sessions/runtime-audit-session": {
+      "status": 200,
+      "has_body": true
+    },
+    "/api/statistics": {
+      "status": 200,
+      "has_body": true
+    },
+    "/api/research/coordination": {
+      "status": 200,
+      "has_body": true
+    }
+  },
+  "recovery": {
+    "status": 200,
+    "session_id": "runtime-audit-session",
+    "events": 8,
+    "detection_present": true
+  },
+  "database_counts_after_restart": {
+    "events": 9,
+    "detections": 2,
+    "integrity": "ok"
+  }
+}
