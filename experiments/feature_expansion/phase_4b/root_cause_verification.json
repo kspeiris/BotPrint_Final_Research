@@ -1,0 +1,17 @@
+{
+  "extra_semantics_review": "F12 group similarity memberships are timing, interaction_frequency and scroll_frequency only; Euclidean/Manhattan/Cosine span source vector. Other F12 transforms are per-feature and unaffected by excluded F38 measurements.",
+  "f12_label_requires_f38": true,
+  "max_abs_differences": {
+    "cosine_similarity": 1.1102230246251565e-16,
+    "euclidean_distance": 3.637978807091713e-12,
+    "manhattan_distance": 7.275957614183426e-12,
+    "scroll_similarity": 1.1102230246251565e-16
+  },
+  "mismatch_counts": {
+    "cosine_similarity": 0,
+    "euclidean_distance": 0,
+    "manhattan_distance": 0,
+    "scroll_similarity": 0
+  },
+  "pairs_reproduced": 44551
+}

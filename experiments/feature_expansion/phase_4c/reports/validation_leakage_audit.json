@@ -1,0 +1,10 @@
+{
+  "cross_session_prediction_leakage": "none; frozen models only",
+  "fresh_session_ids_disjoint_from_phase4b": true,
+  "ground_truth_used_in_inference": false,
+  "model_fitting_or_threshold_tuning": false,
+  "phase4_observations_used": false,
+  "phase4b_locked_cohort_opened": false,
+  "raw_events_and_truth_separate": true,
+  "status": "PASS"
+}

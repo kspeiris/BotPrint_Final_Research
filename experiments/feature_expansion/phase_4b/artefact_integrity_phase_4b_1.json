@@ -1,0 +1,18 @@
+{
+  "after": {
+    "experiments/feature_expansion/phase_2a/harmonised_session_features.csv": "11810411a81cd97ff7b840dcfb183323b2b8b6be1c85b9974c34e9e6064609d1",
+    "experiments/feature_expansion/phase_2b/experimental_configurations.json": "36fb553b1fb1b2ec2f7a1c9cd9b929e49e1f58603f094d74e2b86db4e0834c08",
+    "experiments/feature_expansion/phase_3/candidate_freeze.json": "0712d777532d511d26364416ca3cf6f1136c126f638b8c951c8603d4a441843c",
+    "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "experiments/feature_expansion/phase_3/pair_dataset_audit.csv": "1cb4450a2fd04e70420305be973bdd5c3367101745fc753206bcccb1c370e3e0"
+  },
+  "before": {
+    "experiments/feature_expansion/phase_2a/harmonised_session_features.csv": "11810411a81cd97ff7b840dcfb183323b2b8b6be1c85b9974c34e9e6064609d1",
+    "experiments/feature_expansion/phase_2b/experimental_configurations.json": "36fb553b1fb1b2ec2f7a1c9cd9b929e49e1f58603f094d74e2b86db4e0834c08",
+    "experiments/feature_expansion/phase_3/candidate_freeze.json": "0712d777532d511d26364416ca3cf6f1136c126f638b8c951c8603d4a441843c",
+    "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "experiments/feature_expansion/phase_3/pair_dataset_audit.csv": "1cb4450a2fd04e70420305be973bdd5c3367101745fc753206bcccb1c370e3e0"
+  },
+  "status": "PASS",
+  "unchanged": true
+}

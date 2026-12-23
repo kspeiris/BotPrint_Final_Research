@@ -1,0 +1,264 @@
+{
+  "pareto": [
+    {
+      "algorithm": "decision_tree",
+      "balanced_accuracy": 1.0,
+      "configuration": "F04",
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "latency_median_ms": 0.10462499994901009,
+      "macro_f1": 1.0,
+      "pareto_member": true,
+      "positive_recall": 1.0,
+      "track": "A"
+    },
+    {
+      "algorithm": "random_forest",
+      "balanced_accuracy": 1.0,
+      "configuration": "F04",
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "latency_median_ms": NaN,
+      "macro_f1": 1.0,
+      "pareto_member": true,
+      "positive_recall": 1.0,
+      "track": "A"
+    },
+    {
+      "algorithm": "extra_trees",
+      "balanced_accuracy": 1.0,
+      "configuration": "F04",
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "latency_median_ms": NaN,
+      "macro_f1": 1.0,
+      "pareto_member": true,
+      "positive_recall": 1.0,
+      "track": "A"
+    },
+    {
+      "algorithm": "linear_svm",
+      "balanced_accuracy": 1.0,
+      "configuration": "F04",
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "latency_median_ms": NaN,
+      "macro_f1": 1.0,
+      "pareto_member": true,
+      "positive_recall": 1.0,
+      "track": "A"
+    },
+    {
+      "algorithm": "rbf_svm",
+      "balanced_accuracy": 1.0,
+      "configuration": "F04",
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "latency_median_ms": NaN,
+      "macro_f1": 1.0,
+      "pareto_member": true,
+      "positive_recall": 1.0,
+      "track": "A"
+    },
+    {
+      "algorithm": "linear_svm",
+      "balanced_accuracy": 0.9162863534675616,
+      "configuration": "F04",
+      "false_positive_rate": 0.11409395973154363,
+      "feature_count": 4,
+      "latency_median_ms": NaN,
+      "macro_f1": 0.9162943304106337,
+      "pareto_member": true,
+      "positive_recall": 0.9466666666666667,
+      "track": "B"
+    },
+    {
+      "algorithm": "logistic_regression",
+      "balanced_accuracy": 0.9230872483221477,
+      "configuration": "F16",
+      "false_positive_rate": 0.0738255033557047,
+      "feature_count": 16,
+      "latency_median_ms": NaN,
+      "macro_f1": 0.9230769230769231,
+      "pareto_member": true,
+      "positive_recall": 0.92,
+      "track": "B"
+    },
+    {
+      "algorithm": "linear_svm",
+      "balanced_accuracy": 0.9264429530201342,
+      "configuration": "F22",
+      "false_positive_rate": 0.06711409395973154,
+      "feature_count": 22,
+      "latency_median_ms": NaN,
+      "macro_f1": 0.9264205816554809,
+      "pareto_member": true,
+      "positive_recall": 0.92,
+      "track": "B"
+    },
+    {
+      "algorithm": "linear_svm",
+      "balanced_accuracy": 0.9264876957494407,
+      "configuration": "F26",
+      "false_positive_rate": 0.053691275167785234,
+      "feature_count": 26,
+      "latency_median_ms": NaN,
+      "macro_f1": 0.9264008234872897,
+      "pareto_member": true,
+      "positive_recall": 0.9066666666666666,
+      "track": "B"
+    },
+    {
+      "algorithm": "hist_gradient_boosting",
+      "balanced_accuracy": 0.9465995525727069,
+      "configuration": "F38",
+      "false_positive_rate": 0.020134228187919462,
+      "feature_count": 38,
+      "latency_median_ms": 1.0835000030056108,
+      "macro_f1": 0.9464397671294222,
+      "pareto_member": true,
+      "positive_recall": 0.9133333333333333,
+      "track": "B"
+    }
+  ],
+  "policy": {
+    "largest_configuration_not_automatically_selected": true,
+    "locked_validation_used": false,
+    "priority": [
+      "measurement_reliability",
+      "grouped_balanced_accuracy",
+      "macro_f1",
+      "positive_class_recall",
+      "coverage",
+      "computational_efficiency",
+      "model_simplicity"
+    ],
+    "selection_is_exploratory": true
+  },
+  "preliminary_benchmarked_candidates": {
+    "A": {
+      "algorithm": "decision_tree",
+      "configuration": "F04",
+      "model_path": "experiments/feature_expansion/phase_2b/models/phase2b_track_a_F04_decision_tree.joblib",
+      "training_sessions": 356
+    },
+    "B": {
+      "algorithm": "hist_gradient_boosting",
+      "configuration": "F38",
+      "model_path": "experiments/feature_expansion/phase_2b/models/phase2b_track_b_F38_hist_gradient_boosting.joblib",
+      "training_sessions": 299
+    }
+  },
+  "selections": [
+    {
+      "accuracy": 1.0,
+      "algorithm": "decision_tree",
+      "approved_for_phase_2b": true,
+      "balanced_accuracy": 1.0,
+      "cohort_type": "common_cohort",
+      "complete_case_coordinated_bots": 160,
+      "complete_case_humans": 20,
+      "complete_case_independent_bots": 176,
+      "complete_case_sessions": 356,
+      "configuration": "F04",
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          336
+        ]
+      ],
+      "evaluation_cohort": "common_cohort",
+      "exploratory_only": true,
+      "false_negative_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "feature_count": 4,
+      "feature_names": "click_interval_mean_ms;click_interval_median_ms;interkey_interval_mean_ms;interkey_interval_median_ms",
+      "fold_balanced_accuracy_mean": 1.0,
+      "fold_balanced_accuracy_sd": 0.0,
+      "fold_macro_f1_mean": 1.0,
+      "fold_macro_f1_sd": 0.0,
+      "folds": 5,
+      "fresh_independent_validation_required": true,
+      "latency_median_ms": 0.10462499994901009,
+      "macro_f1": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "matthews_corrcoef": 1.0,
+      "negative_f1": 1.0,
+      "negative_precision": 1.0,
+      "negative_recall": 1.0,
+      "negative_support": 20,
+      "positive_class_definition": "bot",
+      "positive_f1": 1.0,
+      "positive_label": 1,
+      "positive_precision": 1.0,
+      "positive_recall": 1.0,
+      "positive_support": 336,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "selection_policy": "reliability first; grouped balanced accuracy and macro-F1; positive-class recall; then fewer features; latency is a Pareto tie-break only",
+      "sessions": 356,
+      "track": "A",
+      "weighted_f1": 1.0
+    },
+    {
+      "accuracy": 0.9464882943143813,
+      "algorithm": "hist_gradient_boosting",
+      "approved_for_phase_2b": true,
+      "balanced_accuracy": 0.9465995525727069,
+      "cohort_type": "common_cohort",
+      "complete_case_coordinated_bots": 150,
+      "complete_case_humans": 0,
+      "complete_case_independent_bots": 149,
+      "complete_case_sessions": 299,
+      "configuration": "F38",
+      "confusion_matrix": [
+        [
+          146,
+          3
+        ],
+        [
+          13,
+          137
+        ]
+      ],
+      "evaluation_cohort": "common_cohort",
+      "exploratory_only": true,
+      "false_negative_rate": 0.08666666666666667,
+      "false_positive_rate": 0.020134228187919462,
+      "feature_count": 38,
+      "feature_names": "mouse_speed_mean_px_s;mouse_speed_median_px_s;mouse_speed_sd_px_s;mouse_speed_p95_px_s;mouse_distance_px;mouse_direction_change_mean_rad;mouse_direction_change_sd_rad;mouse_straightness;mouse_pause_count;mouse_pause_ratio;acceleration_abs_mean_px_s2;acceleration_abs_median_px_s2;acceleration_abs_sd_px_s2;deceleration_abs_mean_px_s2;scroll_delta_abs_mean_raw;scroll_delta_abs_sd_raw;scroll_direction_change_count;scroll_frequency_hz;scroll_speed_mean_px_s;scroll_speed_median_px_s;click_frequency_hz;click_interval_mean_ms;click_interval_median_ms;click_interval_sd_ms;click_interval_cv;typing_frequency_hz;interkey_interval_mean_ms;interkey_interval_median_ms;interkey_interval_sd_ms;interkey_interval_cv;navigation_transition_count;unique_page_count;page_dwell_mean_ms;page_dwell_sd_ms;idle_mean_ms;idle_p95_ms;session_duration_recovered_ms;event_type_entropy",
+      "fold_balanced_accuracy_mean": 0.9466666666666667,
+      "fold_balanced_accuracy_sd": 0.03979112128771105,
+      "fold_macro_f1_mean": 0.946337902151484,
+      "fold_macro_f1_sd": 0.04019272245822486,
+      "folds": 5,
+      "fresh_independent_validation_required": true,
+      "latency_median_ms": 1.0835000030056108,
+      "macro_f1": 0.9464397671294222,
+      "macro_precision": 0.9484052111410601,
+      "macro_recall": 0.9465995525727069,
+      "matthews_corrcoef": 0.8950029422674938,
+      "negative_f1": 0.948051948051948,
+      "negative_precision": 0.9182389937106918,
+      "negative_recall": 0.9798657718120806,
+      "negative_support": 149,
+      "positive_class_definition": "coordinated_bot",
+      "positive_f1": 0.9448275862068966,
+      "positive_label": 1,
+      "positive_precision": 0.9785714285714285,
+      "positive_recall": 0.9133333333333333,
+      "positive_support": 150,
+      "pr_auc": 0.9847014429203625,
+      "roc_auc": 0.9818791946308725,
+      "selection_policy": "reliability first; grouped balanced accuracy and macro-F1; positive-class recall; then fewer features; latency is a Pareto tie-break only",
+      "sessions": 299,
+      "track": "B",
+      "weighted_f1": 0.9464343752199823
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "scope": "pre-collection frozen artefact and inference-contract verification",
+  "source_report": "reports/pre_collection_verification.json",
+  "candidates": {
+    "A_F38_restored": {
+      "model_sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+      "contract": "restored Phase 3 F38-dependent semantics",
+      "threshold": 0.9,
+      "class_order": [0, 1]
+    },
+    "B_genuine_F12": {
+      "contract_hash": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3",
+      "model_sha256": "eee713e8a5b69a87d82bcd482151a2f69c71d54af6260b4f6a87afbb93b3a8ea",
+      "model_size_bytes": 7339,
+      "feature_count": 42,
+      "threshold": 0.85,
+      "class_order": [0, 1],
+      "pair_symmetry": true,
+      "missing_nonfinite_abstention": true,
+      "golden_and_scalar_batch_parity": true
+    },
+    "C_minimal_abs": {
+      "contract_hash": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1",
+      "model_sha256": "8cacc491a36965e938d13847f0a5bab8db8bfc12b4f849eeed8382cf41288f9b",
+      "model_size_bytes": 3979,
+      "feature_count": 12,
+      "threshold": 0.95,
+      "class_order": [0, 1],
+      "pair_symmetry": true,
+      "missing_nonfinite_abstention": true,
+      "golden_and_scalar_batch_parity": true
+    }
+  },
+  "verification_gates": {
+    "feature_names_and_order": true,
+    "contract_hashes": true,
+    "aggregate_feature_source_membership": true,
+    "pair_symmetry": true,
+    "missing_value_handling": true,
+    "scaling_consistency": true,
+    "probability_class_ordering": true,
+    "threshold_application": true,
+    "serialization_parity": true,
+    "training_inference_numerical_equivalence": true,
+    "f38_to_f12_mismatch_regression": true,
+    "incompatible_contract_rejection": true
+  },
+  "validation_note": "All checks were completed before fresh collection; Phase 4C did not alter frozen contracts or models."
+}

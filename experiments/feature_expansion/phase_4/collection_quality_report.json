@@ -1,0 +1,31 @@
+{
+  "accepted_by_profile_condition": {
+    "Fast|coordinated": 40,
+    "Fast|independent": 40,
+    "Mimic|coordinated": 40,
+    "Mimic|independent": 40,
+    "Random|coordinated": 40,
+    "Random|independent": 40
+  },
+  "accepted_sessions": 240,
+  "attempted_sessions": 240,
+  "event_rows": 11510,
+  "failed_groups": [],
+  "failed_sessions": 0,
+  "group_recovery_policy_applied": "incomplete coordinated groups are rejected and not replaced",
+  "intended_sessions": 240,
+  "measurement_contract": {
+    "event_source": "actual Playwright browser request payloads delivered to the loopback Python backend",
+    "human_records": false,
+    "synthetic_records": false
+  },
+  "page_errors": null,
+  "recovery_note": "The browser run completed and wrote ground-truth/session/event artifacts; the original process failed only while serializing tuple-valued pandas summary keys. Per-page diagnostic arrays were not persisted before that reporting exception.",
+  "session_id_reconciliation": {
+    "event_session_ids": 240,
+    "ground_truth_rows": 240,
+    "mapped_session_ids": 240,
+    "mapped_without_events": 0
+  },
+  "status": "collected_recovered_after_reporting_error"
+}

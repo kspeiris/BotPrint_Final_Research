@@ -1,0 +1,9 @@
+{
+  "conflict_pairs": 1,
+  "duplicate_pairs": 151,
+  "relation_counts": {
+    "conflict": 1,
+    "exact": 70,
+    "left_prefix_of_right": 80
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "batch_mean_metrics": [
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.8387096774193549,
+      "mean": 0.7927742352430638,
+      "metric": "f1",
+      "min": 0.6982248520710058,
+      "sd": 0.0559408025289995
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.9770467836257308,
+      "mean": 0.9305012379525432,
+      "metric": "balanced_accuracy",
+      "min": 0.8660818713450292,
+      "sd": 0.0475026763004402
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.9565217391304348,
+      "mean": 0.7540873723508816,
+      "metric": "precision",
+      "min": 0.5412844036697247,
+      "sd": 0.1544214001741935
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.9833333333333332,
+      "mean": 0.8733333333333333,
+      "metric": "recall",
+      "min": 0.7333333333333333,
+      "sd": 0.1044828534577165
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.0292397660818713,
+      "mean": 0.0123308574282465,
+      "metric": "fpr",
+      "min": 0.0011695906432748,
+      "sd": 0.0107847901791585
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "max": 0.2666666666666666,
+      "mean": 0.1266666666666666,
+      "metric": "fnr",
+      "min": 0.0166666666666666,
+      "sd": 0.1044828534577165
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.7924528301886793,
+      "mean": 0.6858244417309729,
+      "metric": "f1",
+      "min": 0.5454545454545455,
+      "sd": 0.0907528084208861
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.9785087719298246,
+      "mean": 0.8827777423571043,
+      "metric": "balanced_accuracy",
+      "min": 0.7665202907328892,
+      "sd": 0.0798981867111336
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.9130434782608696,
+      "mean": 0.6366509216699134,
+      "metric": "precision",
+      "min": 0.5409836065573771,
+      "sd": 0.1578325529754278
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.9833333333333332,
+      "mean": 0.7833333333333333,
+      "metric": "recall",
+      "min": 0.55,
+      "sd": 0.1654119436773267
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.0263157894736842,
+      "mean": 0.017777848619125,
+      "metric": "fpr",
+      "min": 0.0023391812865497,
+      "sd": 0.0096853753870419
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "max": 0.45,
+      "mean": 0.2166666666666667,
+      "metric": "fnr",
+      "min": 0.0166666666666666,
+      "sd": 0.1654119436773267
+    }
+  ],
+  "checks": {
+    "approved_sessions_299": true,
+    "benchmark_workload_manifest_exists": true,
+    "canonical_contract_hashes": true,
+    "cross_fold_pairs_excluded_35760": true,
+    "exact_common_cohort_membership": true,
+    "final_freeze_status": true,
+    "final_models_exist": true,
+    "indexed_oof_actual_rows": true,
+    "leave_one_batch_out_equivalence": true,
+    "phase4b3_integrity_pass": true,
+    "raw_event_extraction_parity": true,
+    "unrestricted_pairs_44551": true,
+    "unrestricted_positive_pairs_300": true,
+    "valid_within_fold_oof_8791": true,
+    "zero_prohibited_session_overlap": true
+  },
+  "distinction": "Pooled OOF metrics and mean batch metrics are reported separately; batch summary is not treated as a new independent experiment.",
+  "locked_validation_420_opened": false,
+  "phase4_observations_used": false,
+  "pooled_oof_metrics": [
+    {
+      "candidate": "B_genuine_F12",
+      "false_positive_rate": 0.0123660346248969,
+      "positive_f1": 0.7856071964017991,
+      "positive_recall": 0.8733333333333333
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "false_positive_rate": 0.0177835355081851,
+      "positive_f1": 0.685131195335277,
+      "positive_recall": 0.7833333333333333
+    }
+  ],
+  "status": "PASS"
+}

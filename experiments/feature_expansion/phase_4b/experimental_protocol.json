@@ -1,0 +1,15 @@
+{
+  "candidates": {
+    "A": "original frozen model and exact Phase3 F38 source semantics; no generalisation metric absent fold models",
+    "B": "F12-only full symmetric transforms and F12-derived aggregates",
+    "C": "12 absolute differences only"
+  },
+  "data": "Phase2A development_eligible bot sessions from zip_v3_1_completed and zip_v4_completed only",
+  "inner": "3 grouped folds within outer train; C in [0.1,1,10]; threshold maximizes positive F1 then balanced accuracy then closeness to .5",
+  "locked_validation_sessions_opened": false,
+  "models": "LogisticRegression(class_weight=balanced,max_iter=1500), StandardScaler in Pipeline",
+  "outer": "5 deterministic matched_pair_id folds, seed 20261222",
+  "phase": "Phase 4B",
+  "phase4_used_for_selection": false,
+  "selection": "development OOF only; correctness/parity, F1, FPR, coverage, fold stability; cost reported separately"
+}

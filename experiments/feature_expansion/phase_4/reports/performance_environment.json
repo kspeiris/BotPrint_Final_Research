@@ -1,0 +1,14 @@
+{
+  "hardware": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "numpy": "2.2.2",
+  "processor": "arm",
+  "python": "3.12.16",
+  "scikit_learn": "1.10.0",
+  "thread_settings": {
+    "MKL_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null
+  },
+  "tracemalloc_note": "peak traced Python allocation, not total process RSS"
+}

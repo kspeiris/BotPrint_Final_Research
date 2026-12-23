@@ -1,0 +1,42 @@
+{
+  "after": {
+    "experiments/feature_expansion/phase_2a/harmonised_session_features.csv": "11810411a81cd97ff7b840dcfb183323b2b8b6be1c85b9974c34e9e6064609d1",
+    "experiments/feature_expansion/phase_2b/experimental_configurations.json": "36fb553b1fb1b2ec2f7a1c9cd9b929e49e1f58603f094d74e2b86db4e0834c08",
+    "experiments/feature_expansion/phase_3/candidate_freeze.json": "0712d777532d511d26364416ca3cf6f1136c126f638b8c951c8603d4a441843c",
+    "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "experiments/feature_expansion/phase_3/pair_dataset_audit.csv": "1cb4450a2fd04e70420305be973bdd5c3367101745fc753206bcccb1c370e3e0",
+    "experiments/feature_expansion/phase_4b/PHASE_4B_1_REPORT.md": "f01cee4051a9f14d06e36afe57752180b1485b7b178cc7aed290e20993059428",
+    "experiments/feature_expansion/phase_4b/canonical_feature_transform.py": "af8e5ca6884d3f91f24a0708509724f0cf8d4737f67ddbc9d479f0f570cf0a34",
+    "experiments/feature_expansion/phase_4b/feature_contracts.json": "3f01643af6e3c2be2d23cd2306c5d886bcd583553b49da60a4c1ba625fde1124",
+    "experiments/feature_expansion/phase_4b/feature_dependency_registry.csv": "cd669c8ec4cc0e08169c97a32944ec866510cb17282ba1fda7e68afe6b2c0dc0",
+    "experiments/feature_expansion/phase_4b/golden_reference_fixtures.json": "039cd94c94f085f52a9931f6c1496e54deefbfe93a870398458bc844e4fb7526",
+    "experiments/feature_expansion/phase_4b/reports/candidate_a_parity.json": "b8d563ec6ed2bbbec15c1d673af7955428b6ef5298b89c90120b00cbf9b04faf"
+  },
+  "before": {
+    "experiments/feature_expansion/phase_2a/harmonised_session_features.csv": "11810411a81cd97ff7b840dcfb183323b2b8b6be1c85b9974c34e9e6064609d1",
+    "experiments/feature_expansion/phase_2b/experimental_configurations.json": "36fb553b1fb1b2ec2f7a1c9cd9b929e49e1f58603f094d74e2b86db4e0834c08",
+    "experiments/feature_expansion/phase_3/candidate_freeze.json": "0712d777532d511d26364416ca3cf6f1136c126f638b8c951c8603d4a441843c",
+    "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "experiments/feature_expansion/phase_3/pair_dataset_audit.csv": "1cb4450a2fd04e70420305be973bdd5c3367101745fc753206bcccb1c370e3e0",
+    "experiments/feature_expansion/phase_4b/PHASE_4B_1_REPORT.md": "f01cee4051a9f14d06e36afe57752180b1485b7b178cc7aed290e20993059428",
+    "experiments/feature_expansion/phase_4b/canonical_feature_transform.py": "af8e5ca6884d3f91f24a0708509724f0cf8d4737f67ddbc9d479f0f570cf0a34",
+    "experiments/feature_expansion/phase_4b/feature_contracts.json": "3f01643af6e3c2be2d23cd2306c5d886bcd583553b49da60a4c1ba625fde1124",
+    "experiments/feature_expansion/phase_4b/feature_dependency_registry.csv": "cd669c8ec4cc0e08169c97a32944ec866510cb17282ba1fda7e68afe6b2c0dc0",
+    "experiments/feature_expansion/phase_4b/golden_reference_fixtures.json": "039cd94c94f085f52a9931f6c1496e54deefbfe93a870398458bc844e4fb7526",
+    "experiments/feature_expansion/phase_4b/reports/candidate_a_parity.json": "b8d563ec6ed2bbbec15c1d673af7955428b6ef5298b89c90120b00cbf9b04faf"
+  },
+  "new_model_artifacts": {
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_0.joblib": "3f3ef7c1a89350bcf7e4387ef66c33144e7e656bfd613ff4718ca683013167cb",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_1.joblib": "7fb2c5917fbf421fcb998cf76bc410712cee2135b191d3ea622ea349dec5ffe1",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_2.joblib": "d5e192f70f574282fa9411e6db9824710979c4b4376f030823356989841f881c",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_3.joblib": "63b722a26a75c85600044fc71c80822bf045e47ec440bef2ac9db023793e6150",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/B_genuine_F12/outer_fold_4.joblib": "cb17420491814b962a2281fb9d00be38a2ecbb871bdf49c5c7b0ebd76f765342",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_0.joblib": "f563345b4ffa4a55b5b03d21da9a87fcd202d7c1ed2329afb3109288cb66b793",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_1.joblib": "41ea5212c5e9c4eb9c0e4aa5ca9eae1c9ec7c5f14c31ace9c08fcd0508a2ec80",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_2.joblib": "2c45d961e0610642fec2539d6a3149b759b5b038a249fad72b2fd683bf6c3f62",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_3.joblib": "a47d44f3c87aa0f2a3d1d96e2d27328c66dba64987208de6d049c0e480080807",
+    "experiments/feature_expansion/phase_4b/models/phase_4b_2/C_minimal_abs/outer_fold_4.joblib": "249787f575a8f226cf6df801b0a7f7fe5ec57ffa6ec530d26e6d9eb6ebdcc905"
+  },
+  "status": "PASS",
+  "unchanged": true
+}

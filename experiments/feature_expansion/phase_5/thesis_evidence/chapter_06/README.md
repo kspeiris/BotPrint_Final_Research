@@ -1,0 +1,3 @@
+# Chapter 6 — Evaluation evidence
+
+Use `consolidated_experiment_results.csv` with the source files copied here. Keep historical exploratory, grouped development OOF, historical independent, Phase 4B corrected development and Phase 4C fresh independent cohorts separate. The Phase 4C confusion matrices, pair metrics, group metrics, candidate-index comparison and computational measurements are in `phase4c_architecture_comparison.csv`, `phase4c_acceptance_gates.csv`, `phase4c_computational_performance.csv` and the Phase 4C source directory. Report B's zero FPR together with its zero accepted positive edges. Robustness perturbation testing was not executed because the frozen protocol did not define conditions.

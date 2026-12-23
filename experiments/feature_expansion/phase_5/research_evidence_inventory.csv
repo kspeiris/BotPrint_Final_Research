@@ -1,0 +1,15 @@
+evidence_id,phase,artifact,evidence_type,status,claim_scope,allowed_use,caveat
+E01,Phase 1,experiments/feature_expansion/FEATURE_RECOVERY_AUDIT.md,audit,completed,recovered feature definitions and coverage,historical feature-recovery evidence,not independent detector validation
+E02,Phase 2A,experiments/feature_expansion/phase_2a/PHASE_2A_READINESS_REPORT.md,development,completed,expanded feature readiness,development context,not fresh validation
+E03,Phase 2B,experiments/feature_expansion/phase_2b/PHASE_2B_EXPERIMENTAL_REPORT.md,development,completed,feature/model comparisons,historical development evidence,not independent validation
+E04,Phase 3,experiments/feature_expansion/phase_3/PHASE_3_COORDINATION_REPORT.md,development,completed,temporal pair and grouping approach,method evolution,later contract failure analysis applies
+E05,Phase 4,experiments/feature_expansion/phase_4/PHASE_4_INDEPENDENT_VALIDATION_REPORT.md,historical_independent,completed,original independent validation,historical comparison,pre-correction semantics; do not merge with Phase 4C
+E06,Phase 4A,experiments/feature_expansion/phase_4a/PHASE_4A_FAILURE_ANALYSIS_REPORT.md,failure_analysis,completed,feature contract and generalisation diagnosis,failure analysis,diagnostic interpretation is not causal proof
+E07,Phase 4B,experiments/feature_expansion/phase_4b/PHASE_4B_FINAL_REPORT.md,development_oof,completed,canonical contract correction and grouped OOF development,development-only B/C comparison,not independent validation
+E08,Phase 4B,experiments/feature_expansion/phase_4b/phase_4b_4_candidate_freeze.json,freeze,verified,"frozen contracts, thresholds and artefact hashes",pre-collection control,"frozen for validation, not deployment"
+E09,Phase 4C,experiments/feature_expansion/phase_4c/PHASE_4C_INDEPENDENT_VALIDATION_REPORT.md,fresh_independent,completed,240-session fresh automated validation,primary final coordination evidence,no genuine-human sessions
+E10,Phase 4C,experiments/feature_expansion/phase_4c/architecture_comparison.csv,measured_results,verified,pair-level A/B/C/statistical metrics,numerical reporting,automated controlled workload only
+E11,Phase 4C,experiments/feature_expansion/phase_4c/computational_performance.csv,measured_benchmark,verified,whole-pipeline timing and memory,local computational comparison,not production scalability
+E12,Prototype,sdk/src/botprint.js; research_engine/server.py; dashboard/src/app.js,implementation,verified,"consent SDK, local backend, dashboard",functional prototype description,local loopback prototype only
+E13,Prototype,benchmarks/dashboard/LIVE_ALL_PAGES_REPORT.json,runtime_verification,verified,nine live dashboard routes,browser integration evidence,not research accuracy evidence
+E14,Phase 5,experiments/feature_expansion/phase_5/reports/final_artefact_integrity.json,integrity,verified,original artefact checksums,preservation control,does not establish scientific validity

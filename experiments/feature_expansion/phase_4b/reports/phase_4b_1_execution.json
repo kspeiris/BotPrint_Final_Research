@@ -1,0 +1,26 @@
+{
+  "command": ".venv/bin/python experiments/feature_expansion/phase_4b/restored_original_inference.py",
+  "gates": {
+    "a_semantics_restored": true,
+    "all_comparable_values_match_tolerance": true,
+    "frozen_model_scores_and_predictions_match": true,
+    "missing_masks_consistent": true,
+    "originals_unchanged": true
+  },
+  "scope": {
+    "candidate_b_c_trained": false,
+    "fresh_validation_collected": false,
+    "locked_validation_420_accessed": false,
+    "pairs": 44551,
+    "sessions": 299
+  },
+  "status": "PASS",
+  "test_result": {
+    "command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4b/tests -v",
+    "tests_run": 12,
+    "tests_passed": 12,
+    "tests_failed": 0,
+    "tests_errors": 0
+  },
+  "tests_to_run": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4b/tests -v"
+}

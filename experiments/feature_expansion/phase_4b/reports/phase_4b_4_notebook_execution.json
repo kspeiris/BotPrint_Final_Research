@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "notebook": "Phase_4B_Contract_Correction.ipynb",
+  "executed_in_place": true,
+  "html": "Phase_4B_Contract_Correction.html",
+  "code_cells_executed": 6,
+  "execution_scope": "read-only development artefact summary; no new fitting, validation collection or integration",
+  "sandbox_note": "The first attempt was blocked by loopback socket permissions; the same notebook then executed successfully with local Jupyter permission."
+}

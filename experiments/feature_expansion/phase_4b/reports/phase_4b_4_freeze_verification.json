@@ -1,0 +1,28 @@
+{
+  "freeze_path": "phase_4b_4_candidate_freeze.json",
+  "original_integrity_unchanged": true,
+  "parity_status": "PASS",
+  "resolved_references": [
+    {
+      "exists": true,
+      "path": "models/phase_4b_4/B_genuine_F12.joblib"
+    },
+    {
+      "exists": true,
+      "path": "phase_4b_4/phase_4b_4_B_golden_predictions.json"
+    },
+    {
+      "exists": true,
+      "path": "models/phase_4b_4/C_minimal_abs.joblib"
+    },
+    {
+      "exists": true,
+      "path": "phase_4b_4/phase_4b_4_C_golden_predictions.json"
+    },
+    {
+      "exists": true,
+      "path": "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib"
+    }
+  ],
+  "status": "PASS"
+}

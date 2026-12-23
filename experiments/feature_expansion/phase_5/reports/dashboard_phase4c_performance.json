@@ -1,0 +1,19 @@
+{
+  "schema": "botprint.phase5.dashboard.phase4c.performance.v1",
+  "label": "Phase 4C measured computational benchmark",
+  "cohort": "240 fresh automated sessions; 28,680 unrestricted pairs",
+  "rows": [
+    {"candidate":"B genuine F12","variant":"exhaustive","candidate_pairs":28680,"total_pipeline_ms":1792.356125,"p95_ms":1810.787413,"peak_traced_memory_bytes":72927704,"model_size_bytes":7339},
+    {"candidate":"B genuine F12","variant":"indexed","candidate_pairs":885,"total_pipeline_ms":1436.764,"p95_ms":1439.169963,"peak_traced_memory_bytes":30094742,"model_size_bytes":7339},
+    {"candidate":"C minimal F12","variant":"exhaustive","candidate_pairs":28680,"total_pipeline_ms":1814.014583,"p95_ms":1815.032671,"peak_traced_memory_bytes":57753947,"model_size_bytes":3979},
+    {"candidate":"C minimal F12","variant":"indexed","candidate_pairs":885,"total_pipeline_ms":1441.424334,"p95_ms":1441.778033,"peak_traced_memory_bytes":29625378,"model_size_bytes":3979}
+  ],
+  "search_space_reduction": 0.9691422594,
+  "positive_candidate_recall": 1.0,
+  "limitations": [
+    "Whole-pipeline medians are measured separately from stage medians.",
+    "Search-space reduction is not treated as equivalent to runtime speedup.",
+    "Local measurements do not establish production scalability."
+  ],
+  "source": "experiments/feature_expansion/phase_4c/computational_performance.csv"
+}

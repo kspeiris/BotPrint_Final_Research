@@ -1,0 +1,50 @@
+{
+  "command": ".venv/bin/python experiments/feature_expansion/phase_4b/grouped_nested_evaluation.py",
+  "common_membership_equal": true,
+  "contract_checks": {
+    "A": {
+      "actual": "1140d3bbf000c5cdf6a347e1d7404f4db8a9b453ef71f87653b6944bd65518a3",
+      "expected": "1140d3bbf000c5cdf6a347e1d7404f4db8a9b453ef71f87653b6944bd65518a3",
+      "match": true,
+      "saved": "1140d3bbf000c5cdf6a347e1d7404f4db8a9b453ef71f87653b6944bd65518a3"
+    },
+    "B": {
+      "actual": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3",
+      "expected": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3",
+      "match": true,
+      "saved": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3"
+    },
+    "C": {
+      "actual": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1",
+      "expected": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1",
+      "match": true,
+      "saved": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1"
+    }
+  },
+  "duration_seconds": 25.937770041997283,
+  "integrity_status": "PASS",
+  "leakage_status": "PASS",
+  "parity_status": "PASS",
+  "scope": {
+    "candidate_b_c_trained": true,
+    "cross_fold_not_evaluated": 35760,
+    "fresh_validation_collected": false,
+    "locked_validation_420_accessed": false,
+    "pairs": 44551,
+    "sessions": 299,
+    "within_fold_pairs": 8791
+  },
+  "status": "PASS",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4b/tests -v",
+    "total": 21,
+    "passed": 21,
+    "failed": 0,
+    "errors": 0,
+    "phase_4b_1_regression": {"total": 12, "passed": 12},
+    "phase_4b_2": {"total": 9, "passed": 9}
+  },
+  "parity_command": ".venv/bin/python experiments/feature_expansion/phase_4b/training_inference_parity.py",
+  "parity_duration_seconds": 4.60,
+  "test_duration_seconds": 0.62
+}

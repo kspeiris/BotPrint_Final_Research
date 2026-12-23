@@ -1,0 +1,24 @@
+{
+  "acceptance_criteria": {
+    "coverage_min": 0.9,
+    "fpr_max": 0.05,
+    "group_completeness_min": 0.8,
+    "group_purity_min": 0.8,
+    "indexed_f1_loss_max": 0.05,
+    "indexed_recall_retention_min": 0.95,
+    "positive_f1_min": 0.7,
+    "positive_recall_min": 0.8
+  },
+  "ground_truth_source": "experimental controller",
+  "hybrid": {
+    "reason": "No newly compatible pair-level ML/statistical fusion contract is selected automatically; historical session-level weights are not transferred.",
+    "status": "exploratory_unavailable_for_freeze"
+  },
+  "locked_validation_420_opened": false,
+  "new_automated_sessions_only": true,
+  "phase4_observations_used": false,
+  "protocol_markdown": "phase_4b_4/fresh_validation_protocol.md",
+  "sha256": "415a7ae1eb773dbf8283517669ac8f4adcb0e8307decee8ef5981131e3ceca42",
+  "status": "frozen_before_fresh_collection",
+  "target_sessions": 240
+}

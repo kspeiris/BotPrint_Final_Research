@@ -1,0 +1,91 @@
+{
+  "status": "completed_without_promotion",
+  "phase": "4C",
+  "execution_complete": true,
+  "decision": "No corrected candidate qualifies for promotion under the frozen Phase 4C acceptance criteria.",
+  "primary_candidate": {
+    "candidate": "B_genuine_F12",
+    "pair_level_exhaustive": {
+      "positive_recall": 0.0,
+      "positive_f1": 0.0,
+      "false_positive_rate": 0.0,
+      "eligible_coverage": 1.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 28335,
+      "fn": 345
+    },
+    "group_level_complete_link": {
+      "group_completeness": 0.0,
+      "mean_group_purity": 0.0
+    },
+    "indexed": {
+      "candidate_pairs": 885,
+      "unrestricted_pairs": 28680,
+      "positive_candidate_recall": 1.0,
+      "indexed_positive_recall_retention_gate_actual": 0.0,
+      "indexed_f1_loss_gate_actual": 0.0,
+      "observed_end_to_end_median_ms": {
+        "exhaustive": 1792.356125,
+        "indexed": 1436.764
+      }
+    },
+    "gate_summary": "B passes FPR and exhaustive coverage only; recall, F1, indexed recall-retention as conservatively defined, group completeness and group purity fail."
+  },
+  "comparative_candidates": {
+    "C_minimal_abs": {
+      "pair_level_exhaustive": {
+        "positive_precision": 0.0364715861,
+        "positive_recall": 0.1246376812,
+        "positive_f1": 0.0564304462,
+        "false_positive_rate": 0.0400917593,
+        "roc_auc": 0.8165653683,
+        "pr_auc": 0.0343272842
+      },
+      "group_level_complete_link": {
+        "group_completeness": 0.3708333333,
+        "mean_group_purity": 0.3388007055
+      },
+      "decision": "descriptive comparison only; does not qualify"
+    },
+    "A_F38_restored": {
+      "pair_level_exhaustive": {
+        "positive_recall": 0.0,
+        "positive_f1": 0.0,
+        "false_positive_rate": 0.0,
+        "roc_auc": 0.6947500275,
+        "pr_auc": 0.0308209898
+      },
+      "decision": "restored original-semantics reference; not promoted"
+    },
+    "statistical_temporal": {
+      "pair_level_exhaustive": {
+        "positive_precision": 0.7333333333,
+        "positive_recall": 0.0956521739,
+        "positive_f1": 0.1692307692,
+        "false_positive_rate": 0.0004235045,
+        "roc_auc": 0.9559716948,
+        "pr_auc": 0.4260249580
+      },
+      "decision": "descriptive statistical-only comparator; not substituted for ML and not promoted under the B criteria"
+    }
+  },
+  "robustness": {
+    "status": "NOT_EXECUTED",
+    "reason": "The frozen Phase 4B.4 protocol did not define a named perturbation set; no post-hoc stress copies or new validation sessions were introduced.",
+    "promotion_effect": "robustness promotion gate is unavailable, so promotion is not justified"
+  },
+  "controls": {
+    "fresh_sessions": 240,
+    "events": 15057,
+    "pair_universe": 28680,
+    "ground_truth_positive_pairs": 345,
+    "locked_420_used": false,
+    "phase4_observations_used": false,
+    "model_fitting_or_threshold_tuning": false,
+    "human_sessions_collected": false,
+    "original_artefacts_unchanged": true,
+    "dashboard_backend_sdk_integration": false
+  },
+  "boundary": "This is an independent automated-session coordination validation result. It makes no claim about human generalisation, production readiness, or dashboard/backend integration. Phase 5 was not started."
+}

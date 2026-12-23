@@ -1,0 +1,159 @@
+{
+  "audit_type": "retrospective_post_validation_only",
+  "checks": {
+    "exact_feature_count_42": true,
+    "exact_feature_names_and_order": true,
+    "exact_session_feature_order_12": true,
+    "logistic_coefficient_shape": true,
+    "no_ground_truth_columns_in_event_input": true,
+    "phase3_pipeline_pair_reproduction": true,
+    "phase4_event_ids_reconcile": true,
+    "phase4_inference_matches_training_aggregate_semantics": false,
+    "phase4_threshold_matches_freeze": true,
+    "positive_class_index_is_one": true,
+    "standard_scaler_shape": true
+  },
+  "confirmed_discrepancy": "Phase3 pair_dataset_audit aggregate fields were generated from the F38 source feature vector, although the selected model was named F12; Phase4 frozen_inference recomputed those aggregate fields from the F12 source vector. The original Phase4 result is preserved; no repair or re-evaluation is performed here.",
+  "contract_consistent": false,
+  "feature_contract": {
+    "collector_versions": [
+      "V4"
+    ],
+    "duration_frequency_semantics": "recovered session duration in ms; frequencies are recovered events divided by recovered duration in seconds according to feature_recovery.py",
+    "event_types_observed": {
+      "click": 1200,
+      "keypress": 5520,
+      "mousemove": 2150,
+      "navigation": 1200,
+      "scroll": 960,
+      "session_end": 240,
+      "session_start": 240
+    },
+    "formula_source": "experiments/feature_expansion/phase_3/pair_feature_extraction.py",
+    "missing_policy": "complete-case; any non-finite F12 source measurement makes prediction unavailable",
+    "pair_input_families": "abs_diff, relative_diff, pair_mean for each session input, plus euclidean, manhattan, cosine and three configured similarity features",
+    "pair_inputs": [
+      "abs_diff__click_interval_mean_ms",
+      "relative_diff__click_interval_mean_ms",
+      "pair_mean__click_interval_mean_ms",
+      "abs_diff__click_interval_median_ms",
+      "relative_diff__click_interval_median_ms",
+      "pair_mean__click_interval_median_ms",
+      "abs_diff__interkey_interval_mean_ms",
+      "relative_diff__interkey_interval_mean_ms",
+      "pair_mean__interkey_interval_mean_ms",
+      "abs_diff__interkey_interval_median_ms",
+      "relative_diff__interkey_interval_median_ms",
+      "pair_mean__interkey_interval_median_ms",
+      "abs_diff__click_interval_sd_ms",
+      "relative_diff__click_interval_sd_ms",
+      "pair_mean__click_interval_sd_ms",
+      "abs_diff__click_interval_cv",
+      "relative_diff__click_interval_cv",
+      "pair_mean__click_interval_cv",
+      "abs_diff__interkey_interval_sd_ms",
+      "relative_diff__interkey_interval_sd_ms",
+      "pair_mean__interkey_interval_sd_ms",
+      "abs_diff__interkey_interval_cv",
+      "relative_diff__interkey_interval_cv",
+      "pair_mean__interkey_interval_cv",
+      "abs_diff__click_frequency_hz",
+      "relative_diff__click_frequency_hz",
+      "pair_mean__click_frequency_hz",
+      "abs_diff__typing_frequency_hz",
+      "relative_diff__typing_frequency_hz",
+      "pair_mean__typing_frequency_hz",
+      "abs_diff__scroll_frequency_hz",
+      "relative_diff__scroll_frequency_hz",
+      "pair_mean__scroll_frequency_hz",
+      "abs_diff__session_duration_recovered_ms",
+      "relative_diff__session_duration_recovered_ms",
+      "pair_mean__session_duration_recovered_ms",
+      "euclidean_distance",
+      "manhattan_distance",
+      "cosine_similarity",
+      "timing_similarity",
+      "interaction_frequency_similarity",
+      "scroll_similarity"
+    ],
+    "session_boundary": "actual_session_id grouped event stream with lifecycle events retained",
+    "session_inputs": [
+      "click_interval_mean_ms",
+      "click_interval_median_ms",
+      "interkey_interval_mean_ms",
+      "interkey_interval_median_ms",
+      "click_interval_sd_ms",
+      "click_interval_cv",
+      "interkey_interval_sd_ms",
+      "interkey_interval_cv",
+      "click_frequency_hz",
+      "typing_frequency_hz",
+      "scroll_frequency_hz",
+      "session_duration_recovered_ms"
+    ],
+    "timestamp_semantics": "F12 inputs are interval/frequency/session-duration features; absolute wall-clock timestamps are used by the separate statistical detector",
+    "units": {
+      "*_cv": "unitless",
+      "*_hz": "events per second",
+      "*_ms": "milliseconds",
+      "distance": "source-unit dependent",
+      "similarity": "unitless"
+    }
+  },
+  "frozen_model": {
+    "C": 10.0,
+    "algorithm": "logistic_regression",
+    "architecture": "D_F12_behavior_pair_ML",
+    "classes": [
+      0,
+      1
+    ],
+    "coefficient_sha256": "1da24844924924dbdd8d3507e1f623ef6153cb8961c6bd5f0f7637343b2853a1",
+    "expected_phase3_sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "intercept_sha256": "2c83d1e90f111d425357eeadf713e8ace37fc3bec9a00f16d97c0291430a2845",
+    "path": "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib",
+    "pipeline_steps": [
+      "scaler",
+      "model"
+    ],
+    "scaler_mean_sha256": "90fa9112e1eca7fb002499c64fa26994fd70d7132db5e5bdd2496457f936ae9f",
+    "scaler_scale_sha256": "cff09c6d7e2c0454b2632022474adb6985b068c1a9b1a01ab4242c864f149ad5",
+    "sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "threshold": 0.9
+  },
+  "interpretation": "The audit confirms a four-column aggregate semantics discrepancy between Phase3 training inputs and Phase4 inference inputs. This is a supported implementation explanation for part of the F12 failure, but it is not a causal decomposition and does not justify changing the original validation result.",
+  "reproducibility": {
+    "confirmed_aggregate_semantics_discrepancy": true,
+    "development_audit_rows": 44551,
+    "development_pairs_recomputed": 44551,
+    "development_pairs_with_missing_endpoints": 0,
+    "model_reproducibility_sample_rows": 500,
+    "model_reproducibility_sample_score_finite": true,
+    "model_reproducibility_score_source": "same frozen joblib pipeline evaluated on the recomputed Phase 3 feature matrix",
+    "phase3_pipeline_feature_value_max_abs_difference": 7.275957614183426e-12,
+    "phase3_pipeline_feature_value_mismatch_count": 0,
+    "phase3_pipeline_mismatch_columns": {},
+    "phase3_pipeline_reproduced": true,
+    "phase4_inference_matches_phase3_training_semantics": false,
+    "phase4_style_feature_value_max_abs_difference_against_phase3_audit": 26508.927715842576,
+    "phase4_style_feature_value_mismatch_count_against_phase3_audit": 178204,
+    "phase4_style_mismatch_columns": {
+      "cosine_similarity": 44551,
+      "euclidean_distance": 44551,
+      "manhattan_distance": 44551,
+      "scroll_similarity": 44551
+    }
+  },
+  "statistical_freeze": {
+    "clock_required": true,
+    "grouping": "complete_link",
+    "index_tolerance_ms": 100.0,
+    "threshold": 0.85
+  },
+  "status": "REVIEW",
+  "validation_pair_matrix": {
+    "available": 28680,
+    "pairs": 28680,
+    "unavailable": 0
+  }
+}

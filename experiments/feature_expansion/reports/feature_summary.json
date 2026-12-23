@@ -1,0 +1,9 @@
+{
+  "event_rows": 65983,
+  "session_rows": 649,
+  "status_counts": {
+    "CONDITIONALLY_RELIABLE": 12,
+    "EXPLORATORY_ONLY": 2,
+    "RELIABLE": 26
+  }
+}

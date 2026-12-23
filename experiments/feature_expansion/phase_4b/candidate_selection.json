@@ -1,0 +1,5 @@
+{
+  "policy": "development OOF only; correctness/parity, F1, FPR, coverage, fold stability; cost reported separately",
+  "reason": "development grouped OOF only; Candidate A predictive result unavailable; Phase4 not read for selection",
+  "selected": "B_genuine_F12"
+}

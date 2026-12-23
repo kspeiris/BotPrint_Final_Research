@@ -1,0 +1,15 @@
+{
+  "artefact_integrity": "PASS",
+  "batch_equivalence": "PASS",
+  "commands": [
+    ".venv/bin/python experiments/feature_expansion/phase_4b/computational_benchmark.py",
+    ".venv/bin/python experiments/feature_expansion/phase_4b/cross_batch_verification.py",
+    ".venv/bin/python experiments/feature_expansion/phase_4b/feature_extraction_benchmark.py",
+    ".venv/bin/python experiments/feature_expansion/phase_4b/indexing_compatibility_benchmark.py",
+    ".venv/bin/python experiments/feature_expansion/phase_4b/grouping_benchmark.py"
+  ],
+  "duration_seconds": 106.26407962499798,
+  "feature_parity": "PASS",
+  "locked_validation_accessed": false,
+  "status": "PASS"
+}

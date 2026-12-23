@@ -1,0 +1,166 @@
+{
+  "audit_policy": {
+    "acceleration_definition": "change in recovered speed / elapsed seconds",
+    "ground_truth_or_group_metadata_used_as_feature": false,
+    "invalid_timestamps_are_not_bridged": true,
+    "mouse_gap_limit_ms": 5000,
+    "page_boundaries_are_not_bridged": true,
+    "pause_threshold_ms": 500
+  },
+  "collector_specs": {
+    "V1": {
+      "acceleration_formula": "not supplied with repository",
+      "scroll_speed_unit": "unknown",
+      "source_evidence": "datasets/raw/BotPrint Research Dataset (8).xlsx / Events",
+      "speed_formula": "not supplied with repository",
+      "speed_unit": "unknown"
+    },
+    "V2": {
+      "acceleration_formula": "speed / dt_ms (legacy; not change-in-speed acceleration)",
+      "scroll_speed_unit": "px/ms",
+      "source_evidence": "BotPrint-Selenium/DATA_DICTIONARY.md and src/services/tracker.js",
+      "speed_formula": "hypot(dx, dy) / dt_ms",
+      "speed_unit": "px/ms"
+    },
+    "V3.1": {
+      "acceleration_formula": "inherited legacy speed / dt_ms formula",
+      "scroll_speed_unit": "px/ms",
+      "source_evidence": "accepted Events_V2 rows plus V3.1 completed manifest",
+      "speed_formula": "inherited Events_V2 collector formula",
+      "speed_unit": "px/ms"
+    },
+    "V4": {
+      "acceleration_formula": "BotPrint-Selenium speed / dt_ms (legacy; not physical acceleration)",
+      "scroll_speed_unit": "px/ms",
+      "source_evidence": "BotPrint-Selenium/src/services/tracker.js",
+      "speed_formula": "BotPrint-Selenium hypot(dx, dy) / dt_ms",
+      "speed_unit": "px/ms"
+    }
+  },
+  "collectors": {
+    "V1": {
+      "recovered_acceleration_session_summaries": 31,
+      "recovered_scroll_speed_session_summaries": 0,
+      "recovered_speed_session_summaries": 36,
+      "session_groups": 140,
+      "stored_acceleration_observations": 36,
+      "stored_scroll_speed_observations": 0,
+      "stored_speed_observations": 0,
+      "stored_values_are_not_proof_of_formula_alignment": true
+    },
+    "V2": {
+      "recovered_acceleration_session_summaries": 146,
+      "recovered_scroll_speed_session_summaries": 126,
+      "recovered_speed_session_summaries": 206,
+      "session_groups": 209,
+      "stored_acceleration_observations": 206,
+      "stored_scroll_speed_observations": 1903,
+      "stored_speed_observations": 2086,
+      "stored_values_are_not_proof_of_formula_alignment": true
+    },
+    "V3.1": {
+      "recovered_acceleration_session_summaries": 60,
+      "recovered_scroll_speed_session_summaries": 60,
+      "recovered_speed_session_summaries": 60,
+      "session_groups": 60,
+      "stored_acceleration_observations": 60,
+      "stored_scroll_speed_observations": 782,
+      "stored_speed_observations": 667,
+      "stored_values_are_not_proof_of_formula_alignment": true
+    },
+    "V4": {
+      "recovered_acceleration_session_summaries": 240,
+      "recovered_scroll_speed_session_summaries": 240,
+      "recovered_speed_session_summaries": 240,
+      "session_groups": 240,
+      "stored_acceleration_observations": 240,
+      "stored_scroll_speed_observations": 3121,
+      "stored_speed_observations": 2690,
+      "stored_values_are_not_proof_of_formula_alignment": true
+    }
+  },
+  "pointwise": {
+    "collectors": {
+      "V1": {
+        "acceleration": {
+          "reason": "stored collector formula is speed/dt for V2/V3.1/V4; recovered value is change in speed / dt",
+          "status": "not compared as aligned measurements"
+        },
+        "mouse_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "no comparable observations",
+          "mae": null,
+          "median_absolute_error": null,
+          "median_ratio_stored_over_recovered": null,
+          "n": 0
+        },
+        "scroll_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "no comparable observations",
+          "mae": null,
+          "median_absolute_error": null,
+          "median_ratio_stored_over_recovered": null,
+          "n": 0
+        }
+      },
+      "V2": {
+        "acceleration": {
+          "reason": "stored collector formula is speed/dt for V2/V3.1/V4; recovered value is change in speed / dt",
+          "status": "not compared as aligned measurements"
+        },
+        "mouse_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 0.23688296947651183,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 1221
+        },
+        "scroll_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 84.84910824535285,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 1474
+        }
+      },
+      "V3.1": {
+        "acceleration": {
+          "reason": "stored collector formula is speed/dt for V2/V3.1/V4; recovered value is change in speed / dt",
+          "status": "not compared as aligned measurements"
+        },
+        "mouse_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 0.018874020094088298,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 421
+        },
+        "scroll_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 0.0944178039655851,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 662
+        }
+      },
+      "V4": {
+        "acceleration": {
+          "reason": "stored collector formula is speed/dt for V2/V3.1/V4; recovered value is change in speed / dt",
+          "status": "not compared as aligned measurements"
+        },
+        "mouse_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 0.07135390898083255,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 1692
+        },
+        "scroll_speed_stored_vs_recovered_px_s": {
+          "formula_alignment": "close",
+          "mae": 0.13814609560205346,
+          "median_absolute_error": 0.0,
+          "median_ratio_stored_over_recovered": 1.0,
+          "n": 2641
+        }
+      }
+    }
+  }
+}

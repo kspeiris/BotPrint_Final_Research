@@ -1,0 +1,39 @@
+{
+  "schema": "botprint.phase5.dashboard.phase4c.v1",
+  "label": "Phase 4C fresh independent validation",
+  "cohort": {
+    "id": "phase4c_fresh_automated",
+    "sessions": 240,
+    "events": 15057,
+    "unrestricted_pairs": 28680,
+    "positive_pairs": 345,
+    "negative_pairs": 28335,
+    "ground_truth_groups": 24,
+    "human_sessions": 0,
+    "status": "fresh automated validation; no human generalisation"
+  },
+  "architectures": [
+    {"id":"A_F38_restored","label":"Candidate A · restored F38 reference","mode":"exhaustive","tp":0,"fp":0,"tn":28335,"fn":345,"precision":0.0,"recall":0.0,"f1":0.0,"fpr":0.0,"roc_auc":0.6947500275,"pr_auc":0.0308209898,"promotion":"not promoted"},
+    {"id":"B_genuine_F12","label":"Candidate B · genuine F12","mode":"exhaustive","tp":0,"fp":0,"tn":28335,"fn":345,"precision":0.0,"recall":0.0,"f1":0.0,"fpr":0.0,"roc_auc":0.5812179846,"pr_auc":0.0265966638,"promotion":"fails frozen gates"},
+    {"id":"B_genuine_F12_indexed","label":"Candidate B · genuine F12 indexed","mode":"indexed","tp":0,"fp":0,"tn":28335,"fn":345,"precision":0.0,"recall":0.0,"f1":0.0,"fpr":0.0,"candidate_pairs":885,"promotion":"fails frozen gates"},
+    {"id":"C_minimal_abs","label":"Candidate C · minimal F12","mode":"exhaustive","tp":43,"fp":1136,"tn":27199,"fn":302,"precision":0.0364715861,"recall":0.1246376812,"f1":0.0564304462,"fpr":0.0400917593,"roc_auc":0.8165653683,"pr_auc":0.0343272842,"promotion":"descriptive only"},
+    {"id":"C_minimal_abs_indexed","label":"Candidate C · minimal F12 indexed","mode":"indexed","tp":43,"fp":77,"tn":28258,"fn":302,"precision":0.3583333333,"recall":0.1246376812,"f1":0.1849462366,"fpr":0.0027174872,"candidate_pairs":885,"promotion":"descriptive only"},
+    {"id":"statistical_temporal","label":"Statistical temporal detector","mode":"exhaustive","tp":33,"fp":12,"tn":28323,"fn":312,"precision":0.7333333333,"recall":0.0956521739,"f1":0.1692307692,"fpr":0.0004235045,"roc_auc":0.9559716948,"pr_auc":0.4260249580,"promotion":"experimental comparator"}
+  ],
+  "gates": [
+    {"name":"B positive recall","required":"≥ 0.80","actual":0.0,"passed":false},
+    {"name":"B positive F1","required":"≥ 0.70","actual":0.0,"passed":false},
+    {"name":"B FPR","required":"≤ 0.05","actual":0.0,"passed":true},
+    {"name":"B eligible coverage","required":"≥ 0.90","actual":1.0,"passed":true},
+    {"name":"B group completeness","required":"≥ 0.80","actual":0.0,"passed":false},
+    {"name":"B mean group purity","required":"≥ 0.80","actual":0.0,"passed":false}
+  ],
+  "decision": "No corrected candidate qualifies under the frozen Phase 4C acceptance criteria.",
+  "limitations": [
+    "Candidate B zero FPR is a consequence of zero accepted positive predictions.",
+    "Scores are not calibrated probabilities of malicious intent.",
+    "No human sessions were collected.",
+    "This report is not production accuracy or deployment evidence."
+  ],
+  "source": "experiments/feature_expansion/phase_4c/architecture_comparison.csv"
+}

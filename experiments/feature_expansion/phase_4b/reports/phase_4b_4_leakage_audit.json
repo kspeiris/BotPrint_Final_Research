@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "approved_sessions": 299,
+  "unrestricted_pairs": 44551,
+  "unrestricted_positive_pairs": 300,
+  "unrestricted_negative_pairs": 44251,
+  "within_fold_oof_pairs": 8791,
+  "cross_fold_pairs_not_evaluated": 35760,
+  "candidate_common_membership_equal": true,
+  "outer_train_test_session_overlap": 0,
+  "coordination_groups_cross_fold": 0,
+  "matched_profile_groups_cross_fold": 0,
+  "ground_truth_metadata_as_predictor": false,
+  "locked_validation_420_opened": false,
+  "phase4_observations_used": false,
+  "fresh_validation_collected": false,
+  "final_refit_scope": "approved development cohort only; not independently evaluated",
+  "threshold_selection_scope": "existing grouped Phase 4B.2 inner-development search summaries only",
+  "candidate_selection_scope": "development-only B/C common-cohort OOF and measured benchmark evidence",
+  "notes": [
+    "Pairs sharing endpoints are not treated as independent observations.",
+    "Cross-fold endpoint pairs were excluded from OOF scoring.",
+    "No post-opening threshold, class-weight, index or fusion tuning is permitted in Phase 4C."
+  ]
+}

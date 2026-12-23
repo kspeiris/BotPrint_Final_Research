@@ -1,0 +1,6 @@
+objective,status,evidence,final_interpretation
+collection,implemented_and_verified,sdk/src/botprint.js; Phase 4C raw SDK events; live integration,consent-first local behavioural collection works; participant research collection remains separate
+fingerprint generation,implemented_and_verified,research_engine/service.py; Phase 4C feature contract verification; live fingerprint route,normalised session features and missing-data states are operational
+coordination-aware similarity,implemented_experimentally,research_engine/coordination.py; Phase 4C statistical comparator; timestamp index,"temporal evidence and grouping operate, but no qualifying detector was established"
+lightweight ML,implemented_but_not_independently_validated,models/research_v2_2; Phase 4B contracts; Phase 4C B/C results,ML remains part of the prototype; corrected pair candidates failed fresh gates
+monitoring,implemented_and_verified,dashboard; research_engine APIs; live_all_pages and live_integration reports,local monitoring UI and explicit unavailable states are functional; no production monitoring claim

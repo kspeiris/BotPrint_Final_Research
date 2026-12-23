@@ -1,0 +1,17 @@
+{
+  "architecture_rows": 7,
+  "performance_rows": 36,
+  "group_rows": 14,
+  "session_rows": 7,
+  "index_rows": 3,
+  "gate_rows": 8,
+  "phase4c_summary_keys": [
+    "architectures",
+    "common_cohort_pairs",
+    "indexed_candidate_pairs",
+    "positive_pair_count",
+    "sessions",
+    "status",
+    "unrestricted_pairs"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "cpu_count": 8,
+  "joblib": "1.4.2",
+  "machine": "arm64",
+  "numpy": "2.2.2",
+  "pandas": "2.2.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "python_executable": "/Users/kavindup/Projects/BotPrint/.venv/bin/python",
+  "resource_ru_maxrss_available": true,
+  "scikit_learn": "1.10.0",
+  "thread_environment": {
+    "MKL_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "VECLIB_MAXIMUM_THREADS": null
+  },
+  "timestamp": "2026-12-22T13:35:12Z"
+}

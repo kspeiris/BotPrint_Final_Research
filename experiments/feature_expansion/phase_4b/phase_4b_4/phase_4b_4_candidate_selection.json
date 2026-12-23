@@ -1,0 +1,46 @@
+{
+  "compact_baseline": "C_minimal_abs",
+  "decision_basis": [
+    "B higher pooled positive F1",
+    "B higher recall",
+    "B lower FPR",
+    "B lower batch F1 SD",
+    "B/C share F12 source measurements",
+    "C retained as compact baseline"
+  ],
+  "not_for_deployment": true,
+  "not_independently_validated": true,
+  "original_contract_reference": "A_F38_restored",
+  "primary_candidate": "B_genuine_F12",
+  "selections": {
+    "B_genuine_F12": {
+      "C": 10.0,
+      "_none_preference": 0,
+      "candidate": "B_genuine_F12",
+      "class_weight": "balanced",
+      "class_weight_key": "balanced",
+      "mean_inner_balanced_accuracy": 0.9352920778202867,
+      "mean_inner_false_positive_rate": 0.01483251102609305,
+      "mean_inner_positive_f1": 0.7025831390055008,
+      "mean_inner_positive_recall": 0.8854166666666666,
+      "outer_folds": 4,
+      "selection_scope": "all five Phase4B.2 grouped inner-development search summaries",
+      "threshold": 0.85
+    },
+    "C_minimal_abs": {
+      "C": 10.0,
+      "_none_preference": 0,
+      "candidate": "C_minimal_abs",
+      "class_weight": "balanced",
+      "class_weight_key": "balanced",
+      "mean_inner_balanced_accuracy": 0.8429700245097406,
+      "mean_inner_false_positive_rate": 0.01405995098051885,
+      "mean_inner_positive_f1": 0.6073490230905861,
+      "mean_inner_positive_recall": 0.7,
+      "outer_folds": 2,
+      "selection_scope": "all five Phase4B.2 grouped inner-development search summaries",
+      "threshold": 0.95
+    }
+  },
+  "status": "PASS"
+}

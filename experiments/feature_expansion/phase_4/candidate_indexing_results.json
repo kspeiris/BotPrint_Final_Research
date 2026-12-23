@@ -1,0 +1,17 @@
+{
+  "candidate_discovery_recall": 1.0,
+  "candidate_pairs": 510,
+  "exhaustive_f12_edges": 1021,
+  "false_positives_removed_by_index": 1018,
+  "genuine_positive_pairs_missed": 0,
+  "indexed_f12_edges": 3,
+  "pair_reduction_percentage": 98.22175732217573,
+  "positive_pairs": 270,
+  "positive_pairs_retained": 270,
+  "predicted_edge_retention": 0.002938295788442703,
+  "same_run_required": true,
+  "sessions": 240,
+  "timestamp_shifted": false,
+  "tolerance_ms": 100.0,
+  "total_possible_pairs": 28680
+}

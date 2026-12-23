@@ -1,0 +1,46 @@
+{
+  "schema": "botprint.phase5.model_registry.v1",
+  "deployment_status": "no_model_promoted",
+  "models": [
+    {
+      "id": "V2.2_session_primary",
+      "role": "session-level behavioural evidence",
+      "path": "models/research_v2_2/session_primary_with_evidence.joblib",
+      "sha256": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+      "status": "existing prototype model; not human-generalisation validated"
+    },
+    {
+      "id": "A_restored_F38",
+      "role": "Phase 4B original-semantics reference",
+      "path": "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib",
+      "sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+      "status": "frozen reference; no candidate promotion"
+    },
+    {
+      "id": "B_genuine_F12",
+      "role": "corrected pair candidate",
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_4/B_genuine_F12.joblib",
+      "sha256": "eee713e8a5b69a87d82bcd482151a2f69c71d54af6260b4f6a87afbb93b3a8ea",
+      "contract_hash": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3",
+      "status": "frozen for validation; failed Phase 4C gates; not deployment"
+    },
+    {
+      "id": "C_minimal_F12",
+      "role": "minimal symmetric comparison candidate",
+      "path": "experiments/feature_expansion/phase_4b/models/phase_4b_4/C_minimal_abs.joblib",
+      "sha256": "8cacc491a36965e938d13847f0a5bab8db8bfc12b4f849eeed8382cf41288f9b",
+      "contract_hash": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1",
+      "status": "frozen for validation; descriptive only; not deployment"
+    },
+    {
+      "id": "statistical_temporal",
+      "role": "cross-session comparator",
+      "path": "research_engine/coordination.py",
+      "status": "experimental comparator; not a replacement for ML"
+    }
+  ],
+  "hybrid": {
+    "status": "not_promoted",
+    "reason": "No hybrid fusion architecture was independently validated or frozen."
+  }
+}

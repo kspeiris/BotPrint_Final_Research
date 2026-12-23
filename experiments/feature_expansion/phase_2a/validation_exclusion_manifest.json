@@ -1,0 +1,36 @@
+{
+  "matched_source_records_excluded": 0,
+  "matching_policy": "session identifier OR canonical event digest",
+  "previous_validation_workloads": [
+    {
+      "event_session_count": 120,
+      "manifest": "validation/v1/manifest.json",
+      "manifest_session_count": 120,
+      "name": "validation_v1",
+      "sqlite": "validation/v1/events.sqlite",
+      "unique_event_digests": 120,
+      "unique_session_ids": 120
+    },
+    {
+      "event_session_count": 120,
+      "manifest": "validation/v3_fresh/manifest.json",
+      "manifest_session_count": 120,
+      "name": "validation_fresh",
+      "sqlite": "validation/v3_fresh/events.sqlite",
+      "unique_event_digests": 120,
+      "unique_session_ids": 120
+    },
+    {
+      "event_session_count": 180,
+      "manifest": "validation/final_independent_01/manifest.json",
+      "manifest_session_count": 180,
+      "name": "validation_final_independent",
+      "sqlite": "validation/final_independent_01/events.sqlite",
+      "unique_event_digests": 180,
+      "unique_session_ids": 180
+    }
+  ],
+  "training_and_feature_selection_policy": "all matched validation records excluded; no model operation executed in Phase 2A",
+  "unique_validation_event_digests": 420,
+  "unique_validation_session_ids": 420
+}

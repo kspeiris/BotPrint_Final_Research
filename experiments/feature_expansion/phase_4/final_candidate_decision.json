@@ -1,0 +1,30 @@
+{
+  "acceptance_criteria_pre_registered": true,
+  "f12_status": "failed the pre-registered independent comparison on this controlled workload",
+  "fresh_pairs": 28680,
+  "fresh_sessions": 240,
+  "integration_decision": "do_not_replace_existing_architecture",
+  "limitations": [
+    "controlled automated local sessions only",
+    "no genuine-human generalisation evidence",
+    "timestamp-based statistical coverage was 510/28680 pairs",
+    "collection page-error arrays were not persisted after a reporting-only serialization error"
+  ],
+  "note": "This result is not a production-readiness or malicious-intent claim.",
+  "pre_registered_decision": {
+    "acceptable_degradation_met": false,
+    "acceptable_degradation_rule": "F12 common-cohort positive F1 no lower than statistical - 0.05 and FPR <= 0.03",
+    "f12_common_coverage": 1.0,
+    "f12_common_f1_difference": -0.2518315018315019,
+    "f12_common_fpr": 0.0,
+    "f12_common_positive_f1": 0.0219780219780219,
+    "meaningful_improvement_met": false,
+    "meaningful_improvement_rule": "F12 common-cohort positive F1 >= statistical + 0.03 and FPR increase <= 0.01",
+    "statistical_common_coverage": 1.0,
+    "statistical_common_fpr": 0.6875,
+    "statistical_common_positive_f1": 0.2738095238095238
+  },
+  "primary_metric": "positive_pair_f1",
+  "statistical_primary_recommendation": "retain statistical temporal architecture as primary",
+  "status": "independent_validation_complete"
+}

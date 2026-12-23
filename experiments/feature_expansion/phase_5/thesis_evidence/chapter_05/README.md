@@ -1,0 +1,3 @@
+# Chapter 5 — Implementation evidence
+
+The actual local implementation is `sdk/src/botprint.js`, `research_engine/server.py`, `research_engine/service.py`, the SQLite schema in `research_engine/`, and `dashboard/src/app.js`/`dashboard/server.mjs`. `FINAL_PROTOTYPE_AUDIT.md` records consent, batching, acknowledgement, lifecycle, persistence, model loading, feature contracts and unavailable states. Live Chromium evidence is in `benchmarks/dashboard/LIVE_ALL_PAGES_REPORT.json` and `reports/final_prototype_verification.json`. The system binds to loopback and is a research prototype, not a deployment architecture.

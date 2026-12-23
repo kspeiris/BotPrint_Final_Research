@@ -1,0 +1,197 @@
+{
+  "blockers": [],
+  "candidate_freeze": {
+    "candidate_discovery_tolerance_ms": 100,
+    "configuration": "F12",
+    "feature_columns": [
+      "abs_diff__click_interval_mean_ms",
+      "relative_diff__click_interval_mean_ms",
+      "pair_mean__click_interval_mean_ms",
+      "abs_diff__click_interval_median_ms",
+      "relative_diff__click_interval_median_ms",
+      "pair_mean__click_interval_median_ms",
+      "abs_diff__interkey_interval_mean_ms",
+      "relative_diff__interkey_interval_mean_ms",
+      "pair_mean__interkey_interval_mean_ms",
+      "abs_diff__interkey_interval_median_ms",
+      "relative_diff__interkey_interval_median_ms",
+      "pair_mean__interkey_interval_median_ms",
+      "abs_diff__click_interval_sd_ms",
+      "relative_diff__click_interval_sd_ms",
+      "pair_mean__click_interval_sd_ms",
+      "abs_diff__click_interval_cv",
+      "relative_diff__click_interval_cv",
+      "pair_mean__click_interval_cv",
+      "abs_diff__interkey_interval_sd_ms",
+      "relative_diff__interkey_interval_sd_ms",
+      "pair_mean__interkey_interval_sd_ms",
+      "abs_diff__interkey_interval_cv",
+      "relative_diff__interkey_interval_cv",
+      "pair_mean__interkey_interval_cv",
+      "abs_diff__click_frequency_hz",
+      "relative_diff__click_frequency_hz",
+      "pair_mean__click_frequency_hz",
+      "abs_diff__typing_frequency_hz",
+      "relative_diff__typing_frequency_hz",
+      "pair_mean__typing_frequency_hz",
+      "abs_diff__scroll_frequency_hz",
+      "relative_diff__scroll_frequency_hz",
+      "pair_mean__scroll_frequency_hz",
+      "abs_diff__session_duration_recovered_ms",
+      "relative_diff__session_duration_recovered_ms",
+      "pair_mean__session_duration_recovered_ms",
+      "euclidean_distance",
+      "manhattan_distance",
+      "cosine_similarity",
+      "timing_similarity",
+      "interaction_frequency_similarity",
+      "scroll_similarity"
+    ],
+    "grouping_methods_evaluated": [
+      "connected_components",
+      "complete_link"
+    ],
+    "inner_tuning_score": 0.9745031395090633,
+    "limitations": [
+      "development-only candidate freeze",
+      "one matched profile group has nine observed sessions",
+      "no fresh independent validation in Phase 3"
+    ],
+    "model_path": "models/selected_pair_candidate.joblib",
+    "model_sha256": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "no_locked_validation_access": true,
+    "selected_algorithm": "logistic_regression",
+    "selected_architecture": "D_F12_behavior_pair_ML",
+    "status": "experimental_phase3_freeze_before_fresh_validation",
+    "threshold": 0.9,
+    "tuned_params": {
+      "C": 10.0
+    },
+    "tuning_note": "grouped_inner_pair_cv"
+  },
+  "checked_at_utc": "2026-12-22T08:20:35.948344+00:00",
+  "fit_scope_evidence": {
+    "candidate_freeze_status": "experimental_phase3_freeze_before_fresh_validation",
+    "fresh_validation_data_present_at_verification": false,
+    "phase3_no_locked_validation": true
+  },
+  "grouping_configuration": {
+    "phase3_graph_policies": [
+      "connected_components",
+      "complete_link"
+    ],
+    "statistical_frozen_grouping": "complete_link"
+  },
+  "indexing_parameters": {
+    "candidate_discovery": "timestamp bucket index; same-run only; no shifting",
+    "tolerance_ms": 100.0
+  },
+  "logistic_coefficients": {
+    "C": 10.0,
+    "intercept": [
+      -170.42496702429872
+    ],
+    "shape": [
+      1,
+      42
+    ]
+  },
+  "model_sha256_matches": true,
+  "normalisation": {
+    "pipeline_steps": [
+      "scaler",
+      "model"
+    ],
+    "scaler_mean_dimensions": 42,
+    "scaler_scale_dimensions": 42
+  },
+  "pair_input_contract": {
+    "configuration": "F12",
+    "dimensions": 42,
+    "feature_columns": [
+      "abs_diff__click_interval_mean_ms",
+      "relative_diff__click_interval_mean_ms",
+      "pair_mean__click_interval_mean_ms",
+      "abs_diff__click_interval_median_ms",
+      "relative_diff__click_interval_median_ms",
+      "pair_mean__click_interval_median_ms",
+      "abs_diff__interkey_interval_mean_ms",
+      "relative_diff__interkey_interval_mean_ms",
+      "pair_mean__interkey_interval_mean_ms",
+      "abs_diff__interkey_interval_median_ms",
+      "relative_diff__interkey_interval_median_ms",
+      "pair_mean__interkey_interval_median_ms",
+      "abs_diff__click_interval_sd_ms",
+      "relative_diff__click_interval_sd_ms",
+      "pair_mean__click_interval_sd_ms",
+      "abs_diff__click_interval_cv",
+      "relative_diff__click_interval_cv",
+      "pair_mean__click_interval_cv",
+      "abs_diff__interkey_interval_sd_ms",
+      "relative_diff__interkey_interval_sd_ms",
+      "pair_mean__interkey_interval_sd_ms",
+      "abs_diff__interkey_interval_cv",
+      "relative_diff__interkey_interval_cv",
+      "pair_mean__interkey_interval_cv",
+      "abs_diff__click_frequency_hz",
+      "relative_diff__click_frequency_hz",
+      "pair_mean__click_frequency_hz",
+      "abs_diff__typing_frequency_hz",
+      "relative_diff__typing_frequency_hz",
+      "pair_mean__typing_frequency_hz",
+      "abs_diff__scroll_frequency_hz",
+      "relative_diff__scroll_frequency_hz",
+      "pair_mean__scroll_frequency_hz",
+      "abs_diff__session_duration_recovered_ms",
+      "relative_diff__session_duration_recovered_ms",
+      "pair_mean__session_duration_recovered_ms",
+      "euclidean_distance",
+      "manhattan_distance",
+      "cosine_similarity",
+      "timing_similarity",
+      "interaction_frequency_similarity",
+      "scroll_similarity"
+    ]
+  },
+  "phase3_count_reconciliation": {
+    "behavioural_evaluation_pairs": 8791,
+    "combined_architecture_pairs": 596,
+    "count_membership_note": "counts are not assumed to have identical pair membership; full pair IDs remain in Phase3 audit",
+    "indexed_candidates": 523,
+    "pair_audit_rows": 44551,
+    "positive_pairs": 300,
+    "retained_positive_pairs": 300,
+    "selected_predicted_edge_retention": 0.6797,
+    "statistical_baseline_pairs": 2441,
+    "temporal_clock_eligible_rows": 8791,
+    "unrestricted_pairs": 44551
+  },
+  "session_feature_membership": [
+    "click_interval_mean_ms",
+    "click_interval_median_ms",
+    "interkey_interval_mean_ms",
+    "interkey_interval_median_ms",
+    "click_interval_sd_ms",
+    "click_interval_cv",
+    "interkey_interval_sd_ms",
+    "interkey_interval_cv",
+    "click_frequency_hz",
+    "typing_frequency_hz",
+    "scroll_frequency_hz",
+    "session_duration_recovered_ms"
+  ],
+  "source_checksums": {
+    "experiments/feature_expansion/phase_3/candidate_freeze.json": "0712d777532d511d26364416ca3cf6f1136c126f638b8c951c8603d4a441843c",
+    "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib": "c67f2daf3d3bd639f2382bea7fdfadb42b09d6ef3aa6f70c4c54830d3244ebce",
+    "experiments/feature_expansion/phase_3/pair_feature_extraction.py": "94634d8f7c3ad9bcd62a70b18f382770decb4d2bb48854b98bf1001669c846ba",
+    "experiments/feature_expansion/phase_3/pair_model_training.py": "a0f0547c05f3cae05a9e6ce08af7c8aef96c84c7bcc2999b2eda28e7c827952a",
+    "experiments/feature_expansion/phase_3/phase_3_runner.py": "32f4e0118123f98bf2bf4a6e8a6673b957f33ac8a7d12b060fb9ebc3684533a3",
+    "models/research_v2_2/session_primary_with_evidence.joblib": "06dbd82677b13b664720e3b65bbdc3e6d2c3bc525399ea1034d44b91ab8baeaf",
+    "research_engine/candidate_index.py": "4a6237e5eb8e324d49ced98b9c8d2da11e0159791daf090607c2b7cc1bb8d7b8",
+    "research_engine/hybrid.py": "8b5582cb61963b0850db1d7a2f004db7fc8679b9fcc5f63ec3f0d6ac1bdf63aa",
+    "research_engine/v31.py": "35caa888194ac6927ab8b5154db1242aa016eed3f6a8ece322c9761d3d77cc46",
+    "validation/hybrid_refinement/candidate_freeze.json": "997fe6da3988e4520b13f70de24c14b73b0992f918958ec5acda58cffc24f43a"
+  },
+  "status": "PASS",
+  "threshold_is_0_90": true
+}

@@ -1,0 +1,10 @@
+{
+  "ground_truth_ids_as_predictors": false,
+  "inner_threshold_tuning": "grouped endpoint sessions only",
+  "pair_endpoint_overlap_within_outer_fold": false,
+  "predictive_metadata_overlap": [],
+  "raw_datasets_modified": false,
+  "session_evidence_source": "Phase2B out-of-fold only",
+  "validation_accessed": false,
+  "validation_sessions": 420
+}

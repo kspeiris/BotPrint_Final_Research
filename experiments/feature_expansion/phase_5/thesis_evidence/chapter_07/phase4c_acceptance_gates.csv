@@ -1,0 +1,9 @@
+gate,actual,required,operator,passed,supporting_architecture,scope
+B_positive_recall,0.0,0.8,>=,False,B_genuine_F12,pair-level fresh validation
+B_positive_f1,0.0,0.7,>=,False,B_genuine_F12,pair-level fresh validation
+B_fpr,0.0,0.05,<=,True,B_genuine_F12,pair-level fresh validation
+B_eligible_coverage,1.0,0.9,>=,True,B_genuine_F12,pair-level fresh validation
+B_indexed_recall_retention,0.0,0.95,>=,False,B_genuine_F12,pair-level fresh validation
+B_indexed_f1_loss,0.0,0.05,<=,True,B_genuine_F12,pair-level fresh validation
+B_group_completeness,0.0,0.8,>=,False,B_genuine_F12/complete_link,group-level fresh validation
+B_mean_group_purity,0.0,0.8,>=,False,B_genuine_F12/complete_link,group-level fresh validation

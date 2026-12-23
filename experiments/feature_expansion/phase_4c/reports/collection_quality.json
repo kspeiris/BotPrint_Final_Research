@@ -1,0 +1,22 @@
+{
+  "actual_events_file": "data/raw_sdk_events.jsonl",
+  "attempted_sessions": 240,
+  "completed_browser_sessions": 240,
+  "delivery_acknowledged_sessions": 240,
+  "eligible_sessions": 240,
+  "event_count": 15057,
+  "excluded_sessions": 0,
+  "lifecycle_valid_sessions": 240,
+  "planned_sessions": 240,
+  "profile_condition_counts": {
+    "Fast|coordinated": 40,
+    "Fast|independent": 40,
+    "Mimic|coordinated": 40,
+    "Mimic|independent": 40,
+    "Random|coordinated": 40,
+    "Random|independent": 40
+  },
+  "quality_policy": "No silent exclusion; every attempted assignment is present in validation_session_manifest.csv.",
+  "timestamp_valid_sessions": 240,
+  "unique_event_ids": 15057
+}

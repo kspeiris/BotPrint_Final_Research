@@ -1,0 +1,42 @@
+{
+  "development_oof_predictions_reused": true,
+  "duration_seconds": 2.8914816670003347,
+  "full_training_pair_prevalence": 0.006733855581243967,
+  "locked_validation_420_opened": false,
+  "note": "The final refit is not independently evaluated; its fitted probabilities may be affected by class weighting and prevalence shift, so Phase4C thresholds are frozen operating points rather than recalibrated on validation data.",
+  "phase4_observations_used": false,
+  "prevalence_difference": -0.027391954906755125,
+  "selection_rule": "mean pooled inner positive F1 across five grouped outer searches; lower mean FPR; higher mean recall; higher balanced accuracy; deterministic none-weight, lower threshold and lower C tie-breaks",
+  "status": "PASS",
+  "training_rows": [
+    {
+      "candidate": "B_genuine_F12",
+      "contract_hash": "65d02bc88af12d65cf5c614733736b0e51193e0650345a4391b3937e53937eb3",
+      "contract_key": "B",
+      "model_path": "models/phase_4b_4/B_genuine_F12.joblib",
+      "negative_pairs": 44251,
+      "positive_pairs": 300,
+      "selected_C": 10.0,
+      "selected_class_weight": "balanced",
+      "serialized_bytes": 7339,
+      "threshold": 0.85,
+      "training_pairs": 44551,
+      "training_sessions": 299
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "contract_hash": "6bfbe4d2acbd761ccc6a4826e2c06d287a6f3e6492b0525e72868731499987b1",
+      "contract_key": "C",
+      "model_path": "models/phase_4b_4/C_minimal_abs.joblib",
+      "negative_pairs": 44251,
+      "positive_pairs": 300,
+      "selected_C": 10.0,
+      "selected_class_weight": "balanced",
+      "serialized_bytes": 3979,
+      "threshold": 0.95,
+      "training_pairs": 44551,
+      "training_sessions": 299
+    }
+  ],
+  "within_fold_selection_prevalence": 0.03412581048799909
+}

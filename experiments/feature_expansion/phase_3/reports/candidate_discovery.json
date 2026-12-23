@@ -1,0 +1,14 @@
+{
+  "accepted_edge_candidate_recall": 0.6797066014669927,
+  "accepted_edge_count": 409,
+  "candidate_discovery_recall": 1.0,
+  "candidate_reduction_fraction": 0.9882606451033646,
+  "clock_shifted": false,
+  "exhaustive_median_ms": 6.100832997617545,
+  "indexed_candidate_pairs": 523,
+  "indexed_median_ms": 19.60408399827429,
+  "positive_pairs": 300,
+  "sessions": 299,
+  "tolerance_ms": 100.0,
+  "total_possible_pairs": 44551
+}

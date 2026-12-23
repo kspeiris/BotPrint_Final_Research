@@ -1,0 +1,3 @@
+# Chapter 7 — Conclusion and future-work evidence
+
+Use `FINAL_RESEARCH_CONTRIBUTIONS.md`, `FINAL_RESEARCH_LIMITATIONS.md`, `final_claims_registry.csv` and `final_research_status.json`. Supported findings are the functional local prototype, contract correction, search-space reduction and measured controlled-workload comparisons. The negative finding is explicit: no corrected candidate passed the frozen Phase 4C criteria. Human generalisation, reliable coordinated-bot detection and production-scale effectiveness remain unestablished. Future work must be separately preregistered; Phase 5 does not initiate it.

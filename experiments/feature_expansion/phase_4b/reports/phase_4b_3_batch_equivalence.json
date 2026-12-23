@@ -1,0 +1,18 @@
+{
+  "approved_sessions": 299,
+  "batch_count_by_outer_fold": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+  },
+  "candidate_pair_membership_identical": true,
+  "cross_fold_pairs_not_evaluated": 35760,
+  "locked_validation_420_opened": false,
+  "mathematically_equivalent_to_leave_one_batch_out": true,
+  "outer_folds": 5,
+  "phase4_observations_used": false,
+  "reason": "Phase 4B.2 used one complete run_id/batch_id collection unit as each outer test fold; its existing OOF is reused, not rerun.",
+  "status": "PASS"
+}

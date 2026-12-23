@@ -1,0 +1,6 @@
+# Phase 2B uses the repository virtual environment.
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib

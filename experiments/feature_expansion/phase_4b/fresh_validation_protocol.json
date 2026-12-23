@@ -1,0 +1,11 @@
+{
+  "candidate": "genuine F12 freeze from Phase4B",
+  "collect_new_independent_sessions": true,
+  "comparison": "frozen statistical plus Candidate B on same eligible cohort; report full workload and coverage",
+  "do_not_tune_on_validation": true,
+  "ground_truth": "pre-registered independent/coordinated allocations and group IDs",
+  "no_phase4_reuse_for_selection": true,
+  "phase": "4C",
+  "preregister_before_collection": true,
+  "threshold": 0.9
+}

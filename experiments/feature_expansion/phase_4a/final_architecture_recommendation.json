@@ -1,0 +1,45 @@
+{
+  "candidate_audit": {
+    "actual_phase4_speedup_measured": 0,
+    "candidate_discovery_recall": 1.0,
+    "f12_accepted_edge_retention": 0.002938295788442703,
+    "search_space_reduction_percentage": 98.22175732217573
+  },
+  "comparison_caveat": "The as-run Phase4 F12 result is not a clean evaluation of the intended Phase3 F12 contract because four aggregate inputs used different base-feature semantics. Do not interpret the reported statistical-versus-F12 gap as validated statistical superiority.",
+  "comparison_validity": "limited_and_confounded",
+  "confirmed_findings": [
+    "frozen model checksum matched Phase3 freeze",
+    "development pair transformations reproduced",
+    "Phase4 F12 and statistical confusion counts were independently audited",
+    "candidate discovery retained 270/270 positive memberships but not the F12 accepted-edge set",
+    "statistical timestamp disruption caused clock eligibility loss in the stress copies"
+  ],
+  "contract_finding": "review_required",
+  "f12": {
+    "preserve": true,
+    "promote": false,
+    "reason": "As-run F12 positive F1 was .0046 exhaustive and .0220 on the common cohort versus statistical .2738, but the intended F12 contract was not applied consistently; the result is retained as diagnostic evidence, not a clean superiority test",
+    "replace_statistical_architecture": false
+  },
+  "future_research": [
+    "collect independent genuine-human and varied automated cohorts under preregistered tasks",
+    "validate cross-browser and cross-host clock assumptions or remove absolute-clock dependence",
+    "pre-register any new calibration or model changes on a new development cohort",
+    "evaluate ML-only, statistical-only and hybrid soft/hard fusion on a new untouched validation set",
+    "report cluster-aware uncertainty and prevalence-sensitive metrics",
+    "measure exhaustive versus indexed runtime on the same workload"
+  ],
+  "not_established": [
+    "genuine-human generalisation",
+    "malicious-intent detection",
+    "production readiness",
+    "reliable real-time coordinated-bot detection",
+    "statistical superiority over the intended F12 implementation",
+    "hybrid superiority",
+    "causal attribution of F12 failure to any single shift"
+  ],
+  "primary_research_prototype": "statistical_temporal_coordination_architecture",
+  "recommendation": "retain statistical temporal architecture as the primary experimental prototype; retain F12 as a documented failed independent-validation baseline",
+  "status": "diagnostic_complete",
+  "validation_data_use": "Phase4 data was used retrospectively only and must not be reused as an untouched test set for future model selection"
+}

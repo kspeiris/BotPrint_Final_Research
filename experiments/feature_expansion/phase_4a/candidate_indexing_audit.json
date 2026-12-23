@@ -1,0 +1,28 @@
+{
+  "actual_phase4_speedup_measured": false,
+  "architecture_specific_eligibility": {
+    "F12": "complete 42-input pair case",
+    "index": "same-run click timestamp bucket candidate discovery",
+    "statistical": "verified clock and same collection run"
+  },
+  "audit_type": "retrospective_candidate_membership_and_edge_audit",
+  "candidate_discovery_recall": 1.0,
+  "candidate_pairs": 510,
+  "candidate_set_difference_count": 0,
+  "candidate_set_matches_frozen_phase4_column": true,
+  "candidate_set_recomputed_from_telemetry": 510,
+  "f12_accepted_edge_retention": 0.002938295788442703,
+  "f12_exhaustive_accepted_edges": 1021,
+  "f12_false_positive_edges_removed_by_index": 1018,
+  "f12_indexed_accepted_edges": 3,
+  "positive_pairs": 270,
+  "positive_pairs_retained": 270,
+  "reported_candidate_pairs": 510,
+  "reported_total_unrestricted_pairs": 28680,
+  "search_space_reduction_percentage": 98.22175732217573,
+  "speedup_interpretation": "Phase 4 measured candidate discovery and end-to-end stages separately; this audit does not claim a direct exhaustive-v-indexed wall-clock speedup. Previous final_independent_01 benchmark reported approximately 5.58x on a different 180-session workload.",
+  "statistical_and_indexed_sets_exactly_equal": true,
+  "statistical_candidate_membership_equal_count": 28680,
+  "statistical_eligible_pairs": 510,
+  "total_unrestricted_pairs": 28680
+}

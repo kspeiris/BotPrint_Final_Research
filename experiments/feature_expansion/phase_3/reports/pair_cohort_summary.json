@@ -1,0 +1,26 @@
+{
+  "coordination_groups": 30,
+  "group_sizes": {
+    "5": 30
+  },
+  "matched_groups": 30,
+  "negative_pair_types": {
+    "different_coordination_group_negative": 10875,
+    "independent_coordinated_negative": 22350,
+    "independent_independent_negative": 11026
+  },
+  "outer_fold_group_counts": {
+    "0": 6,
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 6
+  },
+  "pair_rows": 44551,
+  "positive_pairs": 300,
+  "role_counts": {
+    "coordinated_bot": 150,
+    "independent_bot": 149
+  },
+  "sessions": 299
+}

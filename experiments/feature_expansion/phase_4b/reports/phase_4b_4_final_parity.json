@@ -1,0 +1,45 @@
+{
+  "artificial_mutations": {
+    "incompatible_contract_rejected": true,
+    "missing_feature_rejected": true,
+    "nonfinite_input_rejected": true,
+    "threshold_operator": ">= frozen threshold"
+  },
+  "models": {
+    "B_genuine_F12": {
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "serialization_max_probability_difference": 0.0,
+      "serialization_prediction_mismatch": 0
+    },
+    "C_minimal_abs": {
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "serialization_max_probability_difference": 0.0,
+      "serialization_prediction_mismatch": 0
+    }
+  },
+  "scalar_batch": {
+    "B": {
+      "max_input_abs_difference": 1.8189894035458565e-12,
+      "pair_symmetry_max_abs_difference": 0.0,
+      "pairs_checked": 120,
+      "passed": true
+    },
+    "C": {
+      "max_input_abs_difference": 0.0,
+      "pair_symmetry_max_abs_difference": 0.0,
+      "pairs_checked": 120,
+      "passed": true
+    }
+  },
+  "status": "PASS"
+}

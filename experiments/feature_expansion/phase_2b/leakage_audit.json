@@ -1,0 +1,73 @@
+{
+  "locked_validation_used": false,
+  "outer_split_policy": "grouped; corrected matched-pair/coordination-group keys",
+  "pair_model_trained": false,
+  "preprocessing_fold_local": true,
+  "pretraining_verification": {
+    "accepted_bot_development_rows_in_processed_metadata": 300,
+    "bot_provenance_reconciliation": {
+      "accepted_processed_metadata_rows": 300,
+      "explanation": "Phase 2A is source-scoped across historical V1/V2 and completed V3.1/V4 canonical representatives; the processed metadata CSV is the accepted original-bot inventory and is not the complete Phase 2A source pool.",
+      "phase2a_eligible_bot_rows": 336,
+      "track_b_datasets": [
+        "zip_v3_1_completed",
+        "zip_v4_completed"
+      ],
+      "track_b_rows_used": 299
+    },
+    "canonical_record_id_duplicates": 0,
+    "canonical_records": 497,
+    "canonical_session_id_duplicate_rows": 0,
+    "eligible_development_sessions": 359,
+    "eligible_role_counts": {
+      "coordinated_bot": 160,
+      "human": 23,
+      "independent_bot": 176
+    },
+    "failed_incomplete_conflicting_reintroduction": {
+      "conflicting_pairs_excluded_by_phase2a": 1,
+      "decision": "excluded rows are not used",
+      "eligible_rows_with_conflicting_or_excluded_status": 138,
+      "excluded_session_report_rows": 290
+    },
+    "grouping": {
+      "matched_pairs_and_coordination_groups_kept_together": true,
+      "participant_wise_human_independence_available": false,
+      "phase2a_track_a_manifest_correction": "Phase 2B uses conservative matched_pair/coordination_group keys; no Phase 2A file was changed.",
+      "track_a_group_count": 85,
+      "track_a_rows": 359,
+      "track_b_group_count": 30,
+      "track_b_rows": 299
+    },
+    "overlap_reconciliation": {
+      "conflicting_pairs": 1,
+      "exact_pairs": 70,
+      "non_conflicting_duplicate_relations": 150,
+      "prefix_pairs": 80,
+      "report_total_relations_including_conflict": 151,
+      "reported_duplicate_pairs": 150
+    },
+    "phase": "Phase 2B pre-training verification",
+    "phase2a_eligible_bot_rows": 336,
+    "predictive_feature_policy": {
+      "all_configurations_exact_registry_membership": true,
+      "canonical_inventory_rows_checked": 649,
+      "coverage_rows_checked": 24,
+      "ground_truth_or_identifier_inputs": false,
+      "metadata_overlap": [],
+      "missing_values": "retained; complete-case cohorts only; no zero imputation",
+      "quality_features_present": []
+    },
+    "source_count": 4,
+    "source_scoped_records": 649,
+    "validation_lock": {
+      "locked_for_all_model_operations": true,
+      "matched_source_records_excluded": 0,
+      "unique_validation_event_digests": 420,
+      "unique_validation_session_ids": 420
+    },
+    "verdict": "GO_EXPLORATORY_ONLY"
+  },
+  "quality_features_used_as_predictors": false,
+  "statistical_engine_modified": false
+}

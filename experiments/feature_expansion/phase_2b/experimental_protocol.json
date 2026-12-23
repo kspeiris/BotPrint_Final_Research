@@ -1,0 +1,13 @@
+{
+  "human_track_status": "exploratory only",
+  "inner_cv": "grouped bounded GridSearchCV on outer training folds",
+  "locked_validation_sessions": 420,
+  "missing_values": "complete-case per configuration; no imputation",
+  "outer_cv": "StratifiedGroupKFold, up to 5 folds",
+  "positive_labels": {
+    "A": "bot",
+    "B": "coordinated_bot"
+  },
+  "seed": 20261222,
+  "selection": "reliability-first, exploratory, no locked validation"
+}

@@ -1,0 +1,167 @@
+{
+  "artificial_missing_mutation": {
+    "B": {
+      "dependent_abs_diff_is_nan": true,
+      "passed": true
+    },
+    "C": {
+      "dependent_abs_diff_is_nan": true,
+      "passed": true
+    }
+  },
+  "folds": [
+    {
+      "candidate": "B_genuine_F12",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 0,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 1,
+      "pairs_checked": 1711,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 2,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 3,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "B_genuine_F12",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 4,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 0,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 1,
+      "pairs_checked": 1711,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 2,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 3,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    },
+    {
+      "candidate": "C_minimal_abs",
+      "class_order": [
+        0,
+        1
+      ],
+      "contract_hash_match": true,
+      "feature_order_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "outer_fold": 4,
+      "pairs_checked": 1770,
+      "prediction_mismatch": 0,
+      "serialization_parity": true
+    }
+  ],
+  "models_checked": 10,
+  "note": "The missing mutation is artificial because no approved development session has missing F12/F38 measurements; it is not research data.",
+  "status": "PASS",
+  "symmetry": {
+    "B": {
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    "C": {
+      "max_abs_difference": 0.0,
+      "passed": true
+    }
+  }
+}

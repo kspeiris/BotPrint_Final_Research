@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "phase": "4B.4",
+  "scope": "final development verification, candidate freeze and fresh validation preparation",
+  "approved_sessions": 299,
+  "unrestricted_pairs": 44551,
+  "positive_pairs": 300,
+  "within_fold_oof_pairs": 8791,
+  "cross_fold_pairs_excluded": 35760,
+  "locked_validation_420_opened": false,
+  "phase4_observations_used": false,
+  "fresh_sessions_collected": false,
+  "notebook": "PASS",
+  "freeze_verification": "PASS",
+  "evidence_audit": "PASS",
+  "leakage_audit": "PASS",
+  "original_integrity": "PASS",
+  "test_suites": {
+    "phase_4b": {"tests": 37, "passed": 37},
+    "phase_2a_to_4a_and_feature_recovery": {"tests": 47, "passed": 47},
+    "research_engine": {"tests": 54, "passed": 54},
+    "total": {"tests": 138, "passed": 138}
+  },
+  "commands": [
+    ".venv/bin/python experiments/feature_expansion/phase_4b/final_freeze_verification.py",
+    ".venv/bin/python experiments/feature_expansion/phase_4b/final_evidence_audit.py",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4b/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_2a/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_2b/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_3/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4a/tests -v",
+    ".venv/bin/python -m unittest discover -s experiments/feature_expansion/tests -v",
+    ".venv/bin/python -m unittest discover -s tests/research_engine -v",
+    "JUPYTER_CONFIG_DIR=/private/tmp/botprint-jupyter .venv/bin/jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180 experiments/feature_expansion/phase_4b/Phase_4B_Contract_Correction.ipynb",
+    "JUPYTER_CONFIG_DIR=/private/tmp/botprint-jupyter .venv/bin/jupyter nbconvert --to html --output Phase_4B_Contract_Correction.html Phase_4B_Contract_Correction.ipynb"
+  ],
+  "phase4c_started": false,
+  "backend_or_dashboard_modified": false
+}

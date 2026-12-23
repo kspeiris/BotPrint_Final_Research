@@ -1,0 +1,26 @@
+{
+  "benchmark_repetitions": "benchmark_repetitions.csv",
+  "candidates": [
+    "B_genuine_F12",
+    "C_minimal_abs"
+  ],
+  "computational_performance": "computational_performance.csv",
+  "model_sizes_bytes": {
+    "B_genuine_F12": 7339,
+    "C_minimal_abs": 3979
+  },
+  "modes": [
+    "exhaustive",
+    "indexed"
+  ],
+  "observed_end_to_end_medians_ms": {
+    "B_genuine_F12/exhaustive": 1792.3561249990598,
+    "B_genuine_F12/indexed": 1436.7639999982202,
+    "C_minimal_abs/exhaustive": 1814.014582996606,
+    "C_minimal_abs/indexed": 1441.4243339997483
+  },
+  "performance_environment": "reports/performance_environment.json",
+  "repetitions": 3,
+  "status": "PASS",
+  "warmup_repetitions": 1
+}

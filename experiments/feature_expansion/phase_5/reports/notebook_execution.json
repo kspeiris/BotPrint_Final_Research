@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "notebook": "experiments/feature_expansion/phase_5/BotPrint_Final_Research_Evaluation.ipynb",
+  "html": "experiments/feature_expansion/phase_5/BotPrint_Final_Research_Evaluation.html",
+  "cells": 22,
+  "code_cells": 10,
+  "executed_code_cells": 10,
+  "error_outputs": 0,
+  "execution_method": "jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180",
+  "socket_permission_note": "Sandbox initially blocked Jupyter kernel socket; elevated rerun completed successfully."
+}

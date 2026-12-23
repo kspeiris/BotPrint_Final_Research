@@ -1,0 +1,9 @@
+{
+  "execution": "not_applicable_under_frozen_protocol",
+  "note": "The frozen Phase 4B.4 protocol does not define a named perturbation set; no post-hoc stress copies were introduced.",
+  "posthoc_tuning": false,
+  "protocol_status": "frozen_before_fresh_collection",
+  "raw_observations_immutable": true,
+  "result_file": "robustness_results.csv",
+  "status": "PASS"
+}

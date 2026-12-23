@@ -1,0 +1,22 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "commands": {
+    "npm_test": {
+      "passed": 15,
+      "failed": 0
+    },
+    "npm_run_build": "PASS",
+    "phase4c_tests": "8/8 PASS",
+    "phase4b_tests": "37/37 PASS",
+    "phase2_to_4a_and_feature_recovery": "47/47 PASS",
+    "research_engine": "54/54 PASS",
+    "live_all_pages": "9/9 routes; 0 page errors; 0 request failures",
+    "live_integration": "PASS; one actual session; outcome Individual Bot",
+    "coordination_demo": "PASS; 3 Chromium sessions; 34 delivered events each; candidate group observed",
+    "phase5_tests": "6/6 PASS",
+    "notebook": "PASS; 22 cells / 10 code cells / 0 errors",
+    "figures": "PASS; 12 PNG and 12 SVG figures generated from executed artefacts",
+    "phase4c_robustness": "NOT_EXECUTED; frozen protocol defined no named perturbation conditions"
+  },
+  "scientific_boundary": "The live demo tests functional wiring only and are not independent accuracy measurements."
+}

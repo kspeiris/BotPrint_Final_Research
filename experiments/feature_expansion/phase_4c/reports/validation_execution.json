@@ -1,0 +1,43 @@
+{
+  "status": "EXECUTION_COMPLETE_WITH_NO_PROMOTION",
+  "phase": "4C",
+  "collection": {
+    "command": ".venv/bin/python experiments/feature_expansion/phase_4c/validation_runner.py --collect",
+    "target_sessions": 240,
+    "attempted_sessions": 240,
+    "completed_sessions": 240,
+    "eligible_sessions": 240,
+    "event_count": 15057,
+    "unrestricted_pairs": 28680,
+    "positive_pairs": 345,
+    "negative_pairs": 28335,
+    "backend_database": "data/validation.sqlite",
+    "raw_snapshot": "data/raw_sdk_events.jsonl"
+  },
+  "experiments": [
+    {"command": ".venv/bin/python experiments/feature_expansion/phase_4c/validation_evaluation.py", "status": "PASS", "result": "evaluation_summary.json and all architecture outputs written"},
+    {"command": ".venv/bin/python experiments/feature_expansion/phase_4c/validation_robustness.py", "status": "PASS", "result": "robustness_results.csv written as NOT_EXECUTED because no named perturbation set exists in the frozen protocol"},
+    {"command": ".venv/bin/python experiments/feature_expansion/phase_4c/validation_benchmark.py", "status": "PASS", "result": "3 measured repetitions plus 1 warm-up for B/C exhaustive/indexed"},
+    {"command": "jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180 Phase_4C_Independent_Validation.ipynb", "status": "PASS", "result": "20 cells, 10 code cells executed, zero notebook errors"},
+    {"command": "jupyter nbconvert --to html --output Phase_4C_Independent_Validation.html Phase_4C_Independent_Validation.ipynb", "status": "PASS", "result": "HTML exported"}
+  ],
+  "regression_suites": [
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4c/tests -v", "status": "PASS", "tests": 8},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4b/tests -v", "status": "PASS", "tests": 37},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_2a/tests -v", "status": "PASS", "tests": 8},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_2b/tests -v", "status": "PASS", "tests": 11},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_3/tests -v", "status": "PASS", "tests": 9},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4/tests -v", "status": "PASS", "tests": 7},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/phase_4a/tests -v", "status": "PASS", "tests": 5},
+    {"command": ".venv/bin/python -m unittest discover -s experiments/feature_expansion/tests -v", "status": "PASS", "tests": 7},
+    {"command": ".venv/bin/python -m unittest discover -s tests/research_engine -v", "status": "PASS", "tests": 54, "note": "executed with loopback permission"}
+  ],
+  "integrity": {
+    "pre_collection_verification": "PASS",
+    "validation_dataset_integrity": "PASS",
+    "leakage_audit": "PASS",
+    "original_artefact_integrity": "PASS_UNCHANGED",
+    "final_candidate_decision": "no corrected candidate qualifies under frozen gates"
+  },
+  "boundary": "Robustness perturbation testing was not invented post hoc because the frozen protocol defined no named perturbation set. This is reported explicitly and prevents candidate promotion; no Phase 5 was started."
+}

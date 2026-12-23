@@ -1,0 +1,3 @@
+# Chapter 4 — Design evidence
+
+Use `FINAL_ARCHITECTURE_DECISION.md` for the as-is/to-be system model, functional/static/dynamic views and final component boundaries. The behavioural fingerprint algorithm is implemented in `research_engine/pipeline.py`; the timestamp candidate discovery and statistical temporal algorithm are in `research_engine/coordination.py`. Pair contracts and grouping policies are evidenced by `experiments/feature_expansion/phase_4b/feature_contracts.json` and `experiments/feature_expansion/phase_4c/group_level_results.csv`. This chapter must describe the statistical detector as experimental evidence, not as a confirmed maliciousness detector.

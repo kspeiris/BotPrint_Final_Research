@@ -1,0 +1,62 @@
+{
+  "approved_cohort": {
+    "locked_validation_420_opened": false,
+    "phase4_observations_used": false,
+    "sessions": 299,
+    "source": "Phase 4B.2 approved development cohort"
+  },
+  "feature_boundaries": {
+    "A_F38_shared": "recover_session shared extractor computes all recovered features, then contract selects F38 source",
+    "B_F12_selective": "isolated F12-only raw extractor",
+    "C_F12_selective": "same F12 raw extractor; C pair transform is twelve abs_diff inputs",
+    "event_loading": "source archive/XLSX loading and session grouping"
+  },
+  "grouping": {
+    "existing_thresholded_edge_sets_only": true,
+    "policies": [
+      "connected_components",
+      "complete_link"
+    ]
+  },
+  "indexing": {
+    "algorithm": "existing timestamp candidate discovery",
+    "clock_shifted": false,
+    "frozen_statistical_threshold": 0.85,
+    "tolerance_ms": 100.0
+  },
+  "integrity": "hash original artefacts before and after; no source artefact modification allowed",
+  "model_boundaries": [
+    "model_loading",
+    "session_feature_preparation",
+    "pair_construction_and_transform",
+    "scaler_transform",
+    "probability_generation",
+    "threshold_result",
+    "single_pair_end_to_end",
+    "batch_exhaustive_end_to_end",
+    "raw_event_end_to_end"
+  ],
+  "models": {
+    "A": "experiments/feature_expansion/phase_3/models/selected_pair_candidate.joblib",
+    "B": "Phase4B2 development-only outer_fold_0..4",
+    "C": "Phase4B2 development-only outer_fold_0..4"
+  },
+  "phase": "4B.3",
+  "status_at_protocol_write": "predeclared_before_timing",
+  "timing": {
+    "clock": "time.perf_counter_ns",
+    "heavy_full_cohort_pair_measured_repetitions": 3,
+    "heavy_full_cohort_pair_warmups": 1,
+    "heavy_rule": "w299 pair construction, exhaustive end-to-end and raw-event end-to-end; 5 repetitions were not practical for the Python canonical transform",
+    "plotting_excluded": true,
+    "rss": "resource.getrusage ru_maxrss delta where supported",
+    "standard_measured_repetitions": 5,
+    "standard_warmups": 3,
+    "tracemalloc": true
+  },
+  "workloads": {
+    "construction": "whole matched_profile groups, requested sizes 20, 50, 100, 200, 299; actual sizes recorded",
+    "index_scope": "all approved 299 sessions; predictive edge comparison restricted to Phase4B2 within-fold OOF",
+    "pair_scope": "all unordered pairs within each workload"
+  }
+}

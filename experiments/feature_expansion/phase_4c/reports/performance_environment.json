@@ -1,0 +1,15 @@
+{
+  "cpu_count": 8,
+  "machine": "arm64",
+  "note": "Observed end-to-end timings are measured whole-pipeline timings; stage medians are not summed to claim a speedup.",
+  "numpy": "2.2.2",
+  "pandas": "2.2.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "repetitions": 3,
+  "timestamp_tolerance_ms": 100.0,
+  "warmup_repetitions": 1,
+  "workload_sessions": 240,
+  "workload_unrestricted_pairs": 28680
+}
