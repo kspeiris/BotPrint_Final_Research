@@ -171,7 +171,7 @@ docs/                         SDK, integration, provenance, research, and testin
 benchmarks/                   Local workload benchmark methods and results
 ```
 
-Root ZIP handoff bundles were removed because their source and report trees are represented in the repository’s canonical paths; model files were retained individually. The repository history keeps the earlier commits.
+Root ZIP handoff bundles were removed from the current tree to avoid repeated source snapshots and database or row-level exports embedded in report bundles. Canonical phase reports and source remain in their project paths, and frozen model files are versioned individually. Earlier bundle versions remain available in Git history; local databases and generated row-level files are not part of the working tree release.
 
 ## Development and verification
 
