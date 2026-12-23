@@ -10,3 +10,45 @@
 .table-wrap{position:relative}th{position:relative}.sidebar:not(.open){overscroll-behavior:contain}
 .outcome-bars,.fingerprint-bars,.benchmark-bars{display:grid;gap:13px}.outcome-bar>div,.fingerprint-bar>div,.benchmark-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;color:var(--soft);font-size:12px}.outcome-bar>div span{display:flex;align-items:center;gap:7px;flex:1}.outcome-bar>div b,.fingerprint-bar>div b,.benchmark-row b{color:var(--text);font-variant-numeric:tabular-nums}.fingerprint-bar>div span:first-child,.benchmark-row span:first-child{flex:0 0 190px;overflow-wrap:anywhere}.fingerprint-bar .bar,.benchmark-row .bar{height:8px}.timeline{display:grid;gap:5px;max-height:250px;overflow:auto}.timeline-row{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel-2);font-size:11px;color:var(--soft)}.timeline-row small{color:var(--muted);text-align:right}.mono{font-variant-numeric:tabular-nums;letter-spacing:.01em}.network-chart{min-height:260px}.fingerprint-bar .bar i,.benchmark-row .bar i{background:var(--mint)}
 @media(max-width:600px){.fingerprint-bar>div span:first-child,.benchmark-row span:first-child{flex-basis:120px}.timeline-row{display:grid;gap:3px}.timeline-row small{text-align:left}}
+
+/* Shared visual finish for the research console. */
+:root{--radius:15px;--shadow:0 12px 32px #0000001c}
+:root[data-theme=light]{--shadow:0 10px 26px #19394b0b}
+body{background:radial-gradient(ellipse at 78% -18%,color-mix(in srgb,var(--mint) 5%,transparent),transparent 42%),var(--bg)}
+.layout{grid-template-columns:258px minmax(0,1fr)}
+.sidebar{padding:27px 16px 18px}
+.brand{margin-bottom:27px}
+.workspace{border-radius:11px;padding:12px;margin-bottom:24px}
+.nav-label{margin-top:22px}
+.nav-link{min-height:41px;border-radius:9px;padding:9px 11px}
+.nav-link.active{box-shadow:inset 3px 0 0 var(--mint)}
+.topbar{position:sticky;top:0;z-index:12;height:70px;padding-inline:clamp(20px,3vw,42px);backdrop-filter:blur(14px)}
+main{max-width:1740px;padding:34px clamp(20px,3vw,42px) 0}
+.page-heading{margin-bottom:26px}
+.page-heading h1{font-size:clamp(30px,2.3vw,38px);letter-spacing:-1.5px}
+.page-heading p{max-width:720px;font-size:14px;line-height:1.65}
+.eyebrow{letter-spacing:1.55px}
+.context-strip{min-height:44px;margin-bottom:22px;padding:10px 2px;font-variant-numeric:tabular-nums}
+.demo-chip{border-radius:999px;padding:7px 11px}
+.demo-chip.fixture-chip{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 32%,var(--line));background:color-mix(in srgb,var(--blue) 8%,var(--panel))}
+.demo-chip.live-chip{color:var(--mint-text);border-color:color-mix(in srgb,var(--mint) 32%,var(--line));background:color-mix(in srgb,var(--mint) 8%,var(--panel))}
+.demo-chip.error-chip{color:var(--rose);border-color:color-mix(in srgb,var(--rose) 35%,var(--line));background:color-mix(in srgb,var(--rose) 8%,var(--panel))}
+.btn{min-height:39px;border-radius:9px;padding-inline:13px}
+.site-select{border-radius:9px}
+.metric,.panel{border-radius:var(--radius);box-shadow:var(--shadow)}
+.metric{padding:18px 19px}
+.metric-value{font-variant-numeric:tabular-nums}
+.panel{padding:21px}
+.panel-head{margin-bottom:19px}
+.panel-head p{max-width:650px}
+.table-wrap{border-radius:10px}
+tbody tr{transition:background .14s ease}
+tbody tr:hover{background:color-mix(in srgb,var(--mint) 5%,var(--panel))}
+.notice{border-radius:11px;padding:13px 15px;line-height:1.65}
+.environment{border-radius:11px}
+footer{font-size:11px;line-height:1.65}
+@media(hover:hover){.metric,.panel{transition:border-color .16s ease,transform .16s ease,box-shadow .16s ease}.metric:hover,.panel:hover{border-color:color-mix(in srgb,var(--mint) 16%,var(--line))}.metric:hover{transform:translateY(-1px)}}
+@media(max-width:1200px){.layout{grid-template-columns:224px minmax(0,1fr)}main{padding-inline:23px}.metric{padding:15px}.panel{padding:18px}}
+@media(max-width:960px){.layout{grid-template-columns:1fr}.topbar{height:62px;padding-inline:22px}main{padding:25px 22px 0}.page-heading{margin-bottom:20px}}
+@media(max-width:600px){.topbar{height:58px;padding-inline:13px}.top-controls{gap:7px}main{padding:19px 13px 0}.page-heading h1{font-size:29px}.context-strip{margin-bottom:16px}.metric{padding:12px}.panel{padding:14px}.btn{min-height:37px}.demo-chip{font-size:9px;letter-spacing:.65px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.metric,.panel,tbody tr{transition:none!important}.metric:hover{transform:none}}
